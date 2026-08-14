@@ -12,6 +12,7 @@ An interactive data visualisation dashboard for Jupyter and Voila, built with ip
 - **Server-side file loading** — type a server path to load any CSV without uploading
 - **Shared Y axis** — optional per-backend axis linking across faceted subplots
 
+
 ## Installation
 
 ```bash
@@ -28,7 +29,7 @@ pip install "viztable[all]"
 ### Development install
 
 ```bash
-git clone https://github.com/nci/viztable.git
+git clone https://github.com/rxy900/viztable.git
 cd viztable
 pip install -e ".[all]"
 ```
@@ -129,7 +130,6 @@ viztable/
 │   │                     # plot_hvplot_single, plot_by_unique_values
 │   └── dashboard.py      # VizTableDashboard class
 ├── example_voila_dashboard.ipynb
-├── summary_t2m.csv       # example dataset
 ├── pyproject.toml
 └── requirements.txt
 ```
