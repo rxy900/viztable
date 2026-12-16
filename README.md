@@ -56,7 +56,7 @@ only), `llamacpp` (LangChain), and `litellm`. Configuration via
 paper: the main benchmark (three scientific tables × three served-model
 configurations with engine-blind LLM grading), the out-of-domain suites
 (WikiTableQuestions, TableBench), and the 764-million-row GHCNd full-scale
-study. Data locations are configured with `VIZTABLE_DATA_ROOT` and
+study output. Data locations are configured with `VIZTABLE_DATA_ROOT` and
 `GHCND_DATA_ROOT`.
 
 ## Requirements
