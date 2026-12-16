@@ -1,0 +1,348 @@
+## GHCNd Snapshot Dataset Card
+Source: NOAA Global Historical Climatology Network Daily (GHCNd), snapshot
+version 3.35-upd-2026100617. Element-long table: 763,678,166 rows covering
+1990-01-01 to 2026-10-04 (the station sidecar keeps each station's full history,
+back to 1763-01-01). 132,783 stations in the sidecar. Snapshot frozen at
+the version string above; daily values follow the GHCNd QA conventions in
+the excerpt below. Analysis convention: exclude values with a non-empty
+**qflag**.
+
+## Column Metadata
+- **station_id**: GHCNd 11-char station ID; first two chars are the FIPS
+  country code (see country codes list below)
+- **date**: observation date (calendar day)
+- **year**: year part of date (Int16), materialised for year group-bys
+- **element**: one of PRCP, TMAX, TMIN (row predicate, not a column pivot)
+- **value**: raw GHCNd integer. PRCP in tenths of mm; TMAX/TMIN in tenths of
+  degrees C. Divide by 10 for mm / degrees C
+- **mflag**: measurement flag (single char, empty = none). 'T' = trace
+- **qflag**: quality flag (single char, empty = passed QA). Analyses should
+  filter qflag == '' (exclude QA-failed values)
+- **sflag**: source flag (single char, empty = no source)
+
+## Station Inventory Excerpt (from ghcnd_stations sidecar)
+Total 132,783 stations. Notable stations (station_id, lat, lon,
+elevation m, record span, station-days):
+- BE000006447: UCCLE, BE | lat 50.8, lon 4.35, elev 104.0 m | 1833-01-02 to 2026-10-01 | 70,449 station-days
+- USW00023183: PHOENIX AIRPORT, AZ US | lat 33.4278, lon -112.00365, elev 339.2 m | 1933-06-01 to 2026-10-03 | 32,201 station-days
+- AE000041196: SHARJAH INTER. AIRP, AE | lat 25.333, lon 55.517, elev 34.0 m | 1944-03-20 to 2025-08-24 | 22,051 station-days
+- AYM00088963: BASE ESPERANZA, AY | lat -63.4, lon -56.983, elev 24.0 m | 1961-01-01 to 2026-10-02 | 22,642 station-days
+- AG000060390: ALGER DAR EL BEIDA, AG | lat 36.7167, lon 3.25, elev 24.0 m | 1940-01-01 to 2025-08-24 | 31,262 station-days
+- AU000005010: KREMSMUENSTER, AU | lat 48.05, lon 14.1331, elev 383.0 m | 1876-01-01 to 2026-10-01 | 55,060 station-days
+- EI000003953: VALENTIA OBSERVATORY, EI | lat 51.9394, lon -10.2219, elev 9.0 m | 1929-10-01 to 2026-10-01 | 35,370 station-days
+- ACW00011647: ST JOHNS, AC | lat 17.13333, lon -61.78333, elev 19.2 m | 1957-09-01 to 2026-10-01 | 5,083 station-days
+- AJ000037575: ZAKATALA, AJ | lat 41.55, lon 46.667, elev 490.0 m | 1936-01-01 to 2026-10-01 | 29,619 station-days
+- High-elevation stations (>2500 m): 1,488 in total, concentrated in: US 1040, MX 315, CH 30, IN 21, KG 17, TI 16, PE 7, AY 4
+
+## GHCNd Documentation Excerpt
+GHCN-Daily documentation excerpt (condensed from the official readme.txt, Version 3.35)
+
+ELEMENTS
+The five core GHCNd elements: PRCP = precipitation (tenths of mm), SNOW =
+snowfall (mm), SNWD = snow depth (mm), TMAX = maximum temperature (tenths of
+degrees C), TMIN = minimum temperature (tenths of degrees C). TMAX/TMIN are
+the daily maximum/minimum temperature; PRCP is the total daily precipitation.
+This snapshot contains PRCP, TMAX and TMIN only. Values are stored as raw
+GHCNd integers: divide by 10 to obtain mm or degrees Celsius.
+
+MFLAG (measurement flag) values:
+  blank = no measurement information applicable
+  A = precipitation total from one report of 6-hour precipitation amount
+  B = precipitation total summed from two 12-hour totals
+  C = precipitation total summed from 3 reports of 6-hour precipitation amount
+  D = precipitation total summed from four six-hour totals
+  E = precipitation total from 1 report of 12-hour precipitation amount
+  F = precipitation total from the summation of 2 reports of 12-hour totals
+  G = precipitation from 1 report of 24-hour precipitation amount
+  H = for TMAX/TMIN represents highest or lowest hourly temperature; for PRCP
+      the station reported 0 for the day but at least one occurrence of
+      precipitation was noted in present weather observations
+  I = station did not report any precipitation data for the day
+  K = converted from knots
+  L = temperature appears to be lagged with respect to reported hour of
+      observation
+  O = converted from oktas
+  P = identified as "missing presumed zero" in DSI 3200 and 3206
+  T = trace of precipitation, snowfall, or snow depth
+  W = converted from 16-point WBAN code (for wind direction)
+
+QFLAG (quality flag) values:
+  blank = did not fail any quality assurance check
+  D = failed duplicate check
+  G = failed gap check
+  I = failed internal consistency check
+  K = failed streak/frequent-value check
+  L = failed check on length of multiday period
+  M = failed megaconsistency check
+  N = failed naught check
+  O = failed climatological outlier check
+  R = failed lagged range check
+  S = failed spatial consistency check
+  T = failed temporal consistency check
+  W = temperature too warm for snow
+  X = failed bounds check
+  Z = flagged as a result of an official Datzilla investigation
+
+SFLAG (source flag) common values:
+  0 = U.S. Cooperative Summary of the Day (DSI-3200)
+  6 = CDMP Cooperative Summary of the Day (DSI-3206)
+  7 = U.S. Cooperative Summary of the Day via WxCoder3 (DSI-3207)
+  A = U.S. ASOS real-time data
+  C = Environment Canada
+  D = short time-delay CF6 daily summaries (High Plains RCC)
+  E = European Climate Assessment and Dataset (ECA&D)
+  G = official GCOS or other government-supplied data
+  H = High Plains Regional Climate Center real-time data
+  N = Community Collaborative Rain, Hail, and Snow (CoCoRaHS)
+  R = NCEI Reference Network Database (CRN)
+  S = Global Summary of the Day (DSI-9618)
+  T = SNOwpack TELemetry (SNOTEL)
+  U = Remote Automatic Weather Station (RAWS)
+  W = WBAN/ASOS Summary of the Day (Integrated Surface Data)
+  X = U.S. First-Order Summary of the Day (DSI-3210)
+  a = Australian Bureau of Meteorology
+  m = Mexican National Water Commission (CONAGUA)
+  r = All-Russian Research Institute WDMS
+  s = China Meteorological Administration
+
+MISSING DATA
+In the fixed-width .dly source format, missing values are the sentinel -9999.
+In the CSV-by-station export, missing observations are empty fields, so after
+conversion to the element-long table a missing station-day-element is an
+ABSENT ROW (not a NaN and not a zero). Values that failed a QA check remain
+present in the data with a non-empty QFLAG. Analyses should exclude values
+with a non-empty QFLAG: the documentation states the QA system flags
+approximately 0.3% of nearly 2 billion data values, and it is estimated that
+98-99% of flagged values are true data errors.
+
+INVENTORY FORMAT
+ghcnd-inventory.txt lists one line per station-element: ID (columns 1-11),
+LATITUDE, LONGITUDE, ELEMENT, FIRSTYEAR, LASTYEAR. FIRSTYEAR/LASTYEAR are the
+first and last years of UNFLAGGED data for that station and element.
+
+VERSION NOTE
+GHCNd version strings, e.g. "3.35-upd-2026100617": a periodic update ('upd')
+applied on top of the last fully reprocessed version (3.35, 'por' = full
+period-of-record reprocessing), with the update having started at
+2026-10-06 17:00 UTC (yyyymmddhh = year, month, day, hour).
+
+## Country Codes (station-ID prefixes)
+AC Antigua and Barbuda
+AE United Arab Emirates
+AF Afghanistan
+AG Algeria
+AJ Azerbaijan
+AL Albania
+AM Armenia
+AO Angola
+AQ American Samoa [United States]
+AR Argentina
+AS Australia
+AU Austria
+AY Antarctica
+BA Bahrain
+BB Barbados
+BC Botswana
+BD Bermuda [United Kingdom]
+BE Belgium
+BF Bahamas, The
+BG Bangladesh
+BH Belize
+BK Bosnia and Herzegovina
+BL Bolivia
+BM Burma
+BN Benin
+BO Belarus
+BP Solomon Islands
+BR Brazil
+BU Bulgaria
+BX Brunei
+BY Burundi
+CA Canada
+CB Cambodia
+CD Chad
+CE Sri Lanka
+CF Congo (Brazzaville)
+CG Congo (Kinshasa)
+CH China
+CI Chile
+CJ Cayman Islands [United Kingdom]
+CK Cocos (Keeling) Islands [Australia]
+CM Cameroon
+CO Colombia
+CQ Northern Mariana Islands [United States]
+CS Costa Rica
+CT Central African Republic
+CU Cuba
+CV Cape Verde
+CW Cook Islands [New Zealand]
+CY Cyprus
+DA Denmark
+DO Dominica
+DR Dominican Republic
+EC Ecuador
+EG Egypt
+EI Ireland
+EK Equatorial Guinea
+EN Estonia
+ER Eritrea
+ES El Salvador
+ET Ethiopia
+EU Europa Island [France]
+EZ Czech Republic
+FG French Guiana [France]
+FI Finland
+FJ Fiji
+FK Falkland Islands (Islas Malvinas) [United Kingdom]
+FM Federated States of Micronesia
+FP French Polynesia
+FR France
+FS French Southern and Antarctic Lands [France]
+GA Gambia, The
+GB Gabon
+GG Georgia
+GH Ghana
+GI Gibraltar [United Kingdom]
+GL Greenland [Denmark]
+GM Germany
+GP Guadeloupe [France]
+GQ Guam [United States]
+GR Greece
+GT Guatemala
+GV Guinea
+GY Guyana
+HO Honduras
+HR Croatia
+HU Hungary
+IC Iceland
+ID Indonesia
+IN India
+IO British Indian Ocean Territory [United Kingdom]
+IR Iran
+IS Israel
+IT Italy
+IV Cote D'Ivoire
+IZ Iraq
+JA Japan
+JM Jamaica
+JN Jan Mayen [Norway]
+JO Jordan
+JQ Johnston Atoll [United States]
+JU Juan De Nova Island [France]
+KE Kenya
+KG Kyrgyzstan
+KN Korea, North
+KR Kiribati
+KS Korea, South
+KT Christmas Island [Australia]
+KU Kuwait
+KZ Kazakhstan
+LA Laos
+LE Lebanon
+LG Latvia
+LH Lithuania
+LI Liberia
+LO Slovakia
+LQ Palmyra Atoll [United States]
+LT Lesotho
+LU Luxembourg
+LY Libya
+MA Madagascar
+MB Martinique [France]
+MC Macau S.A.R
+MD Moldova
+MF Mayotte [France]
+MG Mongolia
+MI Malawi
+MJ Montenegro
+MK Macedonia
+ML Mali
+MO Morocco
+MP Mauritius
+MQ Midway Islands [United States]
+MR Mauritania
+MT Malta
+MU Oman
+MV Maldives
+MX Mexico
+MY Malaysia
+MZ Mozambique
+NC New Caledonia [France]
+NE Niue [New Zealand]
+NF Norfolk Island [Australia]
+NG Niger
+NH Vanuatu
+NI Nigeria
+NL Netherlands
+NN Sint Maarten
+NO Norway
+NP Nepal
+NS Suriname
+NU Nicaragua
+NZ New Zealand
+PA Paraguay
+PC Pitcairn Islands [United Kingdom]
+PE Peru
+PK Pakistan
+PL Poland
+PM Panama
+PO Portugal
+PP Papua New Guinea
+PS Palau
+PU Guinea-Bissau
+QA Qatar
+RE Reunion [France]
+RI Serbia
+RM Marshall Islands
+RO Romania
+RP Philippines
+RQ Puerto Rico [United States]
+RS Russia
+RW Rwanda
+SA Saudi Arabia
+SB Saint Pierre and Miquelon [France]
+SE Seychelles
+SF South Africa
+SG Senegal
+SH Saint Helena [United Kingdom]
+SI Slovenia
+SL Sierra Leone
+SN Singapore
+SP Spain
+ST Saint Lucia
+SU Sudan
+SV Svalbard [Norway]
+SW Sweden
+SX South Georgia and the South Sandwich Islands [United Kingdom]
+SY Syria
+SZ Switzerland
+TD Trinidad and Tobago
+TE Tromelin Island [France]
+TH Thailand
+TI Tajikistan
+TL Tokelau [New Zealand]
+TN Tonga
+TO Togo
+TS Tunisia
+TU Turkey
+TV Tuvalu
+TX Turkmenistan
+TZ Tanzania
+UC Curacao
+UG Uganda
+UK United Kingdom
+UP Ukraine
+US United States
+UV Burkina Faso
+UY Uruguay
+UZ Uzbekistan
+VE Venezuela
+VM Vietnam
+VQ Virgin Islands [United States]
+WA Namibia
+WF Wallis and Futuna [France]
+WI Western Sahara
+WQ Wake Island [United States]
+WZ Swaziland
+ZA Zambia
+ZI Zimbabwe

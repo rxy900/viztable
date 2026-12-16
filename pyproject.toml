@@ -1,0 +1,103 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "viztable"
+version = "0.1.0"
+description = "Interactive data visualisation dashboard for Jupyter and Voila with LLM-assisted plotting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Rui Yang" }
+]
+keywords = [
+    "jupyter", "voila", "dashboard", "visualisation",
+    "hvplot", "seaborn", "matplotlib", "llm", "polars",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Framework :: Jupyter",
+]
+
+dependencies = [
+    "pandas>=2.0.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+    "ipywidgets>=8.0.0",
+    "ipyvuetify>=1.8.10",
+    "ipydatagrid>=1.4.0",
+    "ipyfilechooser>=0.6.0",
+    "polars>=1.0.0",
+    "pyarrow>=14.0",
+]
+
+[project.optional-dependencies]
+# Interactive hvplot/Panel/Bokeh backend
+hvplot = [
+    "hvplot>=0.9.0",
+    "holoviews>=1.18.0",
+    "panel>=1.0.0",
+    "bokeh>=3.0.0",
+]
+
+# DFAgent structured analysis pipeline.
+# Requires langchain-openai to connect DFAgent to the llama.cpp server.
+# No PyTorch, no transformers — langchain-core >=1.0 does not import them.
+dfagent = [
+    "dfagent>=0.1",
+    "langgraph>=0.2",
+    "langchain-core>=1.0",
+    "langchain-openai>=0.2",
+    "scipy>=1.12",
+]
+
+# Alternative LLM providers (not needed for the default locallm provider)
+litellm = [
+    "litellm>=1.0",
+    "langchain-openai>=0.2",
+]
+
+# LLM features (Analyse / Ask / AI Assist / Compute) need only an
+# OpenAI-compatible endpoint at localhost. The built-in locallm provider
+# talks to llama-server using the standard library alone — nothing to install.
+llm = []
+
+# Voila deployment
+voila = ["voila>=0.4.0"]
+
+# Everything
+all = [
+    "viztable[hvplot,dfagent,litellm,voila]",
+]
+
+# Development
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+]
+
+[project.urls]
+Homepage = "https://github.com/rxy900/viztable"
+Repository = "https://github.com/rxy900/viztable"
+Issues = "https://github.com/rxy900/viztable/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["viztable*"]
+
+[tool.setuptools.package-data]
+viztable = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

@@ -1,0 +1,128 @@
+{
+  "f_w": {
+    "name": "WTQ f_w",
+    "description": "bal",
+    "questions": [
+      {
+        "id": "W116",
+        "q": "the london emirates air line pylon has the same height as which pylon?",
+        "truth": "Singapore cable car",
+        "table": "csv/203-csv/375.csv"
+      },
+      {
+        "id": "W144",
+        "q": "what was the only team to place 5th called?",
+        "truth": "Chelsea",
+        "table": "csv/203-csv/450.csv"
+      },
+      {
+        "id": "W120",
+        "q": "what movies did greenstreet act for in 1946?",
+        "truth": "Three Strangers|Devotion|The Verdict",
+        "table": "csv/202-csv/200.csv"
+      },
+      {
+        "id": "W131",
+        "q": "other than william stuart price, which other businessman was born in tulsa?",
+        "truth": "Joseph L. Parker Jr.",
+        "table": "csv/204-csv/68.csv"
+      },
+      {
+        "id": "W151",
+        "q": "what is the last code listed?",
+        "truth": "UT",
+        "table": "csv/204-csv/579.csv"
+      },
+      {
+        "id": "W49",
+        "q": "what country had the least number of drivers, germany or the uk?",
+        "truth": "Germany",
+        "table": "csv/204-csv/976.csv"
+      }
+    ]
+  },
+  "c_w": {
+    "name": "WTQ c_w",
+    "description": "bal",
+    "questions": [
+      {
+        "id": "W24",
+        "q": "how many total row entries are there?",
+        "truth": "21",
+        "table": "csv/203-csv/364.csv"
+      },
+      {
+        "id": "W103",
+        "q": "how many members were inducted for announcing?",
+        "truth": "2",
+        "table": "csv/204-csv/811.csv"
+      },
+      {
+        "id": "W66",
+        "q": "how many nations won at least 10 medals?",
+        "truth": "8",
+        "table": "csv/203-csv/70.csv"
+      },
+      {
+        "id": "W61",
+        "q": "how many times was the location in the united states?",
+        "truth": "3",
+        "table": "csv/203-csv/285.csv"
+      },
+      {
+        "id": "W81",
+        "q": "in which year did the team have its worst season?",
+        "truth": "1991/92",
+        "table": "csv/203-csv/231.csv"
+      },
+      {
+        "id": "W79",
+        "q": "what is the total number of times johan bryneel's name appears on all of these lists?",
+        "truth": "6",
+        "table": "csv/204-csv/156.csv"
+      }
+    ]
+  },
+  "p_w": {
+    "name": "WTQ p_w",
+    "description": "bal",
+    "questions": [
+      {
+        "id": "W26",
+        "q": "were the highest unemployment rates in japan before or after the year 2000?",
+        "truth": "after",
+        "table": "csv/202-csv/28.csv"
+      },
+      {
+        "id": "W6",
+        "q": "how long has internacional de madrid cf been playing in the 3\u00aa division?",
+        "truth": "3",
+        "table": "csv/203-csv/783.csv"
+      },
+      {
+        "id": "W4",
+        "q": "does december or january have more snow days?",
+        "truth": "January",
+        "table": "csv/201-csv/3.csv"
+      },
+      {
+        "id": "W15",
+        "q": "name one of the top three women to earn gold at the 1970 world championship held in phoenix, az",
+        "truth": "Sally Carroll",
+        "table": "csv/203-csv/554.csv"
+      },
+      {
+        "id": "W10",
+        "q": "do chipper adams and justin beyendeza have more than 3 wins?",
+        "truth": "no",
+        "table": "csv/203-csv/667.csv"
+      },
+      {
+        "id": "W5",
+        "q": "is the united stated or scotland better?",
+        "truth": "United States",
+        "table": "csv/204-csv/396.csv"
+      }
+    ]
+  }
+}

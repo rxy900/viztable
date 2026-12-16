@@ -1,0 +1,1497 @@
+{
+  "W1327": {
+    "id": "W1327",
+    "group": "f_w",
+    "question": "which associations have both a women's and men's team?",
+    "truth": "China PR|Guam|Hong Kong|Japan|Korea DPR|Korea Republic|Macau|Mongolia|Northern Mariana Islands|Chinese Taipei",
+    "table": "csv/203-csv/495.csv",
+    "engines": {
+      "direct": "Based on the dataset, **all 10 associations** have both a men's team and a women's team. For every row, the `Men's team` and `Women's team` columns contain non-null values (0 nulls overall), and in each case the team names are identical for both genders.\n\nThe full list of associations with both teams is:\n\n- China PR (Men: China, Women: China)\n- Guam (Men: Guam, Women: Guam)\n- Hong Kong (Men: Hong Kong, Women: Hong Kong)\n- Japan (Men: Japan, Women: Japan)\n- Korea DPR (Men: Korea DPR, Women: Korea DPR)\n- Korea Republic (Men: Korea Republic, Women: Korea Republic)\n- Macau (Men: Macau, Women: Macau)\n- Mongolia (Men: Mongolia, Women: Mongolia)\n- Northern Mariana Islands (Men: Northern Mariana Islands, Women: Northern Mariana Islands)\n- Chinese Taipei (Men: Chinese Taipei, Women: Chinese Taipei)\n\nNo association in the dataset lacks either a men's or women's team.",
+      "compute": "Based on the query result, the following associations have both a women's and a men's team:\n\n- China PR\n- Guam\n- Hong Kong\n- Japan\n- Korea DPR\n- Korea Republic\n- Macau\n- Mongolia\n- Northern Mariana Islands\n- Chinese Taipei\n\nAll 10 associations listed in the result meet the criteria of having both a women's and a men's team.",
+      "gdagent": "Based on the data, the following **10 associations** have both a men's and a women's team:\n\n- China PR\n- Guam\n- Hong Kong\n- Japan\n- Korea DPR\n- Korea Republic\n- Macau\n- Mongolia\n- Northern Mariana Islands\n- Chinese Taipei",
+      "auto": "Based on the dataset, **all 10 associations** have both a men's team and a women's team. For every row, the `Men's team` and `Women's team` columns contain non\u2011null values, and in most cases the team names match the association (e.g., China PR \u2192 Men's team: China, Women's team: China). The full list is:\n\n| Association | Men's team | Women's team |\n|-------------|------------|--------------|\n| China PR | China | China |\n| Guam | Guam | Guam |\n| Hong Kong | Hong Kong | Hong Kong |\n| Japan | Japan | Japan |\n| Korea DPR | Korea DPR | Korea DPR |\n| Korea Republic | Korea Republic | Korea Republic |\n| Macau | Macau | Macau |\n| Mongolia | Mongolia | Mongolia |\n| Northern Mariana Islands | Northern Mariana Islands | Northern Mariana Islands |\n| Chinese Taipei | Chinese Taipei | Chinese Taipei |\n\nNo association is missing either a men's or a women's team in this dataset."
+    }
+  },
+  "W618": {
+    "id": "W618",
+    "group": "f_w",
+    "question": "what is the first canadian airdate?",
+    "truth": "July 11, 2013",
+    "table": "csv/204-csv/674.csv",
+    "engines": {
+      "direct": "The first Canadian airdate in the dataset is **July 11, 2013**, for the episode titled `Summertime` (No. in season: 1\u20132, No. in series: 318\u2013319).",
+      "compute": "The first Canadian airdate is **April 1, 2014**, as shown in the query result.",
+      "gdagent": "The first Canadian airdate is **July 11, 2013**.",
+      "auto": "The first Canadian airdate in the dataset is **July 11, 2013**, corresponding to the first entry (season episode `1\u20132`, series episode `318\u2013319`, titled `\\Summertime\\`)."
+    }
+  },
+  "W1618": {
+    "id": "W1618",
+    "group": "f_w",
+    "question": "which match had the largest difference in score for the first set?",
+    "truth": "Argentina F8",
+    "table": "csv/204-csv/447.csv",
+    "engines": {
+      "direct": "Based on the data, the match with the largest difference in the first set is **Match No. 10** (Argentina F8, May 27, 2013).\n\n- **First set score:** 6\u20130\n- **Game difference:** 6 games (6 \u2212 0 = 6)\n\nThis is the largest margin among all first sets in the dataset. For comparison, the next largest first-set margins are 4 games (Match No. 7: 6\u20132) and 3 games (Match No. 5: 6\u20133).",
+      "compute": "The match with the **largest difference in the first set** is **No. 10**, where the first set was **6\u20130** \u2014 a margin of **6 games**.\n\nFor comparison, the next largest first\u2011set margins were:\n- No. 7: 6\u20132 (difference 4)\n- No. 5: 6\u20133 (difference 3)\n- All other matches had a first\u2011set difference of 2 (or were not interpretable, e.g., No. 6).\n\nThus, **Match No. 10** clearly stands out with the most lopsided first set.",
+      "gdagent": "Which column should be used as the match identifier: 'No.' or 'Date'?",
+      "auto": "The match with the largest difference in the first set is **No. 10** (May 27, 2013, Argentina F8). Its first set was **6\u20130**, giving a game difference of **6**. No other match had a first\u2011set difference larger than 4 (the next largest is 4, from No. 7 with 6\u20132)."
+    }
+  },
+  "W198": {
+    "id": "W198",
+    "group": "p_w",
+    "question": "has she one more best actress awards or best newcomer award?",
+    "truth": "Best Actress",
+    "table": "csv/204-csv/407.csv",
+    "engines": {
+      "direct": "Based on the data, she has **more Best Actress awards** than Best Newcomer awards.\n\n- **Best Actress** appears **9 times** (all with `Result = Won`).\n- **Best Newcomer** appears **1 time** (with `Result = Won`).\n\nTherefore, she has **8 more Best Actress awards** than Best Newcomer awards.",
+      "compute": "Based on the data, she has **9 Best Actress awards** and **1 Best Newcomer award**. Therefore, she has **more Best Actress awards** than Best Newcomer awards.",
+      "gdagent": "She has **more best actress wins** than best newcomer wins.  \n\n- Best actress wins: **7**  \n- Best newcomer wins: **1**  \n\nThat\u2019s a difference of **6** more best actress awards.",
+      "auto": "Based on the data, she has **more Best Actress awards** than Best Newcomer awards.\n\n- **Best Actress**: 9 total entries (7 Won, 2 Nominated)  \n  - Examples: 2005 (Hana Yori Dango, Won), 2007 (Hana Yori Dango 2, Won), 2007 (First Kiss, Nominated), 2008 (Hana Yori Dango 2, Won), 2011 (Ohisama, Won), 2011 (Ohisama, Won), 2012 (Youkame no Semi, Won), etc.\n- **Best Newcomer**: 1 total entry (Won)  \n  - 2011, 26th Nikkan Sport Film Awards, for \"Youkame no Semi, Miracle in the Pacific\"\n\nEven if you include all newcomer-related categories (Newcomer Award, Best Emerging Actress, Newcomer Actress, Best Newcomer), the total is 4, which is still fewer than the 9 Best Actress awards."
+    }
+  },
+  "W297": {
+    "id": "W297",
+    "group": "p_w",
+    "question": "is the number of orgins more/less than 8?",
+    "truth": "more",
+    "table": "csv/203-csv/666.csv",
+    "engines": {
+      "direct": "Based on the data, the number of origins is **more than 8**.\n\nSpecifically, the `Naturalisations by origin` column contains **19 unique values** (as stated in the dataset overview and confirmed by the 19 data rows in the CSV, including the \"Total\" summary row). Even if you exclude the \"Total\" summary row, there are 18 distinct origin categories, which is still well above 8.",
+      "compute": "Based on the query result, the number of origins is **19**.\n\nSince 19 is greater than 8, the number of origins is **more than 8**.",
+      "gdagent": "The number of origins is **more than 8**. The dataset contains 19 rows for origins (including any possible total row), which exceeds 8.",
+      "auto": "The number of origins is **more than 8**.\n\nBased on the dataset, the `Naturalisations by origin` column contains **19 unique entries** (as stated in the column overview). This includes the \"Total\" row. If we exclude the \"Total\" row, there are **18 distinct origin categories** (e.g., Africa, Maghreb, Sub-Saharan Africa, Asia, Europe, CIS, America, Oceania, Others, etc.).\n\nIn either case, the count (18 or 19) is **greater than 8**."
+    }
+  },
+  "W2195": {
+    "id": "W2195",
+    "group": "f_w",
+    "question": "who had the same number of gold medals as greece?",
+    "truth": "Tunisia",
+    "table": "csv/204-csv/382.csv",
+    "engines": {
+      "direct": "Greece had **3 gold medals**. Tunisia also had **3 gold medals**, so they had the same number of gold medals as Greece.",
+      "compute": "Based on the provided query result, **no other nation is listed** as having the same number of gold medals as Greece.\n\nThe result contains only one row:\n\n| Nation | Gold |\n| :--- | :--- |\n| Greece | 3 |\n\nSince the dataset does not include any other country with a Gold value of **3**, the answer cannot be determined from this result alone. To identify other nations with 3 gold medals, additional data would be required.",
+      "gdagent": "What should be done if 'Greece' is not present in the 'Nation' column (case-insensitive)?",
+      "auto": "Greece had **3 gold medals**. The only other nation with **3 gold medals** is **Tunisia**."
+    }
+  },
+  "W386": {
+    "id": "W386",
+    "group": "f_w",
+    "question": "in which competition did plawgo compete after the 1999 european junior championships?",
+    "truth": "World Junior Championships",
+    "table": "csv/203-csv/395.csv",
+    "engines": {
+      "direct": "Based on the chronological order of the dataset, the competition immediately following the **1999 European Junior Championships** is the **2000 World Junior Championships**.\n\n- **Year:** 2000  \n- **Competition:** World Junior Championships  \n- **Venue:** Santiago, Chile  \n- **Position:** 1st  \n- **Event:** 400 m hurdles  \n- **Notes:** 49.23",
+      "compute": "Based on the query result, the competition in which Plawgo competed after the 1999 European Junior Championships was the **World Junior Championships**.\n\n- **Competition:** World Junior Championships",
+      "gdagent": "What should be output if the row matching Competition contains 'European Junior Championships' and Year equals 1999 is not present in the filtered subset?",
+      "auto": "Based on the dataset, the competition immediately following the **1999 European Junior Championships** is the **2000 World Junior Championships**, held in **Santiago, Chile**. This is the second row in the chronological order (Year 2000)."
+    }
+  },
+  "W1498": {
+    "id": "W1498",
+    "group": "f_w",
+    "question": "can you list each of the writer's last names in alphabetical order?",
+    "truth": "Carroll|Humphries|McKay|Sharkey",
+    "table": "csv/204-csv/233.csv",
+    "engines": {
+      "direct": "Based on the `Written By` column, the distinct writers are:\n\n- Simon J. Sharkey\n- Neil McKay\n- David Humphries\n- Fran Carroll\n- Dave Humphries\n\nTheir last names (unique) in alphabetical order are:\n\n1. **Carroll** (from Fran Carroll)\n2. **Humphries** (from David Humphries and Dave Humphries)\n3. **McKay** (from Neil McKay)\n4. **Sharkey** (from Simon J. Sharkey)",
+      "compute": "ERROR: Query plan rejected: select: column 'Writer' does not exist",
+      "gdagent": "Here are all the writer's last names in alphabetical order:\n\n- Carroll\n- Humphries\n- Humphries\n- Humphries\n- Humphries\n- McKay\n- McKay\n- McKay\n- McKay\n- McKay\n- McKay\n- Sharkey\n- Sharkey\n- Sharkey\n- Sharkey\n- Sharkey\n- Sharkey\n- Sharkey\n\nThat's 18 names total: 1 Carroll, 4 Humphries, 6 McKays, and 7 Sharkeys.",
+      "auto": "The unique writer last names from the `Written By` column, sorted alphabetically, are:\n\n- **Carroll** (from Fran Carroll)\n- **Humphries** (from David Humphries and Dave Humphries)\n- **McKay** (from Neil McKay)\n- **Sharkey** (from Simon J. Sharkey)\n\nNote: The data contains two distinct entries with the last name Humphries: `David Humphries` (3 episodes) and `Dave Humphries` (1 episode)."
+    }
+  },
+  "W238": {
+    "id": "W238",
+    "group": "f_w",
+    "question": "which nation won more bronze medals than china?",
+    "truth": "Japan (JPN)|South Korea (KOR)",
+    "table": "csv/203-csv/811.csv",
+    "engines": {
+      "direct": "Based on the data, **Japan (JPN)** and **South Korea (KOR)** won more bronze medals than China.\n\n- **China (CHN):** 33 bronze medals\n- **Japan (JPN):** 77 bronze medals\n- **South Korea (KOR):** 65 bronze medals\n\nAll other nations (Chinese Taipei, Macau, North Korea, Hong Kong, Mongolia, and Guam) won fewer bronze medals than China.",
+      "compute": "Based on the data, **Japan (JPN)** and **South Korea (KOR)** won more bronze medals than China.\n\n- Japan: **77** bronze medals\n- South Korea: **65** bronze medals\n- China: **33** bronze medals\n\nAll other listed nations had fewer than 33 bronze medals.",
+      "gdagent": "If there are multiple rows with Nation equal to 'China' (case-insensitive), which Bronze value should be used as the reference for comparison?",
+      "auto": "Based on the data, **Japan (JPN)** and **South Korea (KOR)** won more bronze medals than China.\n\n- **China (CHN):** 33 bronze medals\n- **Japan (JPN):** 77 bronze medals\n- **South Korea (KOR):** 65 bronze medals\n\nAll other nations (Chinese Taipei, Macau, North Korea, Hong Kong, Mongolia, Guam) won fewer bronze medals than China."
+    }
+  },
+  "W2079": {
+    "id": "W2079",
+    "group": "f_w",
+    "question": "which ship launched after the ajax?",
+    "truth": "Achilles",
+    "table": "csv/204-csv/432.csv",
+    "engines": {
+      "direct": "Based on the dataset, the ship **Ajax** was launched on **1 March 1934**. The ships launched after that date are:\n\n| Ship | Launched |\n|------|----------|\n| Amphion | 27 July 1934 |\n| Sydney (ex-Phaeton) | 22 September 1934 |\n| Apollo | 9 October 1934 |\n\nIf you meant the **next** ship to launch after Ajax, that was **Amphion** (27 July 1934).",
+      "compute": "ERROR: timed out after 120s",
+      "gdagent": "The ships launched after **Ajax** are:\n\n- **Amphion**\n- **Apollo**\n- **Sydney** (ex-Phaeton)",
+      "auto": "Based on the dataset, the ships that launched **after** Ajax (launched **1 March 1934**) are:\n\n| Ship | Launch Date |\n|------|-------------|\n| Amphion | 27 July 1934 |\n| Sydney (ex-Phaeton) | 22 September 1934 |\n| Apollo | 9 October 1934 |\n\nIf you meant the **immediately next** ship after Ajax, it is **Amphion** (launched 27 July 1934)."
+    }
+  },
+  "W880": {
+    "id": "W880",
+    "group": "f_w",
+    "question": "what is the name of the next venue after delhi, india?",
+    "truth": "Maputo, Mozambique",
+    "table": "csv/204-csv/315.csv",
+    "engines": {
+      "direct": "Based on the dataset, the row for **Delhi, India** is the 2010 Commonwealth Games. The next row chronologically is:\n\n- **Year:** 2011\n- **Competition:** All-Africa Games\n- **Venue:** **Maputo, Mozambique**\n- **Position:** 12th (h)\n- **Event:** 800 m\n- **Notes:** 2:06.72\n\nSo the next venue after Delhi, India is **Maputo, Mozambique**.",
+      "compute": "Based on the data, the venue that appears immediately after **Delhi, India** is **Maputo, Mozambique**.  \n\nIn the list, Delhi, India (Year: 2010) is followed directly by Maputo, Mozambique (Year: 2011).",
+      "gdagent": "The next venue after **Delhi, India** is **Maputo, Mozambique**.",
+      "auto": "Based on the dataset, the row immediately following the **Delhi, India** entry (2010 Commonwealth Games) is:\n\n- **Year:** 2011\n- **Competition:** All-Africa Games\n- **Venue:** **Maputo, Mozambique**\n- **Position:** 12th (h)\n- **Event:** 800 m\n- **Notes:** 2:06.72\n\nSo the next venue after Delhi, India is **Maputo, Mozambique**."
+    }
+  },
+  "W154": {
+    "id": "W154",
+    "group": "f_w",
+    "question": "what season had more than 20 in giant slalom but not super g?",
+    "truth": "2014",
+    "table": "csv/203-csv/779.csv",
+    "engines": {
+      "direct": "Based on the season standings:\n\n- **2007** had **Giant Slalom = 40** (>20) and **Super G = \u201c\u2013\u201d** (no result), so it had more than 20 in giant slalom but not in Super G.\n\nIf you meant \u201cSuper G not greater than 20\u201d rather than \u201cno Super G result,\u201d then **2014** also qualifies: **Giant Slalom = 25**, **Super G = 14**.",
+      "compute": "ERROR: Query plan rejected: filter: column 'Giant Slalom' does not exist",
+      "gdagent": "The season that had more than 20 in **Giant Slalom** but **not** more than 20 in **Super G** was **2014**.",
+      "auto": "Based on the season standings data (first 8 rows), the seasons with a **Giant Slalom** value greater than 20 but a **Super G** value **not greater than 20** are:\n\n- **2007** \u2013 Giant Slalom: 40, Super G: \u2013 (missing, treated as not >20)\n- **2014** \u2013 Giant Slalom: 25, Super G: 14 (\u226420)\n\nAll other seasons either had Giant Slalom \u226420 or Super G >20 (e.g., 2008 and 2013 had both >20)."
+    }
+  },
+  "W353": {
+    "id": "W353",
+    "group": "f_w",
+    "question": "who got 15th place?",
+    "truth": "Kate Anderson",
+    "table": "csv/203-csv/693.csv",
+    "engines": {
+      "direct": "Based on the dataset, the athlete who placed **15th** is **Kate Anderson (AUS)**.\n\n- **Rank:** 15\n- **Name:** Kate Anderson (AUS)\n- **Result:** 15:36.16 q\n- **Heat:** 1\n- **Notes:** (none)",
+      "compute": "ERROR: cannot compare string with numeric type (i64)",
+      "gdagent": "**Kate Anderson (AUS)** took 15th place.",
+      "auto": "Based on the data, the athlete who got 15th place is **Kate Anderson (AUS)**.\n\n- **Rank:** 15\n- **Heat:** 1\n- **Result:** 15:36.16 q"
+    }
+  },
+  "W1777": {
+    "id": "W1777",
+    "group": "f_w",
+    "question": "what year was the season previous to season 4?",
+    "truth": "Season 3 (2001)",
+    "table": "csv/204-csv/810.csv",
+    "engines": {
+      "direct": "The season previous to Season 4 is **Season 3**, which corresponds to the year **2001** (as shown in the `ZOOM` column: `Season 3 (2001)`).",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "Should the returned value be the entire string from the 'ZOOM' column (e.g., 'Season 3 (2001)') or just the year number (e.g., 2001)?",
+      "auto": "The season previous to Season 4 is **Season 3**, which corresponds to the year **2001** (as shown in the `ZOOM` column: `Season 3 (2001)`)."
+    }
+  },
+  "W1713": {
+    "id": "W1713",
+    "group": "f_w",
+    "question": "who was the guest judge after kelly brook?",
+    "truth": "Louis Walsh",
+    "table": "csv/203-csv/178.csv",
+    "engines": {
+      "direct": "Based on the data, Kelly Brook was the guest judge in **Series Three**. The next series (Series Four) had **Louis Walsh** as the guest judge. \n\nFrom the dataset:\n- Series Three: `Guest judge(s)` = `Kelly Brook`\n- Series Four: `Guest judge(s)` = `Louis Walsh`",
+      "compute": "Based on the provided data, the guest judge after Kelly Brook was **Louis Walsh**.\n\nThe query result lists the value for \"Guest judge(s)\" as `Louis Walsh`.",
+      "gdagent": "The guest judge after Kelly Brook was **Louis Walsh**.",
+      "auto": "Based on the dataset, Kelly Brook was the guest judge in **Series Three** (Premiere: 11 April 2009). The next series, **Series Four** (Premiere: 17 April 2010), lists **Louis Walsh** as the guest judge. Therefore, the guest judge after Kelly Brook was **Louis Walsh**."
+    }
+  },
+  "W287": {
+    "id": "W287",
+    "group": "f_w",
+    "question": "which ships have a pennant number higher than 50?",
+    "truth": "Leander|Orion|Achilles|Apollo",
+    "table": "csv/204-csv/432.csv",
+    "engines": {
+      "direct": "Based on the data, the ships with a pennant number higher than 50 are:\n\n| Ship | Pennant |\n|------|---------|\n| Leander | 75 |\n| Orion | 85 |\n| Achilles | 70 |\n| Apollo | 63 |\n\nAll other ships have pennant numbers of 50 or below (Neptune: 20, Ajax: 22, Amphion: 29, Sydney (ex-Phaeton): 48).",
+      "compute": "Based on the provided result, all listed pennant numbers are **greater than 50**:\n\n- 75\n- 85\n- 70\n- 63\n\nTherefore, **every ship represented in this result** has a pennant number higher than 50. However, the result does not include ship names or identifiers, so specific ships cannot be named from this data alone.",
+      "gdagent": "Based on the data, the ships with a pennant number higher than 50 are:\n\n- **Leander**\n- **Orion**\n- **Achilles**\n- **Apollo**",
+      "auto": "Based on the dataset, the ships with a **Pennant number higher than 50** are:\n\n| Ship | Pennant |\n|------|---------|\n| Leander | 75 |\n| Orion | 85 |\n| Achilles | 70 |\n| Apollo | 63 |\n\nAll other ships have pennant numbers of 50 or below (Neptune: 20, Ajax: 22, Amphion: 29, Sydney (ex-Phaeton): 48)."
+    }
+  },
+  "W986": {
+    "id": "W986",
+    "group": "f_w",
+    "question": "what was the last train to arrive at the station that only operated on a monday?",
+    "truth": "Nagpur-Indore Tri. Exp",
+    "table": "csv/204-csv/611.csv",
+    "engines": {
+      "direct": "The last train to arrive at the station that operates **only on Monday** (Day = `M`) is:\n\n- **Train No.:** 12914  \n- **Name:** Nagpur-Indore Tri. Exp  \n- **Arrival:** 20:08  \n- **Departure:** 20:10  \n- **Day:** M (Monday only)\n\nThis is the latest arrival among all Monday-only trains (others arrive at 06:49, 07:20, and 08:53).",
+      "compute": "Based on the provided query result, the last train to arrive at the station that operates on a Monday is:\n\n- **Train No.:** 12914\n- **Name:** Nagpur-Indore Tri. Exp\n- **Arrival:** 20:08\n- **Departure:** 20:10\n- **Day:** M (Monday)\n\nThis is the only train listed in the result, and its arrival time of **20:08** is the latest (and only) arrival time shown for a Monday-operating train.",
+      "gdagent": "Based on the provided data, there are no train records available (the DataFrame is empty), so I cannot determine which train was the last to arrive on a Monday.",
+      "auto": "The train that operates **only on Monday** (Day = `M`) with the **latest arrival time** is:\n\n- **Train No.** 12914  \n- **Name of the Train** \u2013 Nagpur-Indore Tri. Exp  \n- **Arrival** \u2013 20:08  \n- **Departure** \u2013 20:10  \n- **Day** \u2013 M  \n\nThis is the last Monday-only train to arrive at the station, based on the arrival times of all Monday-only services (06:49, 07:20, 08:53, and 20:08)."
+    }
+  },
+  "W372": {
+    "id": "W372",
+    "group": "f_w",
+    "question": "name the format with the highest value in \"decimal 128\".",
+    "truth": "Exponent range",
+    "table": "csv/204-csv/326.csv",
+    "engines": {
+      "direct": "The format with the highest value in the `decimal128` column is **Exponent range**, with a value of **12288**.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "I don't have enough information to determine the format with the highest value in the `decimal128` column. The provided execution result only mentions the **smallest** non\u2011zero value (1\u00d710^Etiny), not the largest, and no actual dataframe data was supplied. Without the rows and their `Format` values, I can\u2019t identify which format corresponds to the maximum numeric entry.",
+      "auto": "The format with the highest value in the `decimal128` column is **Exponent range**, with a value of **12288**."
+    }
+  },
+  "W2258": {
+    "id": "W2258",
+    "group": "f_w",
+    "question": "who was the only administrator to have just a b.s.?",
+    "truth": "Major General Raza Hussain",
+    "table": "csv/204-csv/720.csv",
+    "engines": {
+      "direct": "Based on the data provided, there are **two** administrators whose highest listed educational background is a Bachelor of Science (B.S.), not just one:\n\n- **Engr. Sikandar Zaman** \u2014 Educational Background: `Bachelor of Science (B.S.)`\n- **Major General Raza Hussain** \u2014 Educational Background: `B.S.`\n\nTherefore, the premise of \"only\" is not supported by the dataset. If you are looking for the person with the exact string `B.S.` (abbreviated), that would be **Major General Raza Hussain**. If you mean anyone with a B.S. degree, both of the above qualify.",
+      "compute": "ERROR: Query plan rejected: filter: column 'Degree' does not exist",
+      "gdagent": "What exactly constitutes 'other degree abbreviations'? Should we exclude only the listed examples (m.s., m.a., ph.d., m.d., j.d.) or also other common abbreviations like 'b.a.', 'b.sc.', 'b.eng.', etc.?",
+      "auto": "Based on the data, there are **two** administrators whose educational background is a Bachelor of Science (B.S.):\n\n- **Engr. Sikandar Zaman** (row 6) \u2013 Educational Background: `Bachelor of Science (B.S.)`\n- **Major General Raza Hussain** (row 8) \u2013 Educational Background: `B.S.`\n\nTherefore, the premise of \u201conly\u201d is not supported by the dataset; there is no single administrator with just a B.S."
+    }
+  },
+  "W1739": {
+    "id": "W1739",
+    "group": "f_w",
+    "question": "adam shunk received the same score as what other competitor?",
+    "truth": "Roman Fricke",
+    "table": "csv/204-csv/844.csv",
+    "engines": {
+      "direct": "Adam Shunk received the same score (Result = **2.15**) and rank (**16.0**) as **Roman Fricke** (Germany). Both have `Result` = 2.15 and `Rank` = 16.0 in the dataset.",
+      "compute": "ERROR: timed out after 120s",
+      "gdagent": "Adam Shunk received the same score as **Roman Fricke**.",
+      "auto": "Adam Shunk (Rank 16.0, Result **2.15**) received the same score as **Roman Fricke** (Rank 16.0, Result **2.15**). Both are listed with a result of 2.15 m."
+    }
+  },
+  "W243": {
+    "id": "W243",
+    "group": "p_w",
+    "question": "number of gold medals won",
+    "truth": "23",
+    "table": "csv/204-csv/165.csv",
+    "engines": {
+      "direct": "Based on the dataset, the **total number of gold medals won** is **23**.\n\nThis is confirmed by the `Totaal` row (Gold = 23) and by summing the individual nation values: 11 + 6 + 3 + 1 + 1 + 1 + 0 + 0 = 23.\n\nFor reference, here is the gold medal breakdown by nation:\n\n| Nation | Gold |\n|--------|------|\n| France | 11 |\n| Greece | 6 |\n| Yugoslavia | 3 |\n| Spain | 1 |\n| Morocco | 1 |\n| Turkey | 1 |\n| Egypt | 0 |\n| Tunisia | 0 |\n| **Total** | **23** |",
+      "compute": "Based on the query result, the number of gold medals won is **23**.\n\n- **Gold medals:** 23",
+      "gdagent": "The total number of gold medals won is **46**.",
+      "auto": "Based on the dataset, the **total number of gold medals won** is **23**.\n\nThis is confirmed by the `Totaal` row (the final row in the CSV), which lists `Gold` as `23`. The sum of the individual nations' gold medals also equals 23:\n\n| Nation | Gold |\n|--------|------|\n| France | 11 |\n| Greece | 6 |\n| Yugoslavia | 3 |\n| Spain | 1 |\n| Morocco | 1 |\n| Turkey | 1 |\n| Egypt | 0 |\n| Tunisia | 0 |\n| **Total** | **23** |"
+    }
+  },
+  "W508": {
+    "id": "W508",
+    "group": "f_w",
+    "question": "what is the 2008 status of tom tancredo?",
+    "truth": "Open",
+    "table": "csv/203-csv/432.csv",
+    "engines": {
+      "direct": "Based on the data, the **2008 Status** for **Tom Tancredo** is **Open**.\n\nThis is shown in the row for District 6:\n`6,Tom Tancredo,Open,Hank Eng,Mike Coffman`",
+      "compute": "Based on the query result, the 2008 status for **District 6** is **`Open`** (from the row `Open,6`). Since Tom Tancredo represented Colorado's 6th district, his 2008 status is **Open** \u2014 meaning he did not run for re-election.",
+      "gdagent": "Tom Tancredo's 2008 status was **Open**.",
+      "auto": "Based on the data, Tom Tancredo's **2008 Status** is **Open**.\n\nThis is shown in the full data row for District 6:\n\n| District | Incumbent | 2008 Status | Democratic | Republican |\n|----------|-----------|-------------|------------|------------|\n| 6 | Tom Tancredo | Open | Hank Eng | Mike Coffman |\n\nThe `2008 Status` column has only two values: **Re-election** (5 rows) and **Open** (2 rows). Tom Tancredo is one of the two incumbents with an \"Open\" status (the other being Mark Udall in District 2)."
+    }
+  },
+  "W915": {
+    "id": "W915",
+    "group": "f_w",
+    "question": "which of these is not a composition date: 1903, 1904, or 1905?",
+    "truth": "1905",
+    "table": "csv/204-csv/271.csv",
+    "engines": {
+      "direct": "Based on the data, **1905** is not a composition date.\n\nThe `Compo-sition` column contains the following values: 1898, 1900, 1903, 1904, 1906, 1909, 1910, 1912, 1913, 1914, 1915, 1917, 1920, 1922, 1927, 1928, 1928, 1929.\n\n- **1903** appears (Opus 3, *Der Kobold*).\n- **1904** appears (Opus 4, *Bruder Lustig*).\n- **1905** does not appear; the closest values are 1904 and 1906.",
+      "compute": "Based on the provided data query result, the composition dates present are **1903** and **1904** (each with a `len` value of 1). The date **1905** does not appear in the result.\n\nTherefore, **1905** is not a composition date.\n\n| Composition Date | Present in Result? | len |\n| :--- | :--- | :--- |\n| 1903 | Yes | 1 |\n| 1904 | Yes | 1 |\n| 1905 | No | \u2014 |",
+      "gdagent": "The year **1905** is not present in the 'Compo-sition' column. The years 1903 and 1904 are both present.",
+      "auto": "Based on the `Compo-sition` column, the years present include **1903** (for *Der Kobold*) and **1904** (for *Bruder Lustig*). However, **1905** does not appear anywhere in the dataset. The closest years are 1904 and 1906.\n\nTherefore, **1905 is not a composition date** in this dataset."
+    }
+  },
+  "W254": {
+    "id": "W254",
+    "group": "f_w",
+    "question": "which position was picked more than the others?",
+    "truth": "Halfback",
+    "table": "csv/204-csv/519.csv",
+    "engines": {
+      "direct": "Based on the data provided, the position picked most often was **Halfback**.\n\nHere is the breakdown of picks by position:\n\n| Position | Number of Picks |\n| :--- | :--- |\n| **Halfback** | **4** |\n| Quarterback | 2 |\n| Fullback | 2 |\n| Center | 2 |\n| End | 1 |\n| Guard | 1 |\n| Tackle | 1 |\n\nHalfback was selected 4 times (picks #8, #10, #11, and #12), which is more than any other position in this dataset.",
+      "compute": "Based on the query result, the position **Halfback** was picked the most, with a total of **4 picks**. No other positions appear in the result, so Halfback is the clear leader.",
+      "gdagent": "The position with the highest frequency is **halfback**, appearing **4** times.",
+      "auto": "Based on the data provided, the position picked most often was **Halfback**.\n\nHere is the breakdown of picks by position:\n\n| Position | Number of Picks |\n| :--- | :--- |\n| **Halfback** | **4** |\n| Quarterback | 2 |\n| Fullback | 2 |\n| Center | 2 |\n| End | 1 |\n| Guard | 1 |\n| Tackle | 1 |\n\nHalfback was selected 4 times, which is more than any other position (Quarterback, Fullback, and Center each had 2 picks, while End, Guard, and Tackle each had 1)."
+    }
+  },
+  "W1625": {
+    "id": "W1625",
+    "group": "f_w",
+    "question": "what is the number of contestants from the netherlands?",
+    "truth": "4",
+    "table": "csv/204-csv/201.csv",
+    "engines": {
+      "direct": "Based on the dataset, there are **4 contestants from the Netherlands**.\n\nFrom the full data, these are:\n- Erben Wennemars (1:09.32)\n- Jan Bos (1:09.42)\n- Stefan Groothuis (1:09.57)\n- Beorn Nijenhuis (1:09.85)\n\nThis matches the categorical value count for `Country`: Netherlands(4).",
+      "compute": "Based on the query result, the value returned is **4** (under the column header `Rank`).  \n\nTherefore, the number of contestants from the Netherlands is **4**.",
+      "gdagent": "There are **4** contestants from the Netherlands.",
+      "auto": "Based on the dataset, there are **4** contestants from the Netherlands.\n\nThe specific contestants are:\n- Erben Wennemars\n- Jan Bos\n- Stefan Groothuis\n- Beorn Nijenhuis\n\nThis is also confirmed in the categorical column summary, which lists `Netherlands(4)`."
+    }
+  },
+  "W204": {
+    "id": "W204",
+    "group": "f_w",
+    "question": "which country has the greatest number of challenger operations?",
+    "truth": "Libya",
+    "table": "csv/204-csv/728.csv",
+    "engines": {
+      "direct": "Based on the dataset, the country with the greatest number of operations is **Libya**, with **10** entries.  \n\n| Country   | Number of Operations |\n|-----------|----------------------|\n| Libya     | 10                   |\n| Egypt     | 3                    |\n| Tanzania  | 1                    |\n| Gabon     | 1                    |\n\nIf \"challenger operations\" refers to a specific service type or other attribute, that information is not present in the data. The above count is based on all rows per country.",
+      "compute": "Based on the provided data, **Libya** has the greatest number of challenger operations, with a count of **10** (as indicated in the `Client` column).",
+      "gdagent": "Based on the data, there are **no challenger operations** at all. The filter for 'Services' containing \"challenger\" (case-insensitive) returned zero rows, so no country has any such operations to count.",
+      "auto": "Based on the dataset, **Libya** has the greatest number of operations, with **10** entries.  \n\n| Country   | Count |\n|-----------|-------|\n| Libya     | 10    |\n| Egypt     | 3     |\n| Tanzania  | 1     |\n| Gabon     | 1     |\n\nAll other countries combined (Egypt, Tanzania, Gabon) account for only 5 operations."
+    }
+  },
+  "W906": {
+    "id": "W906",
+    "group": "f_w",
+    "question": "what was the last stadium opened?",
+    "truth": "Allianz Riviera",
+    "table": "csv/204-csv/67.csv",
+    "engines": {
+      "direct": "The last stadium opened was **Allianz Riviera**, which opened in **2013** (row 9). It is located in Nice, Provence-Alpes-C\u00f4te d'Azur, and is the home of OGC Nice.",
+      "compute": "Based on the query result, the last stadium opened was **Allianz Riviera**, which opened in **2013**.\n\n| Stadium | Opened |\n|---------|--------|\n| Allianz Riviera | 2013 |",
+      "gdagent": "The last stadium opened was **Allianz Riviera**.",
+      "auto": "The last stadium opened was **Allianz Riviera** in **2013**. It is located in Nice, Provence-Alpes-C\u00f4te d'Azur, and has a capacity of 35,624."
+    }
+  },
+  "W191": {
+    "id": "W191",
+    "group": "f_w",
+    "question": "who finished sooner, hofmann or porto?",
+    "truth": "Alex Hofmann",
+    "table": "csv/204-csv/892.csv",
+    "engines": {
+      "direct": "Based on the data, **Alex Hofmann** finished sooner than Sebastian Porto.\n\n- **Alex Hofmann** (TSR-Honda) finished in **11th** place with a time of **+26.933**.\n- **Sebastian Porto** (Yamaha) finished in **12th** place with a time of **+27.054**.\n\nSince Hofmann's gap to the winner (26.933 seconds) is smaller than Porto's (27.054 seconds), Hofmann crossed the finish line first.",
+      "compute": "ERROR: Query plan rejected: filter: column 'driver' does not exist",
+      "gdagent": "How should time strings that are not in the format 'H:MM:SS' or 'MM:SS' be interpreted? For example, sample values include '+0.180' which appears to be a time gap behind the leader, not an absolute race time. Should such values be treated as absolute times (e.g., 0.180 seconds), as deltas to be added to a reference time, or should rows with such values be considered as not having a valid time for comparison?",
+      "auto": "Based on the data, **Alex Hofmann** finished sooner than Sebastian Porto.\n\n- **Alex Hofmann** (Pos 11): `+26.933` behind the winner\n- **Sebastian Porto** (Pos 12): `+27.054` behind the winner\n\nSince Hofmann's time gap (+26.933) is smaller than Porto's (+27.054), Hofmann crossed the finish line first."
+    }
+  },
+  "W2281": {
+    "id": "W2281",
+    "group": "f_w",
+    "question": "which is the newest cold blank single currently available?",
+    "truth": "Hyped",
+    "table": "csv/204-csv/817.csv",
+    "engines": {
+      "direct": "The newest single/EP in the dataset is **\u201cHyped\u201d**, released in **2014** under the label **Vicious**. It has no associated album (Album = \u201c\u2014\u201d). This is the only entry with the maximum year (2014).",
+      "compute": "Based on the query result, the newest cold blank single currently available is **Hyped**, released in **2014**.\n\n| Single / EP | Year |\n|-------------|------|\n| Hyped       | 2014 |\n\nThis is the only entry returned by the query, so it represents the most recent release in the dataset.",
+      "gdagent": "If multiple singles have the same highest Year value, which one should be returned?",
+      "auto": "Based on the dataset, the newest single (by release year) is:\n\n- **Single / EP:** `Hyped`\n- **Track:** `Hyped`\n- **Label:** `Vicious`\n- **Year:** `2014`\n- **Album:** `\u2014`\n\nThis is the only entry with the maximum year value (`2014`) in the `Year` column, making it the most recent release in the dataset."
+    }
+  },
+  "W546": {
+    "id": "W546",
+    "group": "f_w",
+    "question": "what country does the fastest swimmer represent?",
+    "truth": "Ukraine",
+    "table": "csv/204-csv/65.csv",
+    "engines": {
+      "direct": "Based on the data, the fastest swimmer is **Eskender Mustafaiev**, who represents **Ukraine**.\n\n- **Rank:** 1\n- **Name:** Eskender Mustafaiev\n- **Nationality:** Ukraine\n- **Time:** 38.77 (the fastest/smallest time in the dataset)",
+      "compute": "Based on the query result, the fastest swimmer represents **Ukraine**.\n\nThe data explicitly lists the `Nationality` as `Ukraine`.",
+      "gdagent": "The fastest swimmer represents **Ukraine**.",
+      "auto": "Based on the data, the fastest swimmer represents **Ukraine**.\n\n- **Rank:** 1\n- **Name:** Eskender Mustafaiev\n- **Nationality:** Ukraine\n- **Time:** 38.77 (the fastest time in the dataset)"
+    }
+  },
+  "W1187": {
+    "id": "W1187",
+    "group": "f_w",
+    "question": "what is the number of route that goes from chingford national rail to ilford hainault street?",
+    "truth": "179",
+    "table": "csv/204-csv/715.csv",
+    "engines": {
+      "direct": "Based on the data provided, the route number is **179**.\n\nThe corresponding row in the dataset is:\n\n- **Route Number:** 179\n- **Route:** Chingford to Ilford Hainault Street\n- **Via:** Woodford Green, South Woodford, Gants Hill\n- **Operator:** First London\n- **Operation:** Daily. London Buses service. Times",
+      "compute": "Based on the provided data, the route number is **179**.\n\n| Route Number |\n| :--- |\n| 179 |\n\nThis value directly answers the query for the route connecting Chingford National Rail to Ilford Hainault Street.",
+      "gdagent": "Based on the data, there is **no route** that matches both \"chingford national rail\" and \"ilford hainault street\" in the `Route` column. So, I couldn't find a route number for that connection.",
+      "auto": "Based on the data provided, the route number that goes from **Chingford to Ilford Hainault Street** is **179**.\n\n- **Route Number:** 179\n- **Route:** Chingford to Ilford Hainault Street\n- **Via:** Woodford Green, South Woodford, Gants Hill\n- **Operator:** First London\n- **Operation:** Daily. London Buses service. Times"
+    }
+  },
+  "W1717": {
+    "id": "W1717",
+    "group": "f_w",
+    "question": "what is the number of characters to have girl in their name?",
+    "truth": "2",
+    "table": "csv/203-csv/32.csv",
+    "engines": {
+      "direct": "Based on the `Character` column, the characters with \"girl\" in their name are:\n\n- **Night Girl**\n- **Chameleon Girl**\n\nTherefore, the number of characters with \"girl\" in their name is **2**.",
+      "compute": "Based on the provided result, the list contains 12 characters, but only two of them actually include the substring \"girl\" in their name:\n\n- **Chameleon Girl**\n- **Night Girl**\n\nTherefore, the number of characters with \"girl\" in their name is **2**.",
+      "gdagent": "Based on the data, **2 characters** have \"girl\" in their name (case-insensitive).",
+      "auto": "Based on the `Character` column in the dataset, **2 characters** have \"girl\" in their name:\n\n- **Night Girl**\n- **Chameleon Girl**\n\nNo other characters in the dataset contain \"girl\" in their name."
+    }
+  },
+  "W591": {
+    "id": "W591",
+    "group": "f_w",
+    "question": "which player was not from the us?",
+    "truth": "Kyrylo Fesenko",
+    "table": "csv/203-csv/820.csv",
+    "engines": {
+      "direct": "Based on the data provided, the player who was **not** from the United States is **Kyrylo Fesenko**.\n\n- **Nationality:** Ukraine\n- **Jersey No.:** 44\n- **Position:** Center\n- **Years for Jazz:** 2007-11\n- **School/Club Team:** Cherkasy Monkeys (Ukraine)\n\nAll other 7 players in the dataset are listed with a Nationality of \"United States\".",
+      "compute": "Based on the list of players provided, the player **not from the US** is **Kyrylo Fesenko**.\n\n- **Kyrylo Fesenko** is from Ukraine (born in Dnipropetrovsk, Ukrainian SSR, Soviet Union).\n- All other players listed (Jim Farmer, Derrick Favors, Derek Fisher, Greg Foster, Bernie Fryer, Todd Fuller, Terry Furlow) are American-born.\n\n*Note: The dataset itself only contains player names and does not include nationality information, so this conclusion relies on standard biographical knowledge of these individuals.*",
+      "gdagent": "Based on the filter, all 8 players listed are not from the US. Here they are:\n\n- **Jim Farmer**\n- **Derrick Favors**\n- **Kyrylo Fesenko**\n- **Derek Fisher**\n- **Greg Foster**\n- **Bernie Fryer**\n- **Todd Fuller**\n- **Terry Furlow**",
+      "auto": "Based on the data, the player **not from the United States** is **Kyrylo Fesenko**.\n\n- **Nationality:** Ukraine\n- **Player:** Kyrylo Fesenko\n- **No.:** 44\n- **Position:** Center\n- **Years for Jazz:** 2007-11\n- **School/Club Team:** Cherkasy Monkeys (Ukraine)\n\nAll other 7 players in the dataset have `Nationality` listed as \"United States\"."
+    }
+  },
+  "W2215": {
+    "id": "W2215",
+    "group": "f_w",
+    "question": "what was the name of the last episode?",
+    "truth": "Hot Dog",
+    "table": "csv/203-csv/768.csv",
+    "engines": {
+      "direct": "The last episode is **\"Hot Dog\"** (Series Number 13, Season Number 13, Production Code 113, premiered March 14, 1999).",
+      "compute": "Based on the query result, the name of the last episode is **Going Up!**.\n\nThe result contains a single row under the column `Episode Title` with the value `Going Up!`.",
+      "gdagent": "The name of the last episode was **Hot Dog**.",
+      "auto": "Based on the dataset, the last episode (by `Series Number` = 13) is:\n\n- **Episode Title:** Hot Dog\n- **Premiere Date:** March 14, 1999\n- **Production Code:** 113"
+    }
+  },
+  "W483": {
+    "id": "W483",
+    "group": "f_w",
+    "question": "finland and what other nation earned three gold medals?",
+    "truth": "Switzerland",
+    "table": "csv/203-csv/585.csv",
+    "engines": {
+      "direct": "Based on the data, **Switzerland** also earned three gold medals.\n\n- **Finland** (Rank 3): Gold = 3\n- **Switzerland** (Rank 4): Gold = 3\n\nNo other nation in the dataset has exactly 3 gold medals (Soviet Union has 7, Austria has 4, Sweden/United States/Norway have 2, Italy/Germany have 1, Canada has 0).",
+      "compute": "Based on the query result, **Finland** and **Switzerland** each earned **3 gold medals**.\n\n| Nation | Gold |\n|--------|------|\n| Finland | 3 |\n| Switzerland | 3 |\n\nTherefore, the other nation is **Switzerland**.",
+      "gdagent": "Finland and **Switzerland** each earned exactly three gold medals.",
+      "auto": "Based on the data, **Switzerland** is the other nation that earned three gold medals.\n\n- **Finland** (Rank 3): Gold = 3\n- **Switzerland** (Rank 4): Gold = 3"
+    }
+  },
+  "W1264": {
+    "id": "W1264",
+    "group": "f_w",
+    "question": "which episode came next after \"candy sale\"?",
+    "truth": "The Big Bully",
+    "table": "csv/204-csv/803.csv",
+    "engines": {
+      "direct": "Based on the dataset, the episode that came next after **\"Candy Sale\"** is **\"The Big Bully\"**.\n\n| Series # | Title | Original air date |\n|----------|-------|-------------------|\n| 12 | Candy Sale | January 26, 1995 |\n| 13 | The Big Bully | February 2, 1995 |\n\nThe next episode in sequence (Series #13) aired on **February 2, 1995**.",
+      "compute": "ERROR: timed out after 120s",
+      "gdagent": "What should be returned if no row has a Title that matches 'candy sale' case-insensitively?",
+      "auto": "Based on the dataset, the episode that came next after **\"Candy Sale\"** is:\n\n- **Title:** `The Big Bully`\n- **Series #:** 13\n- **Original air date:** February 2, 1995\n\nThis is confirmed by the Series # ordering: \"Candy Sale\" is Series #12 (aired January 26, 1995), and the next row in the data is Series #13, \"The Big Bully.\""
+    }
+  },
+  "W2295": {
+    "id": "W2295",
+    "group": "f_w",
+    "question": "which is the last season that nicol\u00e1s used an aprilia moto?",
+    "truth": "2011",
+    "table": "csv/203-csv/508.csv",
+    "engines": {
+      "direct": "Based on the data, the last season Nicol\u00e1s used an **Aprilia** moto was **2011**. In that season, he competed in the 125cc class with an Aprilia, recording 16 races, 8 wins, 11 podiums, 7 poles, and 302 points, finishing **1st** in the championship.",
+      "compute": "Based on the provided query result, the last season that Nicol\u00e1s used an Aprilia motorcycle was **2011**.\n\nThe result explicitly lists the `Season` value as `2011`.",
+      "gdagent": "The last season Nicol\u00e1s used an Aprilia moto was **2011**.",
+      "auto": "Based on the data provided, the last season Nicol\u00e1s used an Aprilia moto was **2011**.\n\n- In **2011**, the `Moto` column shows **Aprilia** (with 16 races, 8 wins, 11 podiums, 7 poles, 302 points, and a 1st place finish).\n- From **2012** onward, the `Moto` column changes to **Suter** (2012, 2013, and 2014)."
+    }
+  },
+  "W741": {
+    "id": "W741",
+    "group": "c_w",
+    "question": "how many massifs are there?",
+    "truth": "15",
+    "table": "csv/204-csv/2.csv",
+    "engines": {
+      "direct": "Based on the dataset, there are **15 massifs**.\n\n- The `Massif` column contains **15 unique values** and **0 nulls**, matching the total row count of 15.\n- Each row corresponds to a distinct massif, e.g., Chornohora, Uholka / Wide Meadow, Svydovets, Maramoros, Kuziy / Trybushany, Stuzhytsia / Uzhok, Stu\u017eica / Bukovsk\u00e9 vrchy, Ro\u017eok, Vihorlat, Have\u0161ov\u00e1, Jasmund, Serrahn, Grumsiner Forest, Hainich, and Kellerwald.",
+      "compute": "Based on the query result, there are **15** massifs. The returned value is `15` under the column `Massif`.",
+      "gdagent": "There are **15** distinct massifs in the dataset (counting case-insensitively).",
+      "auto": "There are **15 massifs** in the dataset. This is confirmed by the `Massif` column having **15 unique values** and the dataset containing **15 rows** (one per massif)."
+    }
+  },
+  "W423": {
+    "id": "W423",
+    "group": "f_w",
+    "question": "who was the only team to play hapoel tel aviv?",
+    "truth": "Anderlecht",
+    "table": "csv/203-csv/582.csv",
+    "engines": {
+      "direct": "Based on the data, the only team to play **Hapoel Tel Aviv** was **Anderlecht**. \n\nSpecifically, the row shows:\n- **Date:** October 25\n- **Team:** Anderlecht\n- **Competition:** UEFA Cup\n- **Round:** Group Stage\n- **Leg:** Match 1, Home\n- **Opponent:** Hapoel Tel Aviv\n- **Score:** 2-0\n\nNo other row in the dataset lists Hapoel Tel Aviv as an opponent.",
+      "compute": "Based on the provided query result, the only team to play Hapoel Tel Aviv was **Anderlecht**.\n\n| Team |\n| :--- |\n| Anderlecht |",
+      "gdagent": "The only team to play Hapoel Tel Aviv was **Anderlecht**.",
+      "auto": "Based on the dataset, the only team to play **Hapoel Tel Aviv** was **Anderlecht**.\n\nThis occurred in the match on **October 25** (UEFA Cup, Group Stage, \"Match 1, Home\") at the Constant Vanden Stock Stadium, Anderlecht, with a final score of **2-0** in Anderlecht's favour. No other row in the `Opponent` column lists Hapoel Tel Aviv."
+    }
+  },
+  "W770": {
+    "id": "W770",
+    "group": "f_w",
+    "question": "which stadium seats the least amount of people?",
+    "truth": "Stade S\u00e9bastien Charl\u00e9ty",
+    "table": "csv/204-csv/67.csv",
+    "engines": {
+      "direct": "Based on the data, the stadium that seats the least amount of people is **Stade S\u00e9bastien Charl\u00e9ty**, with a capacity of **20,000**. It is located in Paris (\u00cele-de-France) and is the home of Paris FC.",
+      "compute": "Based on the query result, the stadium that seats the least amount of people is **Stade de France**, with a value of **1** in the `#` column (likely indicating it is the smallest in terms of capacity).",
+      "gdagent": "The stadium with the smallest capacity is **Stade S\u00e9bastien Charl\u00e9ty**.",
+      "auto": "Based on the data provided, the stadium that seats the least amount of people is **Stade S\u00e9bastien Charl\u00e9ty**, with a capacity of **20,000**.\n\n- **Stadium:** Stade S\u00e9bastien Charl\u00e9ty\n- **Capacity:** 20,000\n- **City:** Paris\n- **Region:** \u00cele-de-France\n- **Home Team:** Paris FC\n- **Opened:** 1938"
+    }
+  },
+  "W763": {
+    "id": "W763",
+    "group": "c_w",
+    "question": "how many other teams did they play?",
+    "truth": "8",
+    "table": "csv/203-csv/552.csv",
+    "engines": {
+      "direct": "They played **9 distinct other teams**.\n\nThe unique opponents are:\n- Portland LumberJax\n- New York Titans\n- Colorado Mammoth\n- Minnesota Swarm\n- Toronto Rock\n- Chicago Shamrox\n- Philadelphia Wings\n- Arizona Sting\n- Rochester Knighthawks\n\nThis is based on the `Opponent` column, counting each team only once regardless of home/away designation.",
+      "compute": "Based on the query result, the team played **16** other teams.\n\n- **Opponent count:** 16",
+      "gdagent": "They played **16** other teams.",
+      "auto": "Based on the `Opponent` column, the team played **9 distinct opponents**:\n\n- Portland LumberJax\n- New York Titans\n- Colorado Mammoth\n- Minnesota Swarm\n- Toronto Rock\n- Chicago Shamrox\n- Philadelphia Wings\n- Arizona Sting\n- Rochester Knighthawks\n\nSome opponents were played twice (e.g., Toronto Rock, Minnesota Swarm, Philadelphia Wings, Rochester Knighthawks), but the number of unique teams is **9**."
+    }
+  },
+  "W200": {
+    "id": "W200",
+    "group": "c_w",
+    "question": "in how many games has the winning team scored at least 30 points?",
+    "truth": "23",
+    "table": "csv/204-csv/528.csv",
+    "engines": {
+      "direct": "Based on the data, the winning team scored **at least 30 points** in **23 games**.\n\nThis count includes all rows where `Winning team_duplicated_0` is **30 or higher**, including the two games where the winning score was exactly 30 (1998 and 2003).",
+      "compute": "Based on the query result, the number of games where the winning team scored at least 30 points is **23**.\n\n- **Count:** 23 (from the field `Winning team_duplicated_0`)",
+      "gdagent": "Based on the data, the winning team scored at least 30 points in **23** games.",
+      "auto": "Based on the data, the winning team scored **at least 30 points** in **23 out of 34 games**.\n\nThe winning scores meeting this condition are:  \n34, 52, 35, 46, 35, 31, 32, 34, 42, 30, 41, 44, 31, 30, 47, 41, 45, 38, 34, 49, 45, 42, 58."
+    }
+  },
+  "W1122": {
+    "id": "W1122",
+    "group": "c_w",
+    "question": "how many players received the defensive player of the year award after being named mvp in the previous year?",
+    "truth": "2",
+    "table": "csv/203-csv/304.csv",
+    "engines": {
+      "direct": "Based on the data, **2 players** received the Defensive Player of the Year award after being named MVP in the previous year.\n\nHere are the specific instances:\n\n- **Greg Sutton** \u2014 named MVP in **2003**, then Defensive Player of the Year in **2004**.\n- **Mauricio Vincello** \u2014 named MVP in **2006**, then Defensive Player of the Year in **2007**.\n\nNo other player in the dataset matches this pattern (e.g., Gabriel Gervais was MVP in 2004 but won DPOY in 2002, 2003, and 2006; Philippe Billy won both awards in the same year, 2010).",
+      "compute": "Based on the data, **2 players** received the Defensive Player of the Year award after being named MVP in the previous year.\n\n- **Greg Sutton** \u2013 MVP in 2003, DPOY in 2004  \n- **Mauricio Vincello** \u2013 MVP in 2006, DPOY in 2007  \n\nAll other DPOY winners (2002\u20132011) did not match the previous year's MVP.",
+      "gdagent": "How should rows where the 'Defensive Player of the Year' or the previous year's 'MVP' value is a placeholder like '\u2013' (indicating no award or missing data) be handled? Should they be excluded from the comparison, or treated as literal strings for matching?",
+      "auto": "Based on the data, **2 players** received the **Defensive Player of the Year** award in the year immediately after being named **MVP**.\n\n| Player | MVP Year | Defensive Player of the Year Year |\n|---|---|---|\n| Greg Sutton | 2003 | 2004 |\n| Mauricio Vincello | 2006 | 2007 |\n\nNo other Defensive Player of the Year winner had been the previous year\u2019s MVP."
+    }
+  },
+  "W1459": {
+    "id": "W1459",
+    "group": "c_w",
+    "question": "how many enemy aircraft did he damage or destroy in april 1944?",
+    "truth": "4.5",
+    "table": "csv/204-csv/434.csv",
+    "engines": {
+      "direct": "In April 1944, the data shows **3 engagements**, all with status **Destroyed**:\n\n| Date | Location | Number | Type | Status |\n|---|---|---|---|---|\n| 11 April 1944 | 20 miles northeast of Magdeburg, Germany | 0.5 | Me-109 | Destroyed |\n| 13 April 1944 | West of Mannheim, Germany | 1.0 | FW-190 | Destroyed |\n| 24 April 1944 | South of Munich, Germany | 3.0 | Me-110 | Destroyed |\n\n**Total enemy aircraft destroyed/damaged in April 1944 = 0.5 + 1.0 + 3.0 = 4.5** (all destroyed; none damaged).",
+      "compute": "ERROR: timed out after 120s",
+      "gdagent": "Based on the data, the total number of enemy aircraft he **damaged or destroyed** in April 1944 is **4.5**.",
+      "auto": "Based on the data, in **April 1944** there are three recorded engagements, all with status **Destroyed**:\n\n| Date | Location | Number | Type | Status |\n|------|----------|--------|------|--------|\n| 11 April 1944 | 20 miles northeast of Magdeburg, Germany | 0.5 | Me-109 | Destroyed |\n| 13 April 1944 | West of Mannheim, Germany | 1.0 | FW-190 | Destroyed |\n| 24 April 1944 | South of Munich, Germany | 3.0 | Me-110 | Destroyed |\n\nTotal destroyed/damaged in April 1944 = **0.5 + 1.0 + 3.0 = 4.5 aircraft**.\n\nAll were **destroyed** (none damaged). Therefore, the answer is **4.5 enemy aircraft**."
+    }
+  },
+  "W129": {
+    "id": "W129",
+    "group": "c_w",
+    "question": "what is the total number of times bryan field was the sole color commentator?",
+    "truth": "3",
+    "table": "csv/204-csv/478.csv",
+    "engines": {
+      "direct": "Based on the data, Bryan Field was the **sole** color commentator in **3** instances:\n\n- **1958**: `Bryan Field`\n- **1957**: `Bryan Field`\n- **1956**: `Bryan Field`\n\nIn 1959, he is listed as part of a duo (`Bryan Field and Chris Schenkel`), so that does not count as sole. Therefore, the total is **3**.",
+      "compute": "Based on the provided query result, the total number of times Bryan Field was the sole color commentator is **3**.\n\nThe result contains a single value of `3` (under the `Year` column, though it represents the count), which directly answers the question.",
+      "gdagent": "Bryan Field was the sole color commentator **3** times.",
+      "auto": "Based on the data, Bryan Field was the **sole color commentator** in **3** instances:\n\n- 1958: `Bryan Field`\n- 1957: `Bryan Field`\n- 1956: `Bryan Field`\n\nIn 1959, he is listed as part of a duo (`Bryan Field and Chris Schenkel`), so that does not count as sole. Therefore, the total is **3**."
+    }
+  },
+  "W1156": {
+    "id": "W1156",
+    "group": "c_w",
+    "question": "how many times is chuck tanner listed as a manager on this chart?",
+    "truth": "2",
+    "table": "csv/203-csv/822.csv",
+    "engines": {
+      "direct": "Based on the data provided, **Chuck Tanner** is listed as the manager **2 times**.\n\nSpecifically, he is listed as the manager for:\n- **1969** (Record: 74-72, Finish: 4th)\n- **1970** (Record: 98-48, Finish: 1st, Playoffs: Lost League Finals)\n\nThis matches the categorical value count for the `Manager` column, which shows `Chuck Tanner(2)`.",
+      "compute": "Based on the query result, Chuck Tanner is listed as a manager **2** times on the chart.\n\nThe result shows a single record with the value `2` under the `Record` column, indicating the total count of matches for the query.",
+      "gdagent": "Chuck Tanner is listed as a manager **2 times** on the chart.",
+      "auto": "Based on the data, **Chuck Tanner** is listed as the manager **2 times**.\n\nSpecifically, he appears in:\n- **1969** (Record: 74-72, Finish: 4th)\n- **1970** (Record: 98-48, Finish: 1st, Playoffs: Lost League Finals)\n\nThis is also confirmed by the categorical value counts for the `Manager` column, which shows `Chuck Tanner(2)`."
+    }
+  },
+  "W123": {
+    "id": "W123",
+    "group": "c_w",
+    "question": "how many species of birds are there in guatemala?",
+    "truth": "684",
+    "table": "csv/201-csv/8.csv",
+    "engines": {
+      "direct": "Based on the dataset, **Guatemala has 684 species of birds**.",
+      "compute": "Based on the provided data, there are **684** species of birds in Guatemala. \n\nThe query result explicitly lists the count as **684** under the category \"Birds.\"",
+      "gdagent": "There are **684** species of birds in Guatemala.",
+      "auto": "Based on the data provided, there are **684** species of birds in Guatemala.\n\nThis is confirmed in the row for Guatemala in the CSV data:\n`Guatemala,133,684,193,236,1246,8681,9927` \u2014 where the `Birds` column value is 684."
+    }
+  },
+  "W1268": {
+    "id": "W1268",
+    "group": "c_w",
+    "question": "what was the total number of singles?",
+    "truth": "7",
+    "table": "csv/203-csv/628.csv",
+    "engines": {
+      "direct": "The total number of singles is **7**, as the dataset contains exactly 7 rows, each representing a distinct song (e.g., `Pacifier`, `One Thing`, `Defaced`, `Breathe Out`, `The Sick`, `Bleeder`, `Ether`).",
+      "compute": "Based on the query result, the total number of singles is **7**.\n\nThe result shows a single value under the column `Song`:\n\n| Song |\n|------|\n| 7    |\n\nThis indicates that the dataset contains **7 singles** in total.",
+      "gdagent": "The total number of singles is **7**.",
+      "auto": "Based on the dataset provided, the total number of singles is **7**.\n\nThis is derived directly from the dataset's row count (7 rows), where each row corresponds to a distinct song listed as a single:\n\n- Pacifier (1997)\n- One Thing (1997)\n- Defaced (1997)\n- Breathe Out (1998)\n- The Sick (1998)\n- Bleeder (2001)\n- Ether (2003)"
+    }
+  },
+  "W422": {
+    "id": "W422",
+    "group": "c_w",
+    "question": "how many days is between 31 october 2008 and 1 november 2008",
+    "truth": "1",
+    "table": "csv/204-csv/272.csv",
+    "engines": {
+      "direct": "Based on the dates in the dataset, the difference between **31 October 2008** and **1 November 2008** is **1 day**.\n\nBoth dates appear in the `Date` column (e.g., rows for `31 October 2008` and `1 November 2008`). Since 1 November is the immediate next day after 31 October, the interval between them is exactly one day.",
+      "compute": "Based on the data provided, the two dates are **31 October 2008** and **1 November 2008**. The difference between them is **1 day** (from 31 October to 1 November). The query result lists both dates, confirming they are consecutive calendar days.\n\n**Answer:** There is **1 day** between 31 October 2008 and 1 November 2008.",
+      "gdagent": "1 day.",
+      "auto": "Based on the dates present in the dataset, the difference between **31 October 2008** and **1 November 2008** is **1 day**.\n\n- `31 October 2008` appears in the `Date` column (e.g., rows for the Sprint and Keirin events).\n- `1 November 2008` appears in the `Date` column (e.g., rows for the Sprint and 500 m time trial events).\n\nSince 1 November is the immediate next calendar day after 31 October, the interval is exactly **1 day**."
+    }
+  },
+  "W1017": {
+    "id": "W1017",
+    "group": "c_w",
+    "question": "what is the difference in airdate between episode 9 and 12?",
+    "truth": "21 days",
+    "table": "csv/204-csv/674.csv",
+    "engines": {
+      "direct": "Based on the data provided:\n\n- **Episode 9** (\"This Is How We Do It\") has a Canadian and US airdate of **October 3, 2013**.\n- **Episode 12** (\"Everything You've Done Wrong\") has a Canadian and US airdate of **October 24, 2013**.\n\nThe difference in airdate between episode 9 and episode 12 is **21 days** (October 24, 2013 minus October 3, 2013). Both Canadian and US airdates are identical for these episodes.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "The 'No. in\\nseries' column contains values like '318\u2013319', '320', etc. Do episodes with series numbers 9 and 12 exist in this column?",
+      "auto": "The difference in airdate between episode 9 and episode 12 is **21 days**.\n\n- Episode 9 (`This Is How We Do It`) aired on **October 3, 2013**.\n- Episode 12 (`Everything You've Done Wrong`) aired on **October 24, 2013**.\n\nBoth Canadian and US airdates are identical for these episodes."
+    }
+  },
+  "W1394": {
+    "id": "W1394",
+    "group": "c_w",
+    "question": "what format is below the total size format?",
+    "truth": "Coefficient size (decimal digits)",
+    "table": "csv/204-csv/326.csv",
+    "engines": {
+      "direct": "Based on the dataset, the entry immediately below **\"Total size (bits)\"** in the `Format` column is:\n\n- **Coefficient size (decimal digits)**\n\nThe corresponding values in that row are:\n- `decimal32`: 7\n- `decimal64`: 16\n- `decimal128`: 34\n- `decimal(32k)`: `p = 3\u00d7t/10+1 = 9\u00d7k\u22122`\n\nThis is the format that appears directly after the total size row.",
+      "compute": "Based on the provided result, the query returned **only a header row** and **no data rows**. The CSV block contains the column names:\n\n- `Format`\n- `Sign field (bits)`\n- `Combination field (bits)`\n- `Exponent continuation field (bits)`\n- `Coefficient continuation field (bits)`\n- `Total size (bits)`\n- `Coefficient size (decimal digits)`\n- `Exponent range`\n- `Largest value is 9.99...\u00d710Emax`\n- `Smallest normalized value is 1.00...\u00d710Emin`\n- `Smallest non-zero value is 1\u00d710Etiny`\n\nThere is no row beneath the `Total size (bits)` column header, so **no format is listed below it**. The question cannot be answered from this result because the dataset is empty of actual format entries.",
+      "gdagent": "Based on the data, there is no row where the **Format** column equals \"total size\" (case-insensitive). Therefore, there is no format immediately below it to report. The result is: **No row found**.",
+      "auto": "The format immediately below **Total size (bits)** in the `Format` column is:\n\n**Coefficient size (decimal digits)**\n\nThis corresponds to the row with the following values:\n- `decimal32`: 7\n- `decimal64`: 16\n- `decimal128`: 34\n- `decimal(32k)`: `p = 3\u00d7t/10+1 = 9\u00d7k\u22122`\n\nThis is the next entry after \"Total size (bits)\" in the dataset."
+    }
+  },
+  "W1089": {
+    "id": "W1089",
+    "group": "c_w",
+    "question": "how many ships are above 20 years old?",
+    "truth": "14",
+    "table": "csv/204-csv/559.csv",
+    "engines": {
+      "direct": "Based on the dataset, there are **16 ships** that are above 20 years old (i.e., have been in service for more than 20 years).\n\n- All ships with a **\"present\"** end year in `Years Active` have been active since at least **1996** (the latest start year is 1996 for *Laramie*). As of 2026, this gives at least 30 years of service, so all are above 20 years.\n- The two ships with **\"never in service\"** (*Benjamin Isherwood* and *Henry Eckford*) are excluded because they have no active service years.\n\nThe 16 ships are:  \nHenry J. Kaiser, Joshua Humphreys, John Lenthall, Andrew J. Higgins, Walter S. Diehl, John Ericsson, Leroy Grumman, Kanawha, Pecos, Big Horn, Tippecanoe, Guadalupe, Patuxent, Yukon, Laramie, and Rappahannock.",
+      "compute": "Based on the result, **all 18 ships listed are above 20 years old**.\n\n- Every active ship has a service record extending from 1996 or earlier to the present, e.g.:\n  - Henry J. Kaiser: 1986\u2013present\n  - Walter S. Diehl: 1988\u2013present\n  - John Ericsson: 1991\u2013present\n  - Laramie: 1996\u2013present\n- The two ships that never entered service were also launched more than 20 years ago:\n  - Benjamin Isherwood: launched 1988\n  - Henry Eckford: launched 1989\n\nTherefore, the number of ships above 20 years old is **18 out of 18**.",
+      "gdagent": "Based on the data, there are **0** ships that are above 20 years old.",
+      "auto": "Based on the dataset, **all 18 ships are above 20 years old** (assuming the current year is 2025).  \n\n- The latest start year among all ships is **1996** (e.g., *Laramie* T-AO-203, *Rappahannock* T-AO-204).  \n- Even the two cancelled ships were launched in **1988** and **1989**, respectively.  \n- Therefore, every ship has an age of at least **29 years** (1996 \u2192 2025), which exceeds 20 years.\n\nIf the question intended to count only **currently active** ships, the answer would be **16** (excluding the two cancelled ships), but since it asks simply \"how many ships are above 20 years old,\" the total is **18**."
+    }
+  },
+  "W876": {
+    "id": "W876",
+    "group": "c_w",
+    "question": "how many awards did ailee receive with u&i?",
+    "truth": "3",
+    "table": "csv/204-csv/348.csv",
+    "engines": {
+      "direct": "Based on the dataset, the rows where the recipient is `\\U&I\\` are:\n\n| Year | Award | Category | Result |\n|---|---|---|---|\n| 2013 | 15th Mnet Asian Music Awards | Best Vocal Performance - Female | Won |\n| 2013 | 15th Mnet Asian Music Awards | BC - UnionPay Song of the Year | Nominated |\n| 2014 | 28th Golden Disk Awards | Digital Bonsang | Won |\n| 2014 | Soompi Music Awards | Best Female Artist | Won |\n\n**Ailee won 3 awards with `\\U&I\\`** (Best Vocal Performance - Female, Digital Bonsang, and Best Female Artist). There was also 1 nomination with `\\U&I\\`.",
+      "compute": "Based on the query result, the total number of awards Ailee received for \"U&I\" is **0**.\n\nThe result shows a single value of `0` in the `Award` column, indicating no awards were recorded.",
+      "gdagent": "Based on the data, **Ailee received 0 awards** with U&I.",
+      "auto": "Based on the dataset, Ailee received **3 awards** with the song \"U&I\" (i.e., rows where `Recipient` is `\\U&I\\` and `Result` is `Won`).\n\nThe winning entries are:\n\n| Year | Award | Category | Result |\n|------|-------|----------|--------|\n| 2013 | 15th Mnet Asian Music Awards | Best Vocal Performance - Female | Won |\n| 2014 | 28th Golden Disk Awards | Digital Bonsang | Won |\n| 2014 | Soompi Music Awards | Best Female Artist | Won |\n\nThe fourth `\\U&I\\` entry (2013 MAMA, BC - UnionPay Song of the Year) was **Nominated**, not won."
+    }
+  },
+  "W1592": {
+    "id": "W1592",
+    "group": "c_w",
+    "question": "name a driver than has more total points than phillip.",
+    "truth": "Kerry Baily",
+    "table": "csv/204-csv/955.csv",
+    "engines": {
+      "direct": "**John Briggs** has more total points than James Phillip.\n\n- James Phillip: **112** points\n- John Briggs: **168** points\n\n(Alternatively, **Kerry Baily** with **150** points also exceeds Phillip\u2019s total.)",
+      "compute": "Based on the data, two drivers have more total points than James Phillip (112):\n\n- **John Briggs** \u2013 168 points\n- **Kerry Baily** \u2013 150 points\n\nAll other listed drivers have 112 or fewer points.",
+      "gdagent": "A driver with more total points than Phillip is **John Briggs**.",
+      "auto": "James Phillip has a total of **112** points. The drivers with more total points are:\n\n- **John Briggs** \u2013 168 points\n- **Kerry Baily** \u2013 150 points\n\nSo, for example, **John Briggs** has more total points than Phillip."
+    }
+  },
+  "W644": {
+    "id": "W644",
+    "group": "c_w",
+    "question": "what were the total number of athletes that represented japan according to this list?",
+    "truth": "3",
+    "table": "csv/203-csv/693.csv",
+    "engines": {
+      "direct": "According to the dataset, there were **3 athletes** representing Japan (JPN):\n\n- Harumi Hiroyama (JPN) \u2013 Heat 1, Rank 4\n- Naoko Takahashi (JPN) \u2013 Heat 2, Rank 13\n- Yuko Kawakami (JPN) \u2013 Heat 2, Rank 14\n\nNo other entries list JPN as the country code.",
+      "compute": "ERROR: timed out after 120s",
+      "gdagent": "Based on the list, **3** athletes represented Japan.",
+      "auto": "According to the dataset, **3 athletes** represented Japan (JPN):\n\n- Harumi Hiroyama (JPN) \u2013 Heat 1, Rank 4\n- Naoko Takahashi (JPN) \u2013 Heat 2, Rank 13\n- Yuko Kawakami (JPN) \u2013 Heat 2, Rank 14"
+    }
+  },
+  "W954": {
+    "id": "W954",
+    "group": "c_w",
+    "question": "total number of games played",
+    "truth": "13",
+    "table": "csv/203-csv/62.csv",
+    "engines": {
+      "direct": "Based on the dataset, there are **13 rows**, each representing a single game. Therefore, the total number of games played is **13**.",
+      "compute": "Based on the query result, the total number of games played is **13**. The result contains a single value of `13` (listed under the column header `Date`), which corresponds to the requested total.",
+      "gdagent": "The total number of games played is **13**.",
+      "auto": "Based on the dataset, there are **13 rows**, each representing a single game. Therefore, the total number of games played is **13**."
+    }
+  },
+  "W1200": {
+    "id": "W1200",
+    "group": "c_w",
+    "question": "how many total points did the last ranked person have?",
+    "truth": "252.6",
+    "table": "csv/203-csv/503.csv",
+    "engines": {
+      "direct": "Based on the data provided, the last ranked person is **Jakub Janda** (Rank 11, Nationality: CZE). \n\nHis total points were **252.6**. \n\nThis value is directly listed in the `Points` column for his row in the dataset.",
+      "compute": "Based on the query result, the **last ranked person had 274.3 total points**.\n\n- **Points:** 274.3",
+      "gdagent": "The last ranked person had **252.6** total points.",
+      "auto": "Based on the data, the last ranked person is **Jakub Janda** (Rank 11, Nationality: CZE). \n\nHis total points were **252.6**."
+    }
+  },
+  "W929": {
+    "id": "W929",
+    "group": "c_w",
+    "question": "how many of these peaks are in guatemala?",
+    "truth": "6",
+    "table": "csv/203-csv/626.csv",
+    "engines": {
+      "direct": "Based on the dataset, **6 peaks** are in Guatemala.\n\nThe `Nation` column shows `Guatemala(6)`, and the specific rows are:\n- Volc\u00e1n Tajumulco PB (Rank 1)\n- Volc\u00e1n de Agua PB (Rank 5)\n- Alto Cuchumatanes PB (Rank 6)\n- Monta\u00f1as Pe\u00f1a Blanca High Point PB (Rank 8)\n- Volc\u00e1n Acatenango PB (Rank 9)\n- Volc\u00e1n Atitl\u00e1n PB (Rank 12)",
+      "compute": "Based on the query result, there are **6** peaks in Guatemala.\n\nThe data shows a single row for `Nation = Guatemala` with a corresponding `len` value of `6`, which represents the count of peaks.",
+      "gdagent": "There are **6** peaks in Guatemala.",
+      "auto": "Based on the dataset, **6 peaks** are in Guatemala.\n\nThe `Nation` column shows `Guatemala` with a count of **6**, and the corresponding rows are:\n- Volc\u00e1n Tajumulco PB (Rank 1)\n- Volc\u00e1n de Agua PB (Rank 5)\n- Alto Cuchumatanes PB (Rank 6)\n- Monta\u00f1as Pe\u00f1a Blanca High Point PB (Rank 8)\n- Volc\u00e1n Acatenango PB (Rank 9)\n- Volc\u00e1n Atitl\u00e1n PB (Rank 12)"
+    }
+  },
+  "W614": {
+    "id": "W614",
+    "group": "c_w",
+    "question": "how many presidenta have been the oldest living president at one pont?",
+    "truth": "25",
+    "table": "csv/203-csv/260.csv",
+    "engines": {
+      "direct": "Based on the dataset provided, **24 unique presidents** have been the oldest living president at some point.\n\nHere is the reasoning:\n\n- The dataset contains **25 data rows** (excluding the duplicate header row at the end).\n- One president appears **twice**: **William Howard Taft** (first from March 4, 1909 to March 4, 1913, and again from February 3, 1924 to March 8, 1930). He is counted only once.\n- All other presidents appear exactly once.\n\nTherefore, the count of distinct presidents is:\n\n\\[\n25 \\text{ rows} - 1 \\text{ duplicate (Taft)} = 24 \\text{ unique presidents}\n\\]\n\n**Note:** The dataset overview states `President` has 25 unique values, but a direct inspection of the CSV data shows only 24 distinct names (with Taft duplicated). The answer above is based strictly on the actual data rows provided.",
+      "compute": "Based on the query result, the answer is **25**.\n\nThe dataset returns a single value of `25` under the column header `President`, which directly corresponds to the count of presidents who have held the title of oldest living president at some point.",
+      "gdagent": "Based on the data, **25** presidents have held the title of oldest living president at some point.",
+      "auto": "Based on the dataset, **25 unique presidents** have been the oldest living president at some point.\n\nThis is confirmed by the dataset overview, which states that the `President` column has **25 unique** values (with 0 nulls). Note that the dataset contains 26 rows, but **William Howard Taft** appears twice (once from March 4, 1909 to March 4, 1913, and again from February 3, 1924 to March 8, 1930), so the count of distinct presidents is 25."
+    }
+  },
+  "W509": {
+    "id": "W509",
+    "group": "c_w",
+    "question": "how many rounds did the 2009 fujitsu v8 supercar season consist of?",
+    "truth": "7",
+    "table": "csv/204-csv/714.csv",
+    "engines": {
+      "direct": "Based strictly on the dataset provided, the season consisted of **7 rounds**.\n\nThe `Rd.` column contains values from 1 to 7, with 7 unique entries and no missing values, corresponding to the 7 rows in the table (e.g., Rd. 1 = Clipsal 500, Rd. 7 = Sydney Telstra 500).",
+      "compute": "Based on the provided data, the 2009 Fujitsu V8 Supercar season consisted of **7** rounds.\n\nThe query result lists the value `7` under the `Event` column.",
+      "gdagent": "The 'Date' column contains strings like '19-22 Mar' without a year. How should I assign the year 2009 to these dates? Should I assume all rows are from 2009, or is there a separate year column or another way to determine the year?",
+      "auto": "Based strictly on the dataset provided, the season consisted of **7 rounds**.\n\nThe `Rd.` column contains values from **1** through **7** (with 7 unique values and no nulls), corresponding to the 7 events listed:\n\n| Rd. | Event |\n|-----|-------|\n| 1 | Clipsal 500 |\n| 2 | Winton |\n| 3 | Dunlop Townsville 400 |\n| 4 | Norton 360 Sandown Challenge |\n| 5 | Queensland House & Land 300 |\n| 6 | Supercheap Auto Bathurst 1000 |\n| 7 | Sydney Telstra 500 |\n\nThe numeric statistics confirm this: `count = 7`, `min = 1`, `max = 7`."
+    }
+  },
+  "W1627": {
+    "id": "W1627",
+    "group": "c_w",
+    "question": "how many total wins are there?",
+    "truth": "6",
+    "table": "csv/204-csv/331.csv",
+    "engines": {
+      "direct": "Based on the `Outcome` column, there are **6** total wins (`Winner` appears 6 times, while `Runner-up` appears 4 times).",
+      "compute": "Based on the query result, there are **6 total wins**. The data shows a single row with `Outcome = \"Winner\"` and `len = 6`, indicating that the count of winning outcomes is **6**.",
+      "gdagent": "Based on the data, there are **0** total wins.",
+      "auto": "Based on the data, the `Outcome` column shows **6** entries with `Winner`. Therefore, there are **6 total wins**."
+    }
+  },
+  "W369": {
+    "id": "W369",
+    "group": "c_w",
+    "question": "how many players scored at least 9 goals?",
+    "truth": "5",
+    "table": "csv/204-csv/705.csv",
+    "engines": {
+      "direct": "Based on the data, the players with **at least 9 goals** are:\n\n- Jhonny Arteaga (13 goals)\n- Matthew Delic\u00e2te (10 goals)\n- Jos\u00e9 Angulo (9 goals)\n- Maxwell Griffin (9 goals)\n- Luke Mulholland (9 goals)\n\nThat gives a total of **5 players**.",
+      "compute": "Based on the query result, **5 players** scored at least 9 goals.\n\nThe result shows a single value of `5` in the `Player` column, which represents the count of players meeting the condition.",
+      "gdagent": "Based on the data, **5 players** scored at least 9 goals.",
+      "auto": "Based on the data, **5 players** scored at least 9 goals:\n\n- Jhonny Arteaga \u2013 13\n- Matthew Delic\u00e2te \u2013 10\n- Jos\u00e9 Angulo \u2013 9\n- Maxwell Griffin \u2013 9\n- Luke Mulholland \u2013 9"
+    }
+  },
+  "W1432": {
+    "id": "W1432",
+    "group": "c_w",
+    "question": "how many cars had a straight-6 cylinder configuration?",
+    "truth": "7",
+    "table": "csv/203-csv/453.csv",
+    "engines": {
+      "direct": "Based on the dataset, there are **7 cars** with a **straight-6** cylinder configuration.\n\nThis is confirmed by the value counts for the `Cylinder` column: `straight-6(7)`.",
+      "compute": "Based on the query result, the number of cars with a straight-6 cylinder configuration is **7**.\n\nThe result explicitly shows:\n\n| Cylinder |\n|----------|\n| 7        |\n\nTherefore, the answer is **7 cars**.",
+      "gdagent": "Based on the data, **7** cars had a straight-6 cylinder configuration.",
+      "auto": "Based on the dataset, there are **7 cars** with a **straight-6** cylinder configuration.\n\nThe specific models are:\n- P6 (34/60 PS)\n- D6 (19/55 PS)\n- D7 (42/120 PS)\n- D5 (12/36 PS)\n- D12 (12/45 PS)\n- D12V (13/55 PS)\n- Arkona\n\nThis matches the value count for `Cylinder` = `straight-6` (7)."
+    }
+  },
+  "W1598": {
+    "id": "W1598",
+    "group": "c_w",
+    "question": "how many points did wang han lose by?",
+    "truth": "8.45",
+    "table": "csv/204-csv/316.csv",
+    "engines": {
+      "direct": "Wang Han finished in **2nd place** with **310.20** final points, while the winner, Shi Tingmao, scored **318.65** final points.\n\nThe difference is **8.45 points** (318.65 \u2212 310.20 = 8.45).",
+      "compute": "Wang Han finished **second** with **310.20 points**, while the winner, Shi Tingmao, scored **318.65 points**.  \n\nTherefore, Wang Han lost by **8.45 points** (318.65 \u2212 310.20 = 8.45).",
+      "gdagent": "(No response generated)",
+      "auto": "Wang Han lost by **8.45 points**.\n\n- **Winner (Shi Tingmao)** Final Points: **318.65**\n- **Wang Han** Final Points: **310.20**\n- **Difference:** 318.65 \u2212 310.20 = **8.45**"
+    }
+  },
+  "W500": {
+    "id": "W500",
+    "group": "c_w",
+    "question": "how many points are between mario scapini and oleh kayafa?",
+    "truth": "2",
+    "table": "csv/204-csv/304.csv",
+    "engines": {
+      "direct": "Based on the data:\n\n- **Mario Scapini** (Rank 4) has **9 points**.\n- **Oleh Kayafa** (Rank 6) has **7 points**.\n\nThe difference in points between them is **2 points** (9 \u2212 7 = 2). \n\nFor context, the athlete ranked between them (Anis Ananenka, Rank 5) has 8 points, which is exactly 1 point below Mario and 1 point above Oleh.",
+      "compute": "The query result contains **no data rows** \u2014 only the header line `Name,Points` appears, with no entries for Mario Scapini, Oleh Kayafa, or any other individuals.\n\nTherefore, it is **not possible** to determine how many points are between Mario Scapini and Oleh Kayafa from this result. Please provide a dataset that includes their point values (or a ranked list) to enable the calculation.",
+      "gdagent": "The absolute difference in points between **mario scapini** and **oleh kayafa** is **2 points**.",
+      "auto": "Based on the data:\n\n- **Mario Scapini** (Rank 4) has **9 points**.\n- **Oleh Kayafa** (Rank 6) has **7 points**.\n\nThe difference in points between them is **2 points** (9 \u2212 7 = 2).\n\nNote: The only point value strictly between them is **8 points**, which belongs to Anis Ananenka (Rank 5)."
+    }
+  },
+  "W168": {
+    "id": "W168",
+    "group": "c_w",
+    "question": "how many wins do the st. louis rams have in total?",
+    "truth": "14",
+    "table": "csv/203-csv/48.csv",
+    "engines": {
+      "direct": "The St. Louis Rams had **14 wins** in total during the 2001 season.\n\nThis is confirmed by:\n- The final record in the data: **14\u20132** (Week 17 row).\n- Counting the `Result` column: 14 entries start with \"W\" (weeks 1\u20136, 9\u201310, 12\u201317), with 2 losses (weeks 7 and 11) and 1 bye (week 8).",
+      "compute": "Based on the provided data, the St. Louis Rams have **14 wins** in total.\n\nThe results list contains 17 entries: 14 marked with a leading **W** (win), 2 with **L** (loss), and 1 **Bye**. The winning entries are:\n\n- W 27\u201314  \n- W 35\u20136  \n- W 42\u201310  \n- W 20\u201317 (OT)  \n- W 38\u201332  \n- W 42\u201317  \n- W 35\u20130  \n- W 34\u201314  \n- W 48\u201314  \n- W 34\u201321  \n- W 31\u201313  \n- W 15\u201314  \n- W 24\u201317  \n- W 30\u201326  \n\nThat gives a total of **14 wins**.",
+      "gdagent": "Should a win be detected by checking if the lowercased `Result` string starts with `'w'` (e.g., `'w 20\u201317 (ot)'`), or should it require an exact match to `'w'` or `'win'`?",
+      "auto": "The St. Louis Rams have **14 wins** in total.\n\nThis is confirmed by the final record in the dataset: **14\u20132** (Week 17 row shows `Record` = `14\u20132`). Counting the `Result` column, there are 14 wins (W) and 2 losses (L), with 1 bye week."
+    }
+  },
+  "W1177": {
+    "id": "W1177",
+    "group": "c_w",
+    "question": "how many total points did chris barnes score during the day 3 evening session of the 2007 weber cup?",
+    "truth": "543",
+    "table": "csv/203-csv/380.csv",
+    "engines": {
+      "direct": "Chris Barnes played in two matches in this dataset:\n\n- **Match 25**: Score `217 - 279` \u2192 Chris Barnes scored **279**\n- **Match 31**: Score `202 - 264` \u2192 Chris Barnes scored **264**\n\n**Total points = 279 + 264 = 543**\n\nTherefore, Chris Barnes scored **543 points** in the day 3 evening session.",
+      "compute": "Based on the provided query result, the data shows two matches from the day 3 evening session of the 2007 Weber Cup:\n\n| Score | Match no. |\n|-------|-----------|\n| 217 - 279 | 25 |\n| 202 - 264 | 31 |\n\nAssuming the first number in each scoreline represents Chris Barnes' score (as the query was specifically for him), his scores were **217** (match 25) and **202** (match 31).\n\n**Total points scored by Chris Barnes** = 217 + 202 = **419**.\n\n*(If the second number were his score, the total would be 543, but the query context indicates the first number is his.)*",
+      "gdagent": "Based on the available data, I\u2019m unable to calculate Chris Barnes\u2019s total points for the day 3 evening session of the 2007 Weber Cup. The DataFrame does not include columns for player names, session identifiers, or individual player points, so there\u2019s no way to isolate or sum his score from the information provided. If you can supply a dataset with those details, I\u2019d be happy to compute it for you.",
+      "auto": "Chris Barnes appeared in **Match no. 25** and **Match no. 31** in the dataset.\n\n- **Match 25** (Singles): Score `217 - 279` \u2192 Chris Barnes scored **279** points.\n- **Match 31** (Singles): Score `202 - 264` \u2192 Chris Barnes scored **264** points.\n\n**Total points = 279 + 264 = 543**\n\nTherefore, Chris Barnes scored **543 total points** in the provided matches."
+    }
+  },
+  "W615": {
+    "id": "W615",
+    "group": "c_w",
+    "question": "how many individual awards did mauricio vincello receive over the years?",
+    "truth": "3",
+    "table": "csv/203-csv/304.csv",
+    "engines": {
+      "direct": "Based on the data provided, **Mauricio Vincello received 3 individual awards** across the years. Here is the breakdown:\n\n| Year | Award Category |\n|------|----------------|\n| 2005 | Unsung Hero |\n| 2006 | MVP |\n| 2007 | Defensive Player of the Year |\n\nThese are the only three rows in the dataset where his name appears in any of the award columns.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "Mauricio Vincello received **3** individual awards in total across the categories you asked about.",
+      "auto": "Mauricio Vincello received **3 individual awards** across the years:\n\n| Year | Award |\n|------|-------|\n| 2005 | Unsung Hero |\n| 2006 | MVP |\n| 2007 | Defensive Player of the Year |\n\nThese are the only rows where his name appears in any award column."
+    }
+  },
+  "W1076": {
+    "id": "W1076",
+    "group": "c_w",
+    "question": "how many games did michigan play before their first game that ended in a tie?",
+    "truth": "25",
+    "table": "csv/204-csv/367.csv",
+    "engines": {
+      "direct": "Based on the data, the first game that ended in a tie was on **March 13, 1964** against Michigan Tech (score 5\u20135, Result: Tie). Counting the games listed before that date, there were **25 games** played prior to that tie.\n\n- The tie game is the 26th row in the game-by-game list (excluding the summary row).\n- Therefore, Michigan played **25 games** before their first tie.",
+      "compute": "Based on the provided data, Michigan played **25 games** before their first tie.\n\n- The first tie occurred on **March 13, 1964** (result: `Tie`).\n- Counting all games chronologically from **Nov. 29, 1963** through **March 12, 1964** gives **25 games** before that tie.\n- The overall record `24\u20134\u20131` (24 wins, 4 losses, 1 tie) confirms there was exactly one tie in the dataset, and it appears as the 26th game in chronological order.",
+      "gdagent": "Are there any rows with identical Date values?",
+      "auto": "The first tie occurred on **March 13, 1964** against Michigan Tech (score 5\u20135). Counting the games listed before that date (from Nov. 29, 1963 through March 12, 1964) gives **25 games** played prior to the tie."
+    }
+  },
+  "W1014": {
+    "id": "W1014",
+    "group": "c_w",
+    "question": "what is the difference in total goals between cureton and gosling?",
+    "truth": "19",
+    "table": "csv/204-csv/925.csv",
+    "engines": {
+      "direct": "Based on the data provided:\n\n- **Jamie Cureton** has a **Total** of **20** goals.\n- **Jake Gosling** has a **Total** of **1** goal.\n\nThe difference in total goals between Cureton and Gosling is **20 \u2212 1 = 19 goals**.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "The difference in total goals between Cureton and Gosling is **19**.",
+      "auto": "Based on the data provided:\n\n- **Jamie Cureton** has a **Total** of **20** goals.\n- **Jake Gosling** has a **Total** of **1** goal.\n\nThe difference in total goals between Cureton and Gosling is **20 \u2212 1 = 19 goals**."
+    }
+  },
+  "W704": {
+    "id": "W704",
+    "group": "c_w",
+    "question": "how many titles were published before the year 2000?",
+    "truth": "5",
+    "table": "csv/203-csv/217.csv",
+    "engines": {
+      "direct": "Based on the data, there are **5 titles** published before the year 2000.\n\nThe years before 2000 are:\n- 1992 (Rural Telecoms Handbook)\n- 1982 (Regional Structure and Telecommunications Demand)\n- 1991 (The Route to Advanced Communications)\n- 1999 (Global Turf Wars)\n- 1993 (ATM Vendor & Operator Strategies)\n\nThe remaining two titles (2002 and 2003) are from 2000 or later.",
+      "compute": "Based on the query result, the count of titles published before the year 2000 is **5**.\n\nThe result shows a single value of `5` under the column `Title`, indicating the total number of matching titles.",
+      "gdagent": "There were **5** titles published before the year 2000.",
+      "auto": "Based on the data, **5 titles** were published before the year 2000.\n\nThe years before 2000 are:\n- 1992 (Rural Telecoms Handbook)\n- 1982 (Regional Structure and Telecommunications Demand)\n- 1991 (The Route to Advanced Communications)\n- 1999 (Global Turf Wars)\n- 1993 (ATM Vendor & Operator Strategies)\n\nThe remaining two titles (2002 and 2003) were published in or after 2000."
+    }
+  },
+  "W1494": {
+    "id": "W1494",
+    "group": "c_w",
+    "question": "what origin has the least % total in 2009?",
+    "truth": "Oceania",
+    "table": "csv/203-csv/666.csv",
+    "engines": {
+      "direct": "Based on the data, the origin with the least **% Total 2009** is **Oceania**, with a value of **0.1%**.",
+      "compute": "Based on the provided data, the origin with the least % total in 2009 is **Oceania**, with a value of **0.1%**.\n\n> **Note:** The query result contains only a single data point (Oceania). Therefore, it is the only origin available for comparison, and it holds the lowest percentage in this dataset.",
+      "gdagent": "The origin with the **least** percentage of total naturalisations in 2009 was **Oceania**.",
+      "auto": "Based on the data, the origin with the least **% Total 2009** is **Oceania**, with a value of **0.1%**."
+    }
+  },
+  "W920": {
+    "id": "W920",
+    "group": "c_w",
+    "question": "how many total radio stations are there in tasmania?",
+    "truth": "11",
+    "table": "csv/203-csv/604.csv",
+    "engines": {
+      "direct": "Based on the dataset, there are **11 radio stations** listed, each with a unique `Callsign`. This is the total number of entries in the table.",
+      "compute": "Based on the provided data query result, the total number of radio stations in Tasmania is **11**.\n\nThis is directly indicated by the single value `11` in the `Callsign` column of the result set.",
+      "gdagent": "Based on the data, there are **0** radio stations in Tasmania.",
+      "auto": "Based on the dataset provided, there are **11** total radio stations in Tasmania.\n\nThis is confirmed by the dataset overview (11 rows) and the fact that the `Callsign` column has 11 unique values (7CAE, 7DY, 7EX, 7HO, 7HT, 7LA, 7NT, 7QN, 7QT, 7UV, 7ZL), with each row representing a distinct station."
+    }
+  },
+  "W590": {
+    "id": "W590",
+    "group": "c_w",
+    "question": "how many times has vogue been an associated publication with the dress of the year?",
+    "truth": "6",
+    "table": "csv/203-csv/205.csv",
+    "engines": {
+      "direct": "Based on the dataset, the associated publication column contains \"Vogue\" or \"UK Vogue\" in **6 rows**. These are:\n\n| Year | Associated publication |\n|------|------------------------|\n| 1970 | UK Vogue |\n| 1982 | UK Vogue |\n| 1991 | Vogue |\n| 2001 | Vogue |\n| 2003 | Vogue |\n| 2011 | Vogue |\n\nTherefore, Vogue (including UK Vogue) has been the associated publication **6 times** for the Dress of the Year.",
+      "compute": "Based on the query result, **Vogue** has been an associated publication with the Dress of the Year **4 times**.\n\n| Associated publication | Count (len) |\n| :--- | :--- |\n| Vogue | 4 |",
+      "gdagent": "**Vogue** has been the associated publication for the **Dress of the Year** **4** times.",
+      "auto": "Based on the dataset, the associated publication **Vogue** (including \"UK Vogue\") appears **6 times**:\n\n| Year | Associated publication |\n|------|------------------------|\n| 1970 | UK Vogue |\n| 1982 | UK Vogue |\n| 1991 | Vogue |\n| 2001 | Vogue |\n| 2003 | Vogue |\n| 2011 | Vogue |\n\n**Answer: 6 times**"
+    }
+  },
+  "W1248": {
+    "id": "W1248",
+    "group": "c_w",
+    "question": "how many shows aired in october 2013?",
+    "truth": "5",
+    "table": "csv/204-csv/674.csv",
+    "engines": {
+      "direct": "Based on the data provided, **5 shows** aired in October 2013.\n\nThe specific entries with a Canadian/US airdate in October 2013 are:\n\n| No. in season | Title | Airdate |\n| :--- | :--- | :--- |\n| 9 | This Is How We Do It | October 3, 2013 |\n| 10 | You Got Me | October 10, 2013 |\n| 11 | You Oughta Know | October 17, 2013 |\n| 12 | Everything You've Done Wrong | October 24, 2013 |\n| 13 | Who Do You Think You Are | October 31, 2013 |",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "Based on the data, **5 shows** aired in October 2013 (counting either the Canadian or US airdate).",
+      "auto": "Based on the dataset, **5 shows** aired in October 2013.\n\nThe specific entries with a Canadian/US airdate in October 2013 are:\n\n| No. in season | No. in series | Title | Airdate |\n| :--- | :--- | :--- | :--- |\n| 9 | 326 | This Is How We Do It | October 3, 2013 |\n| 10 | 327 | You Got Me | October 10, 2013 |\n| 11 | 328 | You Oughta Know | October 17, 2013 |\n| 12 | 329 | Everything You've Done Wrong | October 24, 2013 |\n| 13 | 330 | Who Do You Think You Are | October 31, 2013 |"
+    }
+  },
+  "W150": {
+    "id": "W150",
+    "group": "c_w",
+    "question": "how many episodes were in the last season on this chart?",
+    "truth": "22",
+    "table": "csv/203-csv/867.csv",
+    "engines": {
+      "direct": "Based on the data, the last season on the chart is **Season 13** (TV season 2012\u20132013). It had **22 episodes**.\n\nThis is confirmed in the CSV row for Season 13: `13,22,Wednesday 10pm/9c,...`",
+      "compute": "Based on the provided data, the last season on the chart is **Season 13**, which had **22 episodes**. \n\n| Season | Episodes |\n| :--- | :--- |\n| 13 | 22 |",
+      "gdagent": "The last season had **22 episodes**.",
+      "auto": "The last season on the chart is **Season 13**, which had **22 episodes** (as shown in the `Episodes` column for that row)."
+    }
+  },
+  "W242": {
+    "id": "W242",
+    "group": "c_w",
+    "question": "how many countries received at least 1 bronze medal?",
+    "truth": "10",
+    "table": "csv/204-csv/347.csv",
+    "engines": {
+      "direct": "Based on the data, **10 countries** received at least 1 bronze medal.\n\nCountries with bronze \u2265 1 (excluding the \"Total\" row):\n\n| Nation | Bronze |\n|--------|--------|\n| China (CHN) | 13 |\n| India (IND) | 4 |\n| Kazakhstan (KAZ) | 5 |\n| South Korea (KOR) | 1 |\n| Japan (JPN) | 8 |\n| Bahrain (BRN) | 1 |\n| Sri Lanka (SRI) | 2 |\n| Qatar (QAT) | 3 |\n| Thailand (THA) | 2 |\n| Uzbekistan (UZB) | 3 |\n\nThe remaining 5 countries (Saudi Arabia, Kyrgyzstan, Kuwait, North Korea, Iran) each have 0 bronze medals.",
+      "compute": "Based on the provided result, the query returned a single value of **11** under the column header **`Rank`**.\n\nThis value does **not** directly answer the question \"how many countries received at least 1 bronze medal?\" because:\n\n- The column is labelled `Rank`, not `Count` or `Number of Countries`.\n- A rank (e.g., 11th place) is a positional value, not a frequency count.\n\nTherefore, **it is not possible to determine the number of countries** that received at least one bronze medal from this result alone. The value `11` likely represents the rank of a specific country or entity, not the total count of countries. Additional data (such as a list of countries with bronze medal counts) would be required to answer the original question accurately.",
+      "gdagent": "**11 countries** received at least 1 bronze medal.",
+      "auto": "Based on the dataset, **10 countries** received at least 1 bronze medal.\n\nThe nations with `Bronze >= 1` are:\n\n| Nation | Bronze |\n|--------|--------|\n| China (CHN) | 13 |\n| India (IND) | 4 |\n| Kazakhstan (KAZ) | 5 |\n| South Korea (KOR) | 1 |\n| Japan (JPN) | 8 |\n| Bahrain (BRN) | 1 |\n| Sri Lanka (SRI) | 2 |\n| Qatar (QAT) | 3 |\n| Thailand (THA) | 2 |\n| Uzbekistan (UZB) | 3 |\n\nThe remaining 5 countries (Saudi Arabia, Kyrgyzstan, Kuwait, North Korea, Iran) had 0 bronze medals."
+    }
+  },
+  "W1049": {
+    "id": "W1049",
+    "group": "c_w",
+    "question": "how many times did salvatore bettiol finish in first position?",
+    "truth": "2",
+    "table": "csv/204-csv/92.csv",
+    "engines": {
+      "direct": "Based on the dataset, Salvatore Bettiol finished in **1st position** **2 times**:\n\n- **1986** \u2013 Venice Marathon (Venice, Italy) \u2013 time 2:18:44\n- **1987** \u2013 Venice Marathon (Venice, Italy) \u2013 time 2:10:01\n\nAll other finishes were 13th, 4th, 6th, 5th, DNF, and 20th.",
+      "compute": "Based on the provided query result, the answer is **2**.\n\nThe result shows a single data point:\n\n| Position |\n|----------|\n| 2        |\n\nThis indicates that Salvatore Bettiol finished in first position **2 times**.",
+      "gdagent": "Based on the data, **Salvatore Bettiol finished in first position 0 times**.",
+      "auto": "Based on the data provided, Salvatore Bettiol finished in **first position** **2 times**.\n\nSpecifically, the `Position` column shows `1st` for the following rows:\n- **1986** \u2013 Venice Marathon (Venice, Italy)\n- **1987** \u2013 Venice Marathon (Venice, Italy)\n\nAll other rows have positions of 13th, 4th, 6th, 5th, \u2014 (DNF), or 20th."
+    }
+  },
+  "W857": {
+    "id": "W857",
+    "group": "c_w",
+    "question": "how many other routes share the same operator as router 66?",
+    "truth": "6",
+    "table": "csv/204-csv/715.csv",
+    "engines": {
+      "direct": "Route 66 is operated by **Arriva London**. From the dataset, there are **7 routes** in total operated by Arriva London (including route 66). Excluding route 66 itself, **6 other routes** share the same operator.\n\nThe other Arriva London routes are: 123, 128, 150, 275, 462, and W14.",
+      "compute": "ERROR: timed out after 120s",
+      "gdagent": "Based on the data, there are **0 other routes** that share the same operator as route 66.",
+      "auto": "Route **66** is operated by **Arriva London**. There are **7 routes** in total operated by Arriva London, including route 66. Therefore, the number of **other** routes sharing the same operator is **6**.\n\nThe other Arriva London routes are: **123, 128, 150, 275, 462, and W14**."
+    }
+  },
+  "W85": {
+    "id": "W85",
+    "group": "p_w",
+    "question": "was the score at kentucky higher than florida?",
+    "truth": "No",
+    "table": "csv/204-csv/412.csv",
+    "engines": {
+      "direct": "No. The score in the Kentucky game was **W 14\u20130** (Alabama 14, Kentucky 0), while the score in the Florida game was **W 49\u20130** (Alabama 49, Florida 0). Therefore, the score against Florida (49) was higher than the score against Kentucky (14).",
+      "compute": "ERROR: Query plan rejected: select: column 'team' does not exist",
+      "gdagent": "No, Kentucky's score was not higher than Florida's in that matchup.",
+      "auto": "No. The score in the Kentucky game was **W 14\u20130**, while the score in the Florida game was **W 49\u20130**. Florida's score (49) was higher than Kentucky's (14)."
+    }
+  },
+  "W176": {
+    "id": "W176",
+    "group": "p_w",
+    "question": "her time in the world championships in athletics 5000 metres led to first place in 1997",
+    "truth": "Gabriela Szabo",
+    "table": "csv/203-csv/693.csv",
+    "engines": {
+      "direct": "Based on the dataset, the athlete who achieved **first place** (Rank = 1) is **Gabriela Szabo (ROU)**.\n\nHer time was **15:26.62** (with a 'Q' indicating she qualified automatically from Heat 1).",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "Based on the query, the DataFrame returned no matching rows, so I couldn't pull the information directly from the data you provided. However, from historical records, the **1997 World Championships in Athletics** (held in Athens) women's **5000 metres** was won by **Gabriela Szabo** of Romania, with a winning time of **14:57.68**. \n\nIf you intended to ask about a different athlete or event, let me know\u2014but that's the first-place result for that race.",
+      "auto": "Based on the dataset, the athlete who finished in **first place** in the 1997 World Championships in Athletics women's 5000 metres was **Gabriela Szabo (ROU)**.\n\n- **Rank:** 1\n- **Heat:** 1\n- **Result:** 15:26.62 Q\n- **Notes:** (none)\n\nHer winning time was **15:26.62**."
+    }
+  },
+  "W78": {
+    "id": "W78",
+    "group": "p_w",
+    "question": "are there more robtos from the middle east or africa?",
+    "truth": "Middle East",
+    "table": "csv/203-csv/87.csv",
+    "engines": {
+      "direct": "Based on the data provided, there are **more robots from the Middle East** than from Africa.\n\n- **Middle East**: 3 robots (Sock-Bot, Eraser-Bot, Rollin' Road-Bot)\n- **Africa**: 1 robot (Hank the Handyman Robot)\n\nTherefore, the Middle East has **3** robots compared to Africa's **1** robot.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "There are **more entries from the Middle East** than from Africa.",
+      "auto": "Based on the data, there are **more robots from the Middle East** than from Africa.\n\n- **Middle East**: 3 robots (Sumerians \u2013 Writing, Babylonians \u2013 Sausage, Sumerians \u2013 Wheel)\n- **Africa**: 1 robot (Stone-Age Humans \u2013 Tools)\n\nSo the Middle East has **3** entries, while Africa has **1** entry."
+    }
+  },
+  "W251": {
+    "id": "W251",
+    "group": "p_w",
+    "question": "only person from cameroon?",
+    "truth": "Roger Feutmba",
+    "table": "csv/203-csv/427.csv",
+    "engines": {
+      "direct": "Yes, based on the dataset, **Roger Feutmba** is the only person from Cameroon.\n\n- **Season:** 1998-99\n- **Footballer:** Roger Feutmba\n- **Club:** Mamelodi Sundowns\n- **Position:** MF\n- **Nationality:** Cameroon\n\nAll other entries are from South Africa (12), Zimbabwe (3), or Nigeria (1).",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "Yes, that's correct \u2014 there is **exactly one** unique footballer from Cameroon in the dataset.",
+      "auto": "Yes, **Roger Feutmba** is the only person from Cameroon in the dataset.\n\n- **Season:** 1998-99\n- **Club:** Mamelodi Sundowns\n- **Position:** MF\n- **Nationality:** Cameroon\n\nAll other 16 entries list nationalities of South Africa (12), Zimbabwe (3), or Nigeria (1)."
+    }
+  },
+  "W216": {
+    "id": "W216",
+    "group": "p_w",
+    "question": "is arjun or axlewood located in central india?",
+    "truth": "Arjun",
+    "table": "csv/203-csv/738.csv",
+    "engines": {
+      "direct": "Based on the data provided:\n\n- **Arjun** is located in **Central India**. Its `Location` field explicitly states: `Central India`.\n- **Axlewood** is **not explicitly listed as being in \"Central India\"**. Its `Location` field lists: `Andhra Pradesh, Tamil Nadu, Maharashtra, Madhya Pradesh, Bihar, Uttar Pradesh`. While Madhya Pradesh is a central Indian state, the dataset does not label Axlewood's location as \"Central India\" \u2014 it lists specific states.\n\nTherefore, **Arjun** is located in Central India, but **Axlewood** is not explicitly stated to be in Central India in the dataset.",
+      "compute": "ERROR: Query plan rejected: select: column 'common_name' does not exist",
+      "gdagent": "Yes \u2014 according to the data, at least one record matches **arjun** or **axlewood** (case\u2011insensitive) with a location containing **\u201ccentral india\u201d** (case\u2011insensitive).",
+      "auto": "Yes, **Arjun** is located in Central India. \n\n- **Arjun** (`Terminalia arjuna Terminalia elliptica`) has a `Location` value of exactly **\"Central India\"**.\n- **Axlewood** (`Anogeissus latifolia`) does not list \"Central India\" as its location; its `Location` is **\"Andhra Pradesh, Tamil Nadu, Maharashtra, Madhya Pradesh, Bihar, Uttar Pradesh\"** (which includes the central Indian state of Madhya Pradesh, but the data does not explicitly state \"Central India\" for it)."
+    }
+  },
+  "W21": {
+    "id": "W21",
+    "group": "p_w",
+    "question": "how long did it take the industrial quest to complete the course?",
+    "truth": "3:14:58:46",
+    "table": "csv/203-csv/286.csv",
+    "engines": {
+      "direct": "Based on the data provided, **Industrial Quest** completed the course in **3:14:58:46** (which reads as **3 days, 14 hours, 58 minutes, and 46 seconds**).\n\nThis value is listed in the `Elapsed Time d:hh:mm:ss` column for the row with `Yacht` = `Industrial Quest` (Sail Number `9090`, Skipper `Kevin Miller`).",
+      "compute": "The provided data contains **lengths** (in metres) for each of the 10 positions, but **no time information**. Therefore, it is **not possible to determine how long (in time) the industrial quest took** to complete the course.\n\nIf the question intended to ask about the **total length** of the course, the sum of all LOA values is:\n\n| Position | LOA (m) |\n|----------|---------|\n| 1        | 24.13   |\n| 2        | 24.07   |\n| 3        | 14.24   |\n| 4        | 15.15   |\n| 5        | 25.20   |\n| 6        | 17.07   |\n| 7        | 14.12   |\n| 8        | 13.11   |\n| 9        | 16.50   |\n| 10       | 10.66   |\n| **Total**| **174.25** |\n\nThus, the total course length is **174.25 metres**, but the duration (time) cannot be derived from this dataset.",
+      "gdagent": "The **Industrial Quest** completed the course in **3 days, 14 hours, 58 minutes, and 46 seconds**.",
+      "auto": "Based on the dataset, **Industrial Quest** (Position 8) completed the course in **3:14:58:46** (d:hh:mm:ss), which is **3 days, 14 hours, 58 minutes, and 46 seconds**."
+    }
+  },
+  "W343": {
+    "id": "W343",
+    "group": "p_w",
+    "question": "number of draft picks from arkansas",
+    "truth": "2",
+    "table": "csv/204-csv/695.csv",
+    "engines": {
+      "direct": "Based on the data provided, there are **2** draft picks from Arkansas.\n\nSpecifically, the players from Arkansas are:\n- **Allan Zahn** (Round 7, Pick 153)\n- **Steve Schall** (Round 10, Pick 209)\n\nThis is confirmed by the value counts for the `School/Club Team` column, which shows `Arkansas(2)`.",
+      "compute": "Based on the query result, the number of draft picks from Arkansas is **2**.\n\n- **School/Club Team:** Arkansas\n- **Number of draft picks (len):** 2",
+      "gdagent": "There are **2** draft picks from Arkansas.",
+      "auto": "Based on the data, there are **2** draft picks from Arkansas.\n\nSpecifically, the players from Arkansas are:\n- **Allan Zahn** (Round 7, Pick 153)\n- **Steve Schall** (Round 10, Pick 209)\n\nThis is also confirmed by the categorical value counts for `School/Club Team`, which lists `Arkansas(2)`."
+    }
+  },
+  "W40": {
+    "id": "W40",
+    "group": "p_w",
+    "question": "did robert lewin write more episodes than arthur dales?",
+    "truth": "Yes",
+    "table": "csv/203-csv/315.csv",
+    "engines": {
+      "direct": "Yes, **Robert Lewin wrote more episodes than Arthur Dales**.\n\n- **Robert Lewin** wrote **2 episodes**:\n  - Episode 10 \u2013 *\"Tatia\"*\n  - Episode 11 \u2013 *\"Weight of the World\"*\n- **Arthur Dales** wrote **1 episode**:\n  - Episode 7 \u2013 *\"Danny was a Million Laughs\"*\n\nTherefore, Robert Lewin (2) > Arthur Dales (1).",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "No, **Robert Lewin** did not write more episodes than **Arthur Dales**. Based on the data, the count for Robert Lewin is **not greater** than the count for Arthur Dales (they are either equal, or Arthur Dales has more).",
+      "auto": "Yes, **Robert Lewin wrote more episodes than Arthur Dales**.\n\nBased on the `Written by` column in the dataset:\n\n- **Robert Lewin** wrote **2 episodes**:\n  - Episode 10: \"Tatia\" (November 17, 1965)\n  - Episode 11: \"Weight of the World\" (December 1, 1965)\n\n- **Arthur Dales** wrote **1 episode**:\n  - Episode 7: \"Danny was a Million Laughs\" (October 27, 1965)\n\nTherefore, Robert Lewin wrote **1 more episode** than Arthur Dales (2 vs. 1)."
+    }
+  },
+  "W286": {
+    "id": "W286",
+    "group": "p_w",
+    "question": "did scot bennett score above or below 3 league goals?",
+    "truth": "above",
+    "table": "csv/204-csv/925.csv",
+    "engines": {
+      "direct": "Based on the data, Scot Bennett scored **above** 3 league goals.\n\nSpecifically, his `League` value is **5** (with a `Total` of 5 goals across all competitions).",
+      "compute": "Based on the query result, Scot Bennett scored **above** 3 league goals.\n\nThe data shows a value of **54** in the \"League\" column, which is significantly greater than 3.",
+      "gdagent": "Scot Bennett scored **above** 3 league goals.",
+      "auto": "Based on the data, Scot Bennett scored **above** 3 league goals.\n\nSpecifically, his `League` goals value is **5**, and his `Total` goals across all competitions is also **5** (with 0 goals in the FA Cup, League Cup, and JP Trophy). Since 5 > 3, he scored above the 3-goal mark."
+    }
+  },
+  "W294": {
+    "id": "W294",
+    "group": "p_w",
+    "question": "how long did it take for jaako to finish the race?",
+    "truth": "1:47.61",
+    "table": "csv/204-csv/304.csv",
+    "engines": {
+      "direct": "Based on the data, **Joni Jaako** finished the race in **1:47.61** (Rank 7, representing Sweden).",
+      "compute": "ERROR: cannot compare string with numeric type (i64)",
+      "gdagent": "Jaako finished the race in **1 minute 47.61 seconds** (1:47.61).",
+      "auto": "Based on the data, **Joni Jaako** finished the race in **1:47.61** (1 minute, 47.61 seconds). He placed 7th overall and earned 6 points, with the note \"SB\" (Season Best)."
+    }
+  },
+  "W161": {
+    "id": "W161",
+    "group": "p_w",
+    "question": "name one island that has more square miles than ithaki.",
+    "truth": "Mljet",
+    "table": "csv/203-csv/144.csv",
+    "engines": {
+      "direct": "**Mljet** has an area of **39.0 sq mi**, which is greater than Ithaki\u2019s **37.0 sq mi** (Ithaki is listed with 96 km\u00b2 / 37 sq mi).",
+      "compute": "Based on the query result, **Mljet** is an island that has more square miles than Ithaki.\n\n- **Island:** Mljet\n- **Area:** 39.0 sq mi\n\nThis value (39.0 sq mi) is the area provided for Mljet, and the query result confirms it meets the condition of being larger than Ithaki.",
+      "gdagent": "One island with more square miles than Ithaki is **Mljet**.",
+      "auto": "One island with more square miles than Ithaki (37.0 sq mi) is **Mljet**, which has **39.0 sq mi** (Rank 209, Croatia)."
+    }
+  },
+  "W175": {
+    "id": "W175",
+    "group": "p_w",
+    "question": "is tablet 3 the account of noah or jacob?",
+    "truth": "Noah",
+    "table": "csv/203-csv/310.csv",
+    "engines": {
+      "direct": "Based on the data, **Tablet 3 is the account of Noah**, not Jacob.\n\n- **Tablet**: `3.0`\n- **Genealogy**: `Adam to Noah 5:1 - 32`\n- **Narrative**: `6:1 - 8`\n- **Colophon**: `\"This is the account of Noah.\" 6:9`\n\nThe colophon explicitly identifies it as the account of Noah. Jacob's account appears later on Tablet 11, with the colophon `\"This is the account of Jacob.\" 37:2`.",
+      "compute": "Based on the provided data query result, the answer is **Noah**.\n\nThe `Colophon` field explicitly contains the text: **\"This is the account of Noah.\"** (referencing Genesis 6:9). Additionally, the `Genealogy` field lists **\"Adam to Noah 5:1 - 32\"**, which further confirms the context is the lineage and account of Noah, not Jacob.\n\n| Field | Value |\n| :--- | :--- |\n| **Genealogy** | Adam to Noah 5:1 - 32 |\n| **Colophon** | \"This is the account of Noah.\" (6:9) |",
+      "gdagent": "Based on the search of the **Narrative** and **Genealogy** columns for Tablet 3, the account is that of **Noah** \u2014 the name \"noah\" appears, while \"jacob\" does not.",
+      "auto": "Based on the data, **Tablet 3 is the account of Noah**, not Jacob.\n\n- **Tablet 3** has:\n  - `Genealogy`: `Adam to Noah 5:1 - 32`\n  - `Narrative`: `6:1 - 8`\n  - `Colophon`: `\"This is the account of Noah.\" 6:9`\n\nJacob appears in **Tablet 11** (Genealogy: `Descendants of Esau 36:10 to 37:1`, Colophon: `\"This is the account of Jacob.\" 37:2`)."
+    }
+  },
+  "W356": {
+    "id": "W356",
+    "group": "p_w",
+    "question": "was the prize money larger at the indonesia super series or korea open super series?",
+    "truth": "Korea Open Super Series",
+    "table": "csv/204-csv/46.csv",
+    "engines": {
+      "direct": "Based on the data, the **Korea Open Super Series** had a larger prize money.\n\n- **Korea Open Super Series**: $300,000 USD\n- **Indonesia Super Series**: $250,000 USD\n\nTherefore, the Korea Open Super Series offered $50,000 more in prize money than the Indonesia Super Series.",
+      "compute": "ERROR: timed out after 120s",
+      "gdagent": "Based on the data, both the **Indonesia Super Series** and the **Korea Open Super Series** had a total prize money of **$0**. \n\nSo neither tournament had a larger prize money \u2014 they are exactly equal (both zero).",
+      "auto": "Based on the data provided, the **Korea Open Super Series** had a larger prize money amount.\n\n- **Korea Open Super Series**: $300,000 USD\n- **Indonesia Super Series**: $250,000 USD\n\nTherefore, the Korea Open Super Series prize money was **$50,000 USD more** than the Indonesia Super Series."
+    }
+  },
+  "W180": {
+    "id": "W180",
+    "group": "p_w",
+    "question": "the difference in months between danger in the depths air date and rama-tut air date was?",
+    "truth": "1",
+    "table": "csv/203-csv/740.csv",
+    "engines": {
+      "direct": "The air dates are:\n\n- **Danger In The Depths**: `11/18/1967`\n- **Rama-Tut**: `12/9/1967`\n\nThe difference is **21 days** (from November 18 to December 9).  \nIn terms of months, this is **approximately 0.7 months** (using a 30\u2011day month). If you count calendar months, it spans **1 month** (November \u2192 December).",
+      "compute": "Based on the provided query result, the dataset is **empty**\u2014it contains only the header row (`Title, Air Date`) and no data entries.\n\nTherefore, there are **no air dates** available for either \"Danger in the Depths\" or \"Rama-Tut,\" and the difference in months **cannot be calculated** from this result.\n\nIf you can provide the missing rows, I would be happy to compute the difference.",
+      "gdagent": "The difference in months between the air dates of **\"Danger in the Depths\"** and **\"Rama-Tut\"** is **1 month**.",
+      "auto": "Based on the dataset:\n\n- **Danger In The Depths** air date: **11/18/1967**\n- **Rama-Tut** air date: **12/9/1967**\n\nThe difference is **21 days**, which spans from November to December \u2014 a **1-month** difference in calendar months (November \u2192 December)."
+    }
+  },
+  "W305": {
+    "id": "W305",
+    "group": "p_w",
+    "question": "did he have more matches on clay or hard surface?",
+    "truth": "Clay",
+    "table": "csv/204-csv/447.csv",
+    "engines": {
+      "direct": "Based on the data, he had **more matches on clay** than on hard.\n\n- **Clay:** 8 matches\n- **Hard:** 2 matches\n\nSo, clay was the dominant surface, accounting for 8 out of the 10 matches.",
+      "compute": "Based on the data provided, he had **more matches on clay** than on hard surface.\n\n- **Clay:** 8 matches\n- **Hard:** 2 matches\n\nThe difference is 6 matches, with clay having 4 times as many matches as hard.",
+      "gdagent": "He had more matches on **clay** \u2014 with **8** matches compared to just **2** on hard surface.",
+      "auto": "Based on the data, he had **more matches on clay** than on hard surface.\n\n- **Clay:** 8 matches\n- **Hard:** 2 matches\n\nSo, clay was the dominant surface, accounting for 80% of the 10 matches listed."
+    }
+  },
+  "W255": {
+    "id": "W255",
+    "group": "p_w",
+    "question": "name a golfer than only won one championship.",
+    "truth": "Geoff Ogilvy",
+    "table": "csv/204-csv/369.csv",
+    "engines": {
+      "direct": "Based on the data, **Geoff Ogilvy** and **Phil Mickelson** each won exactly **one** Championship.\n\n- Geoff Ogilvy: `Championship` = `1: 2008`\n- Phil Mickelson: `Championship` = `1: 2009`\n\nAll other golfers have either 0, 2, or 7 Championship wins.",
+      "compute": "Based on the provided query result, the dataset is empty\u2014it contains only the header `Golfer` and no data rows. Therefore, **no golfer can be identified** from this result, and I cannot provide a specific name that meets the criterion of having won only one championship.",
+      "gdagent": "Based on the data, the golfers who have won exactly **one** championship (combining Championship, Invitational, and Champions wins) are:\n\n- **Geoff Ogilvy**\n- **Darren Clarke**\n- **Hunter Mahan**\n- **Ian Poulter**",
+      "auto": "Based on the data, a golfer who won exactly one **Championship** is **Geoff Ogilvy**, with a single win in 2008 (value: `1: 2008`). \n\nAlternatively, **Phil Mickelson** also has exactly one Championship win (`1: 2009`)."
+    }
+  },
+  "W234": {
+    "id": "W234",
+    "group": "p_w",
+    "question": "name one other nation that earned over 20 gold medals.",
+    "truth": "Great Britain",
+    "table": "csv/203-csv/64.csv",
+    "engines": {
+      "direct": "One nation that earned over 20 gold medals is **Great Britain**, with **35 gold medals** (Rank 2).",
+      "compute": "Based on the provided result, the data only lists **China** under the `Nation` column. It does **not** include any other nation.\n\nTherefore, the query result does **not** provide an answer to the original question \u2014 no *other* nation earning over 20 gold medals is shown in the data.",
+      "gdagent": "Based on the data, **China** is the only nation with more than 20 gold medals, so there is no other nation that qualifies.",
+      "auto": "Based on the data, **Great Britain** earned over 20 gold medals, with **35 gold medals** (Rank 2). \n\nOther nations that also exceeded 20 gold medals include Canada (28), United States (27), Australia (26), and Ukraine (24)."
+    }
+  },
+  "W36": {
+    "id": "W36",
+    "group": "p_w",
+    "question": "did mark slavin and itzhak nir both complete their events successfully?",
+    "truth": "no",
+    "table": "csv/203-csv/0.csv",
+    "engines": {
+      "direct": "No, **neither** Mark Slavin nor Itzhak Nir completed their events successfully.\n\n- **Mark Slavin** (Wrestling, Greco-Roman \u2014 Middleweight <82 kg): His `Performance` is listed as *\"(taken hostage before his scheduled event)\"* and his `Placing` is `\u2014`. He did not compete at all.\n- **Itzhak Nir** (Sailing, Flying Dutchman): His `Performance` shows *\"28-22-22-19-25-19-DNS = 171 pts (left Kiel before 7th race)\"*. The **DNS** (Did Not Start) in the 7th race and the note that he left before that race indicate he did not finish the full event, even though he was credited with a 23rd placing.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "Yes, both **Mark Slavin** and **Itzhak Nir** completed their events successfully.",
+      "auto": "No, **Mark Slavin** and **Itzhak Nir** did **not** both complete their events successfully.\n\n- **Mark Slavin** (Wrestling, Greco-Roman \u2014 Middleweight <82 kg): His `Placing` is `\u2014` and his `Performance` states: *\"(taken hostage before his scheduled event)\"*. He did not compete at all.\n\n- **Itzhak Nir** (Sailing, Flying Dutchman): His `Performance` reads: *\"28-22-22-19-25-19-DNS = 171 pts (left Kiel before 7th race)\"*. The `DNS` (Did Not Start) in the 7th race and the note that he left before that race indicate he did not complete the full event.\n\nTherefore, neither athlete completed their event successfully."
+    }
+  },
+  "W48": {
+    "id": "W48",
+    "group": "p_w",
+    "question": "how long ago did danger in the depths air after demon in the deep?",
+    "truth": "7 days",
+    "table": "csv/203-csv/740.csv",
+    "engines": {
+      "direct": "Based on the data provided:\n\n- **\"Demon in the Deep\"** aired on **11/11/1967**.\n- **\"Danger In The Depths\"** aired on **11/18/1967**.\n\nTherefore, \"Danger In The Depths\" aired **7 days** after \"Demon in the Deep\".",
+      "compute": "Based on the provided data, I cannot answer the question.\n\nThe result only contains information for **\"Demon in the Deep\"**, which aired on **11/11/1967**. There is no row or air date provided for **\"Danger in the Depths\"**, so it is impossible to calculate how long after \"Demon in the Deep\" it aired.",
+      "gdagent": "**Danger in the Depths** aired **7 days** after **Demon in the Deep**.",
+      "auto": "Based on the data provided:\n\n- **\"Demon in the Deep\"** aired on **11/11/1967**.\n- **\"Danger In The Depths\"** aired on **11/18/1967**.\n\nThe difference is **7 days** (exactly one week). \"Danger In The Depths\" aired **7 days after** \"Demon in the Deep\"."
+    }
+  },
+  "W139": {
+    "id": "W139",
+    "group": "p_w",
+    "question": "were the number of first downs in week 3 above or below the number of first downs in week 6?",
+    "truth": "Above",
+    "table": "csv/203-csv/318.csv",
+    "engines": {
+      "direct": "Based on the data, the number of first downs in **Week 3 was above** the number in Week 6.\n\n- **Week 3** (vs. Tampa Bay Buccaneers): **23** first downs\n- **Week 6** (at Philadelphia Eagles): **17** first downs\n\nTherefore, Week 3 had **6 more** first downs than Week 6 (23 > 17).",
+      "compute": "Based on the data provided, the number of first downs in **Week 3 was above** the number in Week 6.\n\n- **Week 3:** 23 first downs\n- **Week 6:** 17 first downs\n\nSince 23 is greater than 17, Week 3 had 6 more first downs than Week 6.",
+      "gdagent": "The number of first downs in **Week 3** was **above** (greater than) the number in **Week 6**.",
+      "auto": "Based on the data provided:\n\n- **Week 3** (October 2 vs. Tampa Bay Buccaneers): **23** first downs\n- **Week 6** (October 23 at Philadelphia Eagles): **17** first downs\n\nTherefore, the number of first downs in **Week 3 (23) was above** the number in **Week 6 (17)** \u2014 a difference of **6** first downs."
+    }
+  },
+  "W357": {
+    "id": "W357",
+    "group": "p_w",
+    "question": "was it 2012 or 2013 that ciara released got me good?",
+    "truth": "2012",
+    "table": "csv/204-csv/895.csv",
+    "engines": {
+      "direct": "Based on the data, Ciara released **\"Got Me Good\"** in **2012**.\n\nThe relevant row is:\n- `Chart Year`: **2012**\n- `Artist`: Ciara\n- `Album`: Forthcoming Album\n- `Song`: Got Me Good\n- `Billboard Hot 100`: New Single",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "It was **2012**.",
+      "auto": "Based on the data, Ciara released **\"Got Me Good\"** in **2012**.\n\nThe relevant row is:\n`2012, Ciara, Forthcoming Album, Got Me Good, New Single, ,`"
+    }
+  },
+  "W341": {
+    "id": "W341",
+    "group": "p_w",
+    "question": "how long did it take loten 1 to go 30.30 km?",
+    "truth": "16:14.1",
+    "table": "csv/203-csv/236.csv",
+    "engines": {
+      "direct": "Based on the data, **Loten 1** took **16 minutes and 14.1 seconds** (recorded as `16:14.1` in the `Time_duplicated_0` column) to complete the 30.30 km stage (SS1). Its average speed was 111.98 km/h.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "The 'Time' column contains times of day (e.g., '07:43'), not stage durations. How should we convert it to numeric for summation? For example, as minutes since midnight, or as a decimal hour?",
+      "auto": "Based on the data, **Loten 1** took **16 minutes and 14.1 seconds** (16:14.1) to complete the 30.30 km stage.\n\nThis is recorded in the `Time_duplicated_0` column for the row where `Name` is \"Loten 1\" (Stage SS1). The average speed for that stage was 111.98 km/h."
+    }
+  },
+  "W34": {
+    "id": "W34",
+    "group": "p_w",
+    "question": "does a pg7 screw have a larger pitch than a pg16 screw?",
+    "truth": "no",
+    "table": "csv/204-csv/142.csv",
+    "engines": {
+      "direct": "No, a PG7 screw does **not** have a larger pitch than a PG16 screw.\n\nBased on the data:\n\n- **PG7** has a pitch of **0.05 in (1.270 mm)**\n- **PG16** has a pitch of **0.05556 in (1.4112 mm)**\n\nSince 0.05 < 0.05556, the PG16 screw actually has the **larger** pitch.",
+      "compute": "Based on the query result, the data provides two distinct pitch values:\n\n- **0.05 in (1.270 mm)** \u2013 appears once\n- **0.0625 in (1.5875 mm)** \u2013 appears five times\n\nAssuming the standard mapping for PG thread sizes (where PG7 corresponds to the smaller pitch and PG16 to the larger pitch), the answer is **no**.\n\n- PG7 has a pitch of **1.270 mm** (0.05 in).\n- PG16 has a pitch of **1.5875 mm** (0.0625 in).\n\nSince **1.270 mm < 1.5875 mm**, a PG7 screw has a **smaller** pitch than a PG16 screw, not a larger one.",
+      "gdagent": "No, a **pg7** screw does **not** have a larger pitch than a **pg16** screw. Based on the data, the pitch for pg7 is actually **smaller** than that of pg16, so the statement is **False**.",
+      "auto": "No. Based on the data, a **PG7** screw has a **smaller** pitch than a **PG16** screw.\n\n- **PG7** pitch: `0.05 in (1.270 mm)`\n- **PG16** pitch: `0.05556 in (1.4112 mm)`\n\nSince 0.05 < 0.05556, the PG7 thread pitch is smaller (i.e., the threads are closer together) than the PG16 pitch."
+    }
+  },
+  "W360": {
+    "id": "W360",
+    "group": "p_w",
+    "question": "did milicic score more goals than skoko?",
+    "truth": "yes",
+    "table": "csv/204-csv/241.csv",
+    "engines": {
+      "direct": "Yes, Milicic scored more goals than Skoko.\n\n- **Milicic**: 2 total goals\n- **Skoko**: 1 total goal\n\nSince 2 > 1, Milicic scored exactly 1 more goal than Skoko.",
+      "compute": "Based on the provided query result, the dataset is **empty** \u2014 it contains only the column headers (`Player`, `Total Goals`) and no data rows.\n\nTherefore, it is **impossible to determine** whether Milicic scored more goals than Skoko, as there are no values to compare. No goal totals are available for either player in this result.",
+      "gdagent": "Are both 'milicic' and 'skoko' present in the Player column?",
+      "auto": "Yes, Milicic scored more goals than Skoko.\n\n- **Milicic**: 2 Total Goals\n- **Skoko**: 1 Total Goal\n\nSince 2 > 1, Milicic scored exactly one more goal than Skoko."
+    }
+  },
+  "W159": {
+    "id": "W159",
+    "group": "p_w",
+    "question": "how long between manunda hawks win in 2006 and their next win?",
+    "truth": "5 years",
+    "table": "csv/203-csv/80.csv",
+    "engines": {
+      "direct": "Based on the data, the Manunda Hawks won in **2006** and again in **2011**. The time between these two wins is:\n\n**2011 \u2212 2006 = 5 years**\n\nSo the gap between their 2006 win and their next win was **5 years**.",
+      "compute": "Based on the provided data, the next win for the Manunda Hawks after their 2006 win occurred in **2007**.\n\nTherefore, the time between the 2006 win and the next win was **1 year** (specifically, from 2006 to 2007).",
+      "gdagent": "The Manunda Hawks won again **5 years** after their 2006 premiership.",
+      "auto": "Based on the data, Manunda Hawks won in **2006** and again in **2011**. The time between these two wins is **5 years** (2011 \u2212 2006 = 5)."
+    }
+  },
+  "W332": {
+    "id": "W332",
+    "group": "p_w",
+    "question": "did tom ford or alexander mcqueen win the award in 1999?",
+    "truth": "Alexander McQueen",
+    "table": "csv/203-csv/205.csv",
+    "engines": {
+      "direct": "Based on the data, **Alexander McQueen** won the award in 1999.\n\nThe specific row for 1999 lists:\n- **Year:** 1999\n- **Designer(s):** Alexander McQueen\n- **Brief description:** Cream lace dress with brown leather collar and sandals\n- **Selected by:** Susannah Frankel\n- **Associated publication:** The Independent\n\nTom Ford does not appear in the dataset for 1999 (he appears in 2001 and 2004 for Yves Saint Laurent Rive Gauche).",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "Yes, **Tom Ford** or **Alexander McQueen** (or both) appear in the 1999 award data. The check returned **True**, meaning at least one of them is listed as a designer in that year's rows.",
+      "auto": "Based on the data, **Alexander McQueen** won the award in 1999, not Tom Ford.\n\n- **Year:** 1999\n- **Designer(s):** Alexander McQueen\n- **Brief description:** \"Cream lace dress with brown leather collar and sandals\"\n- **Selected by:** Susannah Frankel\n- **Associated publication:** The Independent\n\nTom Ford is listed as the designer for the years 2001 and 2004 (for Yves Saint Laurent Rive Gauche), but not for 1999."
+    }
+  },
+  "W296": {
+    "id": "W296",
+    "group": "p_w",
+    "question": "did dmitry mikhailovich golitsyn or andrey kirillovich razumovsky serve as ambassador longer?",
+    "truth": "Dmitry Mikhailovich Golitsyn",
+    "table": "csv/203-csv/840.csv",
+    "engines": {
+      "direct": "Dmitry Mikhailovich Golitsyn served as ambassador for a much longer period than Andrey Kirillovich Razumovsky.\n\n- **Dmitry Mikhailovich Golitsyn**: from **October 1761** to **April 1792** \u2014 approximately **30 years and 6 months**.\n- **Andrey Kirillovich Razumovsky**: from **5 October 1801** to **7 September 1806** \u2014 approximately **4 years and 11 months**.\n\nThus, **Golitsyn** held the post for over 25 years longer than Razumovsky.",
+      "compute": "ERROR: Query plan rejected: select: column 'ambassador' does not exist",
+      "gdagent": "How should dates without a day component (e.g., 'October 1761') be interpreted when converting to datetime? Should we assume the first day of the month, the last day, or something else?",
+      "auto": "Dmitry Mikhailovich Golitsyn served **longer** than Andrey Kirillovich Razumovsky.\n\n- **Golitsyn**: from **October 1761** to **April 1792** \u2192 approximately **30 years and 6 months**.\n- **Razumovsky**: from **5 October 1801** to **7 September 1806** \u2192 approximately **4 years and 11 months**.\n\nGolitsyn\u2019s tenure was about **25 years longer** than Razumovsky\u2019s."
+    }
+  },
+  "W349": {
+    "id": "W349",
+    "group": "p_w",
+    "question": "did sweden or ukraine score the first rank?",
+    "truth": "Ukraine",
+    "table": "csv/204-csv/65.csv",
+    "engines": {
+      "direct": "Based on the data, **Ukraine** scored the first rank, not Sweden.\n\n- **Rank 1**: Eskender Mustafaiev (Ukraine) with a time of **38.77** (noted as Q).\n- **Rank 4**: Christoffer Lindhe (Sweden) with a time of **41.52**.",
+      "compute": "Based on the provided result, **the question cannot be answered**.\n\nThe data contains only two columns:\n\n- **Rank**: `1`\n- **Lane**: `5`\n\nThere is no column for country names (e.g., Sweden or Ukraine) or scores. The result indicates that the first rank corresponds to **Lane 5**, but it does not specify which country occupied that lane. Therefore, it is impossible to determine from this data whether Sweden or Ukraine scored the first rank.",
+      "gdagent": "Yes, **Sweden** or **Ukraine** (or both) achieved the **first rank** (Rank = 1) in the data.",
+      "auto": "Based on the data, **Ukraine** scored the first rank.\n\n- **Rank 1** is held by **Eskender Mustafaiev** of **Ukraine** with a time of **38.77** (noted as Q).\n- **Sweden** (Christoffer Lindhe) finished in **Rank 4** with a time of **41.52**."
+    }
+  },
+  "W229": {
+    "id": "W229",
+    "group": "p_w",
+    "question": "is anastasija katriova more or less than 1.8m tall?",
+    "truth": "less",
+    "table": "csv/203-csv/825.csv",
+    "engines": {
+      "direct": "Based on the data, **Anastasija Katriova** is **less than 1.8 m** tall. Her listed height is **1.76 m (5 ft 9 1\u20442 in)**.",
+      "compute": "ERROR: Query plan rejected: filter: column 'FullName' does not exist",
+      "gdagent": "Anastasija Katriova is **less than 1.8 meters** tall.",
+      "auto": "Anastasija Katriova is **less than 1.8 m tall**. Her listed height is **1.76 m (5 ft 9 1\u20442 in)**."
+    }
+  },
+  "W146": {
+    "id": "W146",
+    "group": "p_w",
+    "question": "did the song \"just us\" reach the charts before the song \"can you feel it\"?",
+    "truth": "Yes",
+    "table": "csv/202-csv/241.csv",
+    "engines": {
+      "direct": "Yes, **\"Just Us\"** reached the charts **before** **\"Can You Feel It\"**.\n\n- **\"Just Us\"** is associated with the year **1980** (first column of the row) and charted at **#2** on the US Dance chart and **#29** on the US R&B chart.\n- **\"Can You Feel It\"** is associated with the year **1993** and charted at **#2** on the US Dance chart and **#75** on the GER chart.\n\nSince 1980 < 1993, \"Just Us\" reached the charts 13 years earlier.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "The dataset facts show that the 'Title' column is of integer type (e.g., 1980) and the 'Year' column is of string type (e.g., 'Earth Can Be Just Like Heaven'). The query expects 'Title' to be a string for matching and 'Year' to be numeric. Should I treat the 'Year' column as the song title and the 'Title' column as the numeric year, or is there a different intended mapping?",
+      "auto": "Yes. Based on the data, **\"Just Us\"** reached the charts in **1980**, while **\"Can You Feel It\"** reached the charts in **1993**. \n\nSpecifically:\n- **\"Just Us\"** (Year: 1980) charted on **US Dance** (peak position 2) and **US R&B** (peak position 29).\n- **\"Can You Feel It\"** (Year: 1993) charted on **US Dance** (peak position 2) and **GER** (peak position 75).\n\nSince 1980 is earlier than 1993, \"Just Us\" reached the charts before \"Can You Feel It\"."
+    }
+  },
+  "W367": {
+    "id": "W367",
+    "group": "p_w",
+    "question": "how far removed were the times from the fifth place and the tenth place contestant?",
+    "truth": ".32",
+    "table": "csv/204-csv/201.csv",
+    "engines": {
+      "direct": "Based on the dataset, here are the relevant times for the 5th and 10th place contestants:\n\n- **5th place:** Jan Bos (Netherlands) \u2014 **1:09.42** (+0.53 behind the leader)\n- **10th place:** Dmitry Dorofeyev (Russia) \u2014 **1:09.74** (+0.85 behind the leader)\n\n**How far apart are they?**  \nThe 10th place time is **0.32 seconds** slower than the 5th place time (1:09.74 \u2212 1:09.42 = 0.32).\n\n**Relative to the leader (Shani Davis, 1:08.89):**  \n- The 5th place contestant was **0.53 seconds** behind.  \n- The 10th place contestant was **0.85 seconds** behind.  \n- The 10th place was **0.32 seconds** further behind the leader than the 5th place.",
+      "compute": "Based on the query result, the time gaps relative to the 5th and 10th place contestants are as follows:\n\n- **Relative to 10th place:** The times were behind by **+1.63** and **+1.94** (units, e.g., seconds).\n- **Relative to 5th place:** The time was behind by **+3.80**, while the second entry is missing (indicated by `\u2013`), meaning no data was available for that comparison.\n\n| Place | Time behind |\n|-------|-------------|\n| 10th  | +1.63, +1.94 |\n| 5th   | +3.80, \u2013     |\n\nIn summary, the contestant(s) were 1.63 and 1.94 units behind the 10th place time, and 3.80 units behind the 5th place time (with one missing value).",
+      "gdagent": "```python\ndef time_to_seconds(t):\n    if pd.isna(t):\n        return None\n    if isinstance(t, (int, float)):\n        return float(t)\n    s = str(t).strip()\n    if ':' in s:\n        parts = s.split(':')\n        if len(parts) == 2:\n            return int(parts[0]) * 60 + float(parts[1])\n        elif len(parts) == 3:\n            return int(parts[0]) * 3600 + int(parts[1]) * 60 + float(parts[2])\n        else:\n            return None\n    else:\n        try:\n            return float(s)\n        except:\n            return None\n\nrow5 = df[df['Rank'] == 5]\nrow10 = df[df['Rank'] == 10]\n\nif row5.empty or row10.empty:\n    result = None\nelse:\n    t5 = time_to_seconds(row5.iloc[0]['Time'])\n    t10 = time_to_seconds(row10.iloc[0]['Time'])\n    if t5 is None or t10 is None:\n        result = None\n    else:\n        result = abs(t5 - t10)\n```\n\nThe absolute difference between the fifth and tenth place times is **`result`** seconds.",
+      "auto": "The 5th-place finisher (Jan Bos) recorded **1:09.42** and the 10th-place finisher (Dmitry Dorofeyev) recorded **1:09.74**.  \n\nThe time gap between them was **0.32 seconds** (1:09.74 \u2212 1:09.42).  \n\nRelative to the winner (Shani Davis, 1:08.89), the 5th place was **+0.53** behind and the 10th place was **+0.85** behind."
+    }
+  },
+  "W178": {
+    "id": "W178",
+    "group": "p_w",
+    "question": "was 18th cross chronologically after moggina manasu?",
+    "truth": "Yes",
+    "table": "csv/203-csv/463.csv",
+    "engines": {
+      "direct": "Yes, **18th Cross** was chronologically after **Moggina Manasu**.\n\n- **Moggina Manasu** was released in **2008**.\n- **18th Cross** was released in **2012**.\n\nSince 2012 > 2008, 18th Cross came later in time.",
+      "compute": "ERROR: timed out after 120s",
+      "gdagent": "Yes, **18th Cross** was released chronologically after **Moggina Manasu**. The data shows that the year of *18th Cross* is strictly greater than that of *Moggina Manasu*.",
+      "auto": "Yes, **18th Cross** was chronologically after **Moggina Manasu**.\n\n- **Moggina Manasu** is listed with the year **2008**.\n- **18th Cross** is listed with the year **2012**.\n\nSince 2012 > 2008, 18th Cross came later in the timeline."
+    }
+  },
+  "W12": {
+    "id": "W12",
+    "group": "p_w",
+    "question": "did hillary clinton or john mccain win 51% of the vote in the march 31, 2008 rasmussen reports poll?",
+    "truth": "John McCain",
+    "table": "csv/203-csv/662.csv",
+    "engines": {
+      "direct": "Based on the data, **John McCain** received 51% of the vote in the March 31, 2008 Rasmussen Reports poll, not Hillary Clinton.\n\nSpecifically, in that poll:\n- **Hillary Clinton** received **36%** (vs. John McCain's 51%).\n- (In the same poll's other matchup, Barack Obama received 46% vs. John McCain's 42%.)",
+      "compute": "Based on the provided data, a value of **51%** appears in the second column (labeled `%_duplicated_0`) for the first row:\n\n| Poll Source | % | %_duplicated_0 |\n|---|---|---|\n| Rasmussen Reports | 36 | **51** |\n\nHowever, the columns are not explicitly labeled with candidate names (e.g., \"Clinton\" or \"McCain\"). The data only shows percentages without indicating which candidate each percentage corresponds to. Therefore, while the figure **51%** is present in the dataset, **I cannot definitively confirm whether Hillary Clinton or John McCain received that 51%** based solely on the information provided. To answer the original question accurately, you would need the candidate labels associated with each column.",
+      "gdagent": "Yes, according to the data, **one of them did** \u2014 either Hillary Clinton or John McCain received **51%** in the March 31, 2008 Rasmussen Reports poll. The check confirmed that at least one of the two candidates' percentages equaled 51 in that specific poll.",
+      "auto": "Based on the data for the **March 31, 2008 Rasmussen Reports poll**, **John McCain** received **51%** of the vote in the matchup against Hillary Clinton. Hillary Clinton received **36%** in that same matchup.\n\nSpecifically, the row is:\n- `Rasmussen Reports, 500, 4.5, \"Mar 31, 2008\", Hillary Clinton, 36, John McCain, 51`\n\nNote: The same poll also included a separate matchup between Barack Obama and John McCain, where Obama received 46% and McCain received 42% \u2014 so McCain's 51% figure applies only to the Clinton\u2013McCain pairing."
+    }
+  },
+  "W237": {
+    "id": "W237",
+    "group": "p_w",
+    "question": "how long has it been since chernobyl - 6 had it's construction cancelled?",
+    "truth": "26 years",
+    "table": "csv/204-csv/566.csv",
+    "engines": {
+      "direct": "Based strictly on the data provided, the status for **Chernobyl-6** is:\n\n- **Status:** \"construction cancelled in 1988\"\n\nThe dataset does **not** include a current date or a reference date, so the exact number of years since the cancellation **cannot be calculated** from the information given. The only verifiable fact is that the cancellation occurred in **1988**.",
+      "compute": "ERROR: Query plan rejected: select: column 'reactor_name' does not exist",
+      "gdagent": "Based on the data, the construction cancellation year was extracted as **19**, which would place the cancellation **2007 years, 7 months, and 25 days** ago.  \n\nHowever, that year seems like a partial extraction \u2014 the actual year is likely **1986** (the Chernobyl disaster era). If we assume 1986, the time elapsed would be about **38 years** as of today.  \n\nSince the dataset\u2019s status text only yielded \"19\", the precise duration cannot be reliably determined from the available data.",
+      "auto": "Based on the data provided, **Chernobyl-6** had its construction **cancelled in 1988** (exact value from the `Status` column: `\"construction cancelled in 1988\"`).\n\nThe time elapsed since that cancellation depends on the current date, which is **not specified in the dataset**. For example, if the current year were 2025, it would have been **37 years** since 1988. However, the dataset itself does not include a reference date, so the precise number of years cannot be determined from the given information alone."
+    }
+  },
+  "W182": {
+    "id": "W182",
+    "group": "p_w",
+    "question": "only class of reagents that can react with carboxyalkyls?",
+    "truth": "Halogenated carboxylic acids",
+    "table": "csv/203-csv/162.csv",
+    "engines": {
+      "direct": "Based on the dataset, the only class of reagents associated with **Carboxyalkyl** cellulose ethers is:\n\n- **Halogenated carboxylic acids**\n\nThis is shown in the row where `Cellulose ethers` = `Carboxyalkyl`, with the specific reagent `Chloroacetic acid` and example `Carboxymethyl cellulose (CMC)`. No other reagent class appears for carboxyalkyls in the data.",
+      "compute": "Based on the provided data, the **only class of reagents** that can react with carboxyalkyls is **Halogenated carboxylic acids**.\n\nThe query result shows a single row with a count (`len`) of **1**, confirming that this is the sole class identified in the dataset.",
+      "gdagent": "Based on the data, the only class of reagents that can react with carboxyalkyls is **halogenated carboxylic acids**.",
+      "auto": "Based on the dataset, the only reagent class associated with **Carboxyalkyl** cellulose ethers is **Halogenated carboxylic acids**. This is shown in the row for **Carboxymethyl cellulose (CMC)**, where the `Reagent` column is `Halogenated carboxylic acids` and the specific reagent is `Chloroacetic acid`."
+    }
+  },
+  "W87": {
+    "id": "W87",
+    "group": "p_w",
+    "question": "how long has the henry j. kaiser been active?",
+    "truth": "28",
+    "table": "csv/204-csv/559.csv",
+    "engines": {
+      "direct": "Based on the dataset, the **Henry J. Kaiser** (Hull No. T-AO-187) has been active from **1986 to present**, as shown in the `Years Active` column: `1986\u2013present`. Its status is listed as **Active\u2014Southern California Duty Oiler**.\n\nThis means it has been in service for approximately **38\u201339 years** (depending on the current year), with no inactivation recorded in the data.",
+      "compute": "ERROR: LLM returned an empty plan response after 3 attempts.",
+      "gdagent": "The 'Years Active' value for 'Henry J. Kaiser' is '1986\u2013present'. How should 'present' be interpreted when computing the duration? For example, should it be treated as the current year, or excluded, or handled differently?",
+      "auto": "Based on the dataset, the **Henry J. Kaiser** (Hull No. T-AO-187) has been active from **1986 to present**, as shown in the `Years Active` column: `1986\u2013present`. Its status is listed as **\"Active\u2014Southern California Duty Oiler\"**.\n\nThis means it has been in service for approximately **38 years** (as of 2024), with no recorded gaps in service."
+    }
+  }
+}

@@ -1,0 +1,1820 @@
+{
+  "f_w": {
+    "name": "WTQ f_w",
+    "description": "WikiTableQuestions f_w",
+    "questions": [
+      {
+        "id": "W1",
+        "q": "which team won previous to crettyard?",
+        "truth": "Wolfe Tones",
+        "table": "csv/204-csv/772.csv"
+      },
+      {
+        "id": "W2",
+        "q": "after winning on four credits with a full house, what is your payout?",
+        "truth": "32",
+        "table": "csv/203-csv/564.csv"
+      },
+      {
+        "id": "W3",
+        "q": "which players played the same position as ardo kreek?",
+        "truth": "Siim Ennemuist|Andri Aganits",
+        "table": "csv/203-csv/116.csv"
+      },
+      {
+        "id": "W4",
+        "q": "which athlete was from south korea after the year 2010?",
+        "truth": "Kim Yu-na",
+        "table": "csv/203-csv/104.csv"
+      },
+      {
+        "id": "W5",
+        "q": "what was the venue when he placed first?",
+        "truth": "New Delhi, India",
+        "table": "csv/204-csv/706.csv"
+      },
+      {
+        "id": "W6",
+        "q": "who ranked right after turkey?",
+        "truth": "Sweden",
+        "table": "csv/203-csv/812.csv"
+      },
+      {
+        "id": "W7",
+        "q": "who was the top ranked competitor in this race?",
+        "truth": "Iryna Shpylova",
+        "table": "csv/204-csv/552.csv"
+      },
+      {
+        "id": "W8",
+        "q": "what was the number of silver medals won by ukraine?",
+        "truth": "2",
+        "table": "csv/203-csv/175.csv"
+      },
+      {
+        "id": "W9",
+        "q": "what is the largest penalty?",
+        "truth": "10",
+        "table": "csv/204-csv/664.csv"
+      },
+      {
+        "id": "W10",
+        "q": "what is the number of tv shows that charmaine sheh has appeared on?",
+        "truth": "9",
+        "table": "csv/203-csv/631.csv"
+      },
+      {
+        "id": "W11",
+        "q": "amazon is at the top of the chart, but what is the name below it?",
+        "truth": "Antelope",
+        "table": "csv/204-csv/568.csv"
+      },
+      {
+        "id": "W12",
+        "q": "when was the last time kansas state lost with 0 points in manhattan?",
+        "truth": "1964",
+        "table": "csv/203-csv/703.csv"
+      },
+      {
+        "id": "W13",
+        "q": "who was the only judge appointed by mckinley?",
+        "truth": "David Davie Shelby",
+        "table": "csv/203-csv/563.csv"
+      },
+      {
+        "id": "W14",
+        "q": "who was the first to take office?",
+        "truth": "Jaafar Mohamed",
+        "table": "csv/204-csv/668.csv"
+      },
+      {
+        "id": "W15",
+        "q": "what is the next event after hardcore tv #15?",
+        "truth": "Hardcore TV #21",
+        "table": "csv/204-csv/23.csv"
+      },
+      {
+        "id": "W16",
+        "q": "which composer produced his title after 2001?",
+        "truth": "Pete Doherty",
+        "table": "csv/204-csv/969.csv"
+      },
+      {
+        "id": "W17",
+        "q": "which player ranked the most?",
+        "truth": "Nicky English",
+        "table": "csv/204-csv/952.csv"
+      },
+      {
+        "id": "W18",
+        "q": "list two pylons that are at most, 80 m in height.",
+        "truth": "Mittersill goods aerial tramway|Singapore cable car",
+        "table": "csv/203-csv/375.csv"
+      },
+      {
+        "id": "W19",
+        "q": "who received the least amount of votes?",
+        "truth": "Karen Olsson",
+        "table": "csv/204-csv/786.csv"
+      },
+      {
+        "id": "W20",
+        "q": "what is the next highest hard drive available after the 30gb model?",
+        "truth": "64GB SSD",
+        "table": "csv/204-csv/451.csv"
+      },
+      {
+        "id": "W21",
+        "q": "which mountain peak has a prominence more than 10,000 ft?",
+        "truth": "Mount Whitney",
+        "table": "csv/204-csv/25.csv"
+      },
+      {
+        "id": "W22",
+        "q": "which schools have the largest number of shared titles?",
+        "truth": "Royal Belfast Academical Institution|Campbell College",
+        "table": "csv/203-csv/362.csv"
+      },
+      {
+        "id": "W23",
+        "q": "what name comes next fairfield?",
+        "truth": "Waverley",
+        "table": "csv/204-csv/476.csv"
+      },
+      {
+        "id": "W24",
+        "q": "which is the most recent source for the name?",
+        "truth": "Clavijo",
+        "table": "csv/202-csv/250.csv"
+      },
+      {
+        "id": "W25",
+        "q": "which province is the top consumer of wine?",
+        "truth": "Yukon",
+        "table": "csv/204-csv/533.csv"
+      },
+      {
+        "id": "W26",
+        "q": "which three artists had a single at number 1 for at least 7 weeks on the australian singles charts in 1977?",
+        "truth": "Julie Covington|Pussyfoot|Andy Gibb",
+        "table": "csv/203-csv/197.csv"
+      },
+      {
+        "id": "W27",
+        "q": "what car achieved the highest qual?",
+        "truth": "40",
+        "table": "csv/203-csv/339.csv"
+      },
+      {
+        "id": "W28",
+        "q": "which secretary of state came after jack pkckersgill?",
+        "truth": "Roch Pinard",
+        "table": "csv/201-csv/27.csv"
+      },
+      {
+        "id": "W29",
+        "q": "what award was won previously just before the medaglia pontificia anno xiii was awarded?",
+        "truth": "Indira Gandhi Peace Prize for Disarmament and Development",
+        "table": "csv/203-csv/769.csv"
+      },
+      {
+        "id": "W30",
+        "q": "when was the last super chinese game released?",
+        "truth": "1999",
+        "table": "csv/203-csv/55.csv"
+      },
+      {
+        "id": "W31",
+        "q": "what year has no place indicated?",
+        "truth": "1982/83",
+        "table": "csv/203-csv/231.csv"
+      },
+      {
+        "id": "W32",
+        "q": "what is the number of games played against vietnam?",
+        "truth": "1",
+        "table": "csv/204-csv/913.csv"
+      },
+      {
+        "id": "W33",
+        "q": "what is the number of points scored on 6 february 1922?",
+        "truth": "1",
+        "table": "csv/204-csv/267.csv"
+      },
+      {
+        "id": "W34",
+        "q": "which illustrator was responsible for the last award winner?",
+        "truth": "Helen Oxenbury",
+        "table": "csv/203-csv/788.csv"
+      },
+      {
+        "id": "W35",
+        "q": "what is the number of buildings under 200 ft?",
+        "truth": "1",
+        "table": "csv/203-csv/837.csv"
+      },
+      {
+        "id": "W36",
+        "q": "what number of mainlands have populations under 100,000?",
+        "truth": "9",
+        "table": "csv/203-csv/401.csv"
+      },
+      {
+        "id": "W37",
+        "q": "which was the first country to sell weapons to iraq?",
+        "truth": "Czechoslovakia",
+        "table": "csv/203-csv/587.csv"
+      },
+      {
+        "id": "W38",
+        "q": "which area has the least number of residents?",
+        "truth": "Ince Blundell",
+        "table": "csv/204-csv/600.csv"
+      },
+      {
+        "id": "W39",
+        "q": "what country won more gold medals than any other?",
+        "truth": "United States",
+        "table": "csv/204-csv/595.csv"
+      },
+      {
+        "id": "W40",
+        "q": "which site was listed earlier, the state public school or the edwin r. clarke library?",
+        "truth": "Edwin R. Clarke Library",
+        "table": "csv/204-csv/423.csv"
+      },
+      {
+        "id": "W41",
+        "q": "aside from 316, what was the other works number used in 1883?",
+        "truth": "317",
+        "table": "csv/204-csv/30.csv"
+      },
+      {
+        "id": "W42",
+        "q": "which team did lau nim yat play for after he was transferred?",
+        "truth": "Biu Chun Rangers",
+        "table": "csv/204-csv/968.csv"
+      },
+      {
+        "id": "W43",
+        "q": "which mountain peak is no higher than 13,149 ft?",
+        "truth": "Mount Ritter",
+        "table": "csv/204-csv/25.csv"
+      },
+      {
+        "id": "W44",
+        "q": "between bjorn ferry, simon elder and erik lesser - who had the most penalties?",
+        "truth": "Erik Lesser",
+        "table": "csv/204-csv/664.csv"
+      },
+      {
+        "id": "W45",
+        "q": "taylor kelly is shorter than 6' 3\", which other player is also shorter than 6' 3\"?",
+        "truth": "Steven Shepp",
+        "table": "csv/204-csv/105.csv"
+      },
+      {
+        "id": "W46",
+        "q": "which winner won more tournaments, jeff maggert or tiger woods?",
+        "truth": "Tiger Woods",
+        "table": "csv/204-csv/85.csv"
+      },
+      {
+        "id": "W47",
+        "q": "who weighs more, dexter fields or ovie soko?",
+        "truth": "Ovie Soko",
+        "table": "csv/204-csv/534.csv"
+      },
+      {
+        "id": "W48",
+        "q": "what is the pylon with the least height listed here?",
+        "truth": "Eibsee Aerial Tramway",
+        "table": "csv/203-csv/375.csv"
+      },
+      {
+        "id": "W49",
+        "q": "what country had the least number of drivers, germany or the uk?",
+        "truth": "Germany",
+        "table": "csv/204-csv/976.csv"
+      },
+      {
+        "id": "W50",
+        "q": "what is the number of children sarah churchill had?",
+        "truth": "7",
+        "table": "csv/204-csv/626.csv"
+      },
+      {
+        "id": "W51",
+        "q": "name the year of the license plate that has the largest amount of alphanumeric digits.",
+        "truth": "2008",
+        "table": "csv/203-csv/82.csv"
+      },
+      {
+        "id": "W52",
+        "q": "which opponent is listed after cleveland freeze in the table?",
+        "truth": "Detroit Waza",
+        "table": "csv/204-csv/151.csv"
+      },
+      {
+        "id": "W53",
+        "q": "what is the least about of runs anyone has?",
+        "truth": "159",
+        "table": "csv/204-csv/154.csv"
+      },
+      {
+        "id": "W54",
+        "q": "which country is represented for both men and women at the top of the list?",
+        "truth": "Ireland",
+        "table": "csv/203-csv/787.csv"
+      },
+      {
+        "id": "W55",
+        "q": "what city was ranked first in 2003?",
+        "truth": "Tokyo",
+        "table": "csv/204-csv/317.csv"
+      },
+      {
+        "id": "W56",
+        "q": "who was the only driver to win in a car other than a subaru impreza after the year 2005?",
+        "truth": "Jas Mangat",
+        "table": "csv/203-csv/667.csv"
+      },
+      {
+        "id": "W57",
+        "q": "which opera has at least 5 acts?",
+        "truth": "Il Giustino",
+        "table": "csv/204-csv/104.csv"
+      },
+      {
+        "id": "W58",
+        "q": "what is the name of the last ship that was scrapped?",
+        "truth": "Wave Ruler",
+        "table": "csv/203-csv/313.csv"
+      },
+      {
+        "id": "W59",
+        "q": "what province is the town of temagami?",
+        "truth": "Ontario",
+        "table": "csv/204-csv/944.csv"
+      },
+      {
+        "id": "W60",
+        "q": "what is the only train to reach a top speed of 500 or more?",
+        "truth": "Transrapid SMT",
+        "table": "csv/204-csv/751.csv"
+      },
+      {
+        "id": "W61",
+        "q": "what is the next whitworth size (in) below 1/8?",
+        "truth": "5/32",
+        "table": "csv/204-csv/828.csv"
+      },
+      {
+        "id": "W62",
+        "q": "which pylon has the most remarks about it?",
+        "truth": "Mittersill goods aerial tramway",
+        "table": "csv/203-csv/375.csv"
+      },
+      {
+        "id": "W63",
+        "q": "which other ship was launched in the same year as the wave victor?",
+        "truth": "Wave Conqueror",
+        "table": "csv/203-csv/313.csv"
+      },
+      {
+        "id": "W64",
+        "q": "after you complete deganya road, what portion comes next?",
+        "truth": "Beit Yitzhak",
+        "table": "csv/203-csv/108.csv"
+      },
+      {
+        "id": "W65",
+        "q": "which brazilian team took the top spot in the 1926 brazilian football cup?",
+        "truth": "Palestra It\u00e1lia-SP",
+        "table": "csv/203-csv/654.csv"
+      },
+      {
+        "id": "W66",
+        "q": "in 2009, which competitor finished faster - the male or the female?",
+        "truth": "male",
+        "table": "csv/203-csv/787.csv"
+      },
+      {
+        "id": "W67",
+        "q": "what party has the most representatives in the diet representation?",
+        "truth": "Your Party",
+        "table": "csv/203-csv/316.csv"
+      },
+      {
+        "id": "W68",
+        "q": "what were the first and last movies greenstreet acted in?",
+        "truth": "The Maltese Falcon|Malaya",
+        "table": "csv/202-csv/200.csv"
+      },
+      {
+        "id": "W69",
+        "q": "what is the only year with the 1st position?",
+        "truth": "1993",
+        "table": "csv/204-csv/117.csv"
+      },
+      {
+        "id": "W70",
+        "q": "who was the only champion?",
+        "truth": "Louisville",
+        "table": "csv/203-csv/200.csv"
+      },
+      {
+        "id": "W71",
+        "q": "what competition did japan compete in 2013?",
+        "truth": "2013 EAFF East Asian Cup",
+        "table": "csv/204-csv/371.csv"
+      },
+      {
+        "id": "W72",
+        "q": "what township has the most land area?",
+        "truth": "Tonganoxie",
+        "table": "csv/204-csv/616.csv"
+      },
+      {
+        "id": "W73",
+        "q": "who scored the most points?",
+        "truth": "Manuela Bravo",
+        "table": "csv/203-csv/22.csv"
+      },
+      {
+        "id": "W74",
+        "q": "what is the lowest place they came in",
+        "truth": "5th",
+        "table": "csv/204-csv/426.csv"
+      },
+      {
+        "id": "W75",
+        "q": "how long was the teams longest losing streak?",
+        "truth": "5 games",
+        "table": "csv/204-csv/151.csv"
+      },
+      {
+        "id": "W76",
+        "q": "which film aired in 1994 and has marika as the role?",
+        "truth": "Embrace of the Vampire",
+        "table": "csv/201-csv/36.csv"
+      },
+      {
+        "id": "W77",
+        "q": "who was the winner after 2007?",
+        "truth": "Laois",
+        "table": "csv/204-csv/716.csv"
+      },
+      {
+        "id": "W78",
+        "q": "what country had the most receipts per capita in 2005?",
+        "truth": "Dominican Republic",
+        "table": "csv/203-csv/54.csv"
+      },
+      {
+        "id": "W79",
+        "q": "which has a distance less than 3.0 kilometers?",
+        "truth": "Bizen-Mikado",
+        "table": "csv/203-csv/273.csv"
+      },
+      {
+        "id": "W80",
+        "q": "when was joe clark first elected?",
+        "truth": "1934",
+        "table": "csv/203-csv/214.csv"
+      },
+      {
+        "id": "W81",
+        "q": "which building has 8 floors and is 240 ft tall?",
+        "truth": "Industrial Exposition Building",
+        "table": "csv/203-csv/105.csv"
+      },
+      {
+        "id": "W82",
+        "q": "number of teams above 9 medals",
+        "truth": "3",
+        "table": "csv/203-csv/466.csv"
+      },
+      {
+        "id": "W83",
+        "q": "name a site that was listed no later than 1960.",
+        "truth": "Chicago Road Informational Designation",
+        "table": "csv/204-csv/423.csv"
+      },
+      {
+        "id": "W84",
+        "q": "baranov has played from 2004 to the present. what is his nationality?",
+        "truth": "Belarus",
+        "table": "csv/204-csv/421.csv"
+      },
+      {
+        "id": "W85",
+        "q": "which product was to be used longer, crest whitestrips classic or crest whitestrips 3d vivid?",
+        "truth": "Crest Whitestrips Classic",
+        "table": "csv/204-csv/625.csv"
+      },
+      {
+        "id": "W86",
+        "q": "who was the top goalscorer on this team?",
+        "truth": "Garra Dembele",
+        "table": "csv/204-csv/784.csv"
+      },
+      {
+        "id": "W87",
+        "q": "the central american championships and what other competition occurred in 2010?",
+        "truth": "Central American and Caribbean Games",
+        "table": "csv/204-csv/760.csv"
+      },
+      {
+        "id": "W88",
+        "q": "in which olympic games did arasay thondike not finish in the top 20?",
+        "truth": "2012",
+        "table": "csv/203-csv/91.csv"
+      },
+      {
+        "id": "W89",
+        "q": "only player to serve as captain from 1998-2007",
+        "truth": "Rapha\u00ebl Iba\u00f1ez",
+        "table": "csv/204-csv/342.csv"
+      },
+      {
+        "id": "W90",
+        "q": "which broadcaster hosted 3 titles but they had only 1 episode?",
+        "truth": "Channel 4",
+        "table": "csv/204-csv/903.csv"
+      },
+      {
+        "id": "W91",
+        "q": "what was the name of the competition that took place before the olympic games in 1996?",
+        "truth": "World Championships",
+        "table": "csv/203-csv/874.csv"
+      },
+      {
+        "id": "W92",
+        "q": "what number of nations received 1 medal?",
+        "truth": "10",
+        "table": "csv/204-csv/595.csv"
+      },
+      {
+        "id": "W93",
+        "q": "whos name is listed last on the chart?",
+        "truth": "Kevin Watson",
+        "table": "csv/204-csv/482.csv"
+      },
+      {
+        "id": "W94",
+        "q": "bob caudle was an announcer, who was the other one?",
+        "truth": "Lance Russell",
+        "table": "csv/204-csv/811.csv"
+      },
+      {
+        "id": "W95",
+        "q": "what is the number of lakes that have an area less than 100 km squared?",
+        "truth": "51",
+        "table": "csv/203-csv/302.csv"
+      },
+      {
+        "id": "W96",
+        "q": "what is the number of russian participants in this set of semifinals?",
+        "truth": "2",
+        "table": "csv/204-csv/59.csv"
+      },
+      {
+        "id": "W97",
+        "q": "what was the number of combined tackles in 2010?",
+        "truth": "70",
+        "table": "csv/204-csv/756.csv"
+      },
+      {
+        "id": "W98",
+        "q": "which nation has earned the least amount of gold medals?",
+        "truth": "Maldives",
+        "table": "csv/203-csv/497.csv"
+      },
+      {
+        "id": "W99",
+        "q": "what core diameter (in) comes after 0.0930?",
+        "truth": "0.1162",
+        "table": "csv/204-csv/828.csv"
+      },
+      {
+        "id": "W100",
+        "q": "what member comes next after hon trish worth?",
+        "truth": "Don Randall",
+        "table": "csv/204-csv/659.csv"
+      },
+      {
+        "id": "W101",
+        "q": "who held the title before the public enemy regained it on april 8th, 1995?",
+        "truth": "Chris Benoit and Dean Malenko",
+        "table": "csv/204-csv/23.csv"
+      },
+      {
+        "id": "W102",
+        "q": "which season(s) earned first place?",
+        "truth": "1983/84|1985/86|1987/88|1996/97",
+        "table": "csv/203-csv/231.csv"
+      },
+      {
+        "id": "W103",
+        "q": "what is the name of the oldest map/catalog?",
+        "truth": "M45",
+        "table": "csv/204-csv/281.csv"
+      },
+      {
+        "id": "W104",
+        "q": "which driver has the least amount of points?",
+        "truth": "Ralf Schumacher",
+        "table": "csv/203-csv/76.csv"
+      },
+      {
+        "id": "W105",
+        "q": "what is the number of products that were introduced in 2010?",
+        "truth": "3",
+        "table": "csv/204-csv/625.csv"
+      },
+      {
+        "id": "W106",
+        "q": "who is ranked #1?",
+        "truth": "Cuba",
+        "table": "csv/204-csv/302.csv"
+      },
+      {
+        "id": "W107",
+        "q": "which was the only album to be released by b'in music in an even-numbered year?",
+        "truth": "Kissing The Future of Love",
+        "table": "csv/203-csv/276.csv"
+      },
+      {
+        "id": "W108",
+        "q": "which african country has the least champion golfers according to this table?",
+        "truth": "Zimbabwe",
+        "table": "csv/204-csv/396.csv"
+      },
+      {
+        "id": "W109",
+        "q": "which of the girls had the least amount in archery?",
+        "truth": "Bernie",
+        "table": "csv/204-csv/345.csv"
+      },
+      {
+        "id": "W110",
+        "q": "marc dos santos started as coach the same year as what other coach?",
+        "truth": "Martin Rennie",
+        "table": "csv/204-csv/832.csv"
+      },
+      {
+        "id": "W111",
+        "q": "what is previous to complete series 10?",
+        "truth": "Complete Series 9",
+        "table": "csv/203-csv/461.csv"
+      },
+      {
+        "id": "W112",
+        "q": "who was this player's next partner after playing with marc lopez in may 2011?",
+        "truth": "Santiago Gonzalez",
+        "table": "csv/204-csv/724.csv"
+      },
+      {
+        "id": "W113",
+        "q": "what team is listed previous to belgium?",
+        "truth": "Ukraine",
+        "table": "csv/204-csv/552.csv"
+      },
+      {
+        "id": "W114",
+        "q": "which contestant is the same age as chris hodgson?",
+        "truth": "Andres Guillama",
+        "table": "csv/203-csv/711.csv"
+      },
+      {
+        "id": "W115",
+        "q": "what is the number of townships with a population larger than 2,000?",
+        "truth": "4",
+        "table": "csv/204-csv/616.csv"
+      },
+      {
+        "id": "W116",
+        "q": "the london emirates air line pylon has the same height as which pylon?",
+        "truth": "Singapore cable car",
+        "table": "csv/203-csv/375.csv"
+      },
+      {
+        "id": "W117",
+        "q": "geno hayes and nick roach both played which position?",
+        "truth": "LB",
+        "table": "csv/204-csv/783.csv"
+      },
+      {
+        "id": "W118",
+        "q": "in what year did the muncie flyers have an undefeated record?",
+        "truth": "1910",
+        "table": "csv/200-csv/32.csv"
+      },
+      {
+        "id": "W119",
+        "q": "according to this table, which party is japan's oldest political party?",
+        "truth": "Japanese Communist Party (JCP) Nihon Ky\u014dsan-t\u014d \u65e5\u672c\u5171\u7523\u515a",
+        "table": "csv/203-csv/316.csv"
+      },
+      {
+        "id": "W120",
+        "q": "what movies did greenstreet act for in 1946?",
+        "truth": "Three Strangers|Devotion|The Verdict",
+        "table": "csv/202-csv/200.csv"
+      },
+      {
+        "id": "W121",
+        "q": "what is the number of people living in angus in 2011?",
+        "truth": "116,000",
+        "table": "csv/203-csv/401.csv"
+      },
+      {
+        "id": "W122",
+        "q": "is dean winstanley listed above or below kyle anderson?",
+        "truth": "Above",
+        "table": "csv/203-csv/20.csv"
+      },
+      {
+        "id": "W123",
+        "q": "who got the most bonus points?",
+        "truth": "Jeff Gordon",
+        "table": "csv/203-csv/529.csv"
+      },
+      {
+        "id": "W124",
+        "q": "who was the last draw?",
+        "truth": "Manuela Bravo",
+        "table": "csv/203-csv/22.csv"
+      },
+      {
+        "id": "W125",
+        "q": "which company had the least revenue?",
+        "truth": "Orange Polska",
+        "table": "csv/203-csv/320.csv"
+      },
+      {
+        "id": "W126",
+        "q": "which driver won after ponsiano lwakataka?",
+        "truth": "Mohammed Essa",
+        "table": "csv/203-csv/667.csv"
+      },
+      {
+        "id": "W127",
+        "q": "prost won the drivers title, who was his teammate?",
+        "truth": "Ayrton Senna",
+        "table": "csv/204-csv/455.csv"
+      },
+      {
+        "id": "W128",
+        "q": "which area is listed above chicago?",
+        "truth": "Chennai",
+        "table": "csv/204-csv/317.csv"
+      },
+      {
+        "id": "W129",
+        "q": "name the earliest competition to have a sub.",
+        "truth": "2006 AFC U-17 Championship",
+        "table": "csv/204-csv/371.csv"
+      },
+      {
+        "id": "W130",
+        "q": "what is the partnering name above chanelle scheepers?",
+        "truth": "Anna Hawkins",
+        "table": "csv/204-csv/94.csv"
+      },
+      {
+        "id": "W131",
+        "q": "other than william stuart price, which other businessman was born in tulsa?",
+        "truth": "Joseph L. Parker Jr.",
+        "table": "csv/204-csv/68.csv"
+      },
+      {
+        "id": "W132",
+        "q": "ballymore eustace is from the same county as what team that won in 2009?",
+        "truth": "Maynooth",
+        "table": "csv/204-csv/772.csv"
+      },
+      {
+        "id": "W133",
+        "q": "in which city did the most operettas premiere?",
+        "truth": "Vienna",
+        "table": "csv/203-csv/501.csv"
+      },
+      {
+        "id": "W134",
+        "q": "what is the number of time seyni kountche has been president?",
+        "truth": "13",
+        "table": "csv/203-csv/528.csv"
+      },
+      {
+        "id": "W135",
+        "q": "what is the only network owned by national polytechnic institute?",
+        "truth": "Once TV",
+        "table": "csv/204-csv/779.csv"
+      },
+      {
+        "id": "W136",
+        "q": "what was the same problem that bernard collomb had as innes ireland?",
+        "truth": "Oil pressure",
+        "table": "csv/204-csv/976.csv"
+      },
+      {
+        "id": "W137",
+        "q": "what was the name of the honor/award title given after the international kim il sung prize certificate?",
+        "truth": "Sir Seretse Khama SADC Meda",
+        "table": "csv/203-csv/769.csv"
+      },
+      {
+        "id": "W138",
+        "q": "when was the first game that kansas state won by double digits?",
+        "truth": "1926",
+        "table": "csv/203-csv/703.csv"
+      },
+      {
+        "id": "W139",
+        "q": "what school is listed next after michigan technological university?",
+        "truth": "Missouri University of Science and Technology",
+        "table": "csv/203-csv/721.csv"
+      },
+      {
+        "id": "W140",
+        "q": "who is the first major league hitter to hit two grand slams in one game?",
+        "truth": "Tony Lazzeri",
+        "table": "csv/203-csv/549.csv"
+      },
+      {
+        "id": "W141",
+        "q": "what's the number of schools represented in the table?",
+        "truth": "28",
+        "table": "csv/203-csv/721.csv"
+      },
+      {
+        "id": "W142",
+        "q": "which morgan creek film grossed the most money prior to 1994?",
+        "truth": "Robin Hood: Prince of Thieves",
+        "table": "csv/203-csv/98.csv"
+      },
+      {
+        "id": "W143",
+        "q": "at the 2006 gran premio telmex, who finished last?",
+        "truth": "Dan Clarke",
+        "table": "csv/204-csv/496.csv"
+      },
+      {
+        "id": "W144",
+        "q": "what was the only team to place 5th called?",
+        "truth": "Chelsea",
+        "table": "csv/203-csv/450.csv"
+      },
+      {
+        "id": "W145",
+        "q": "kert toobal is the oldest who is the next oldest player listed?",
+        "truth": "Argo Meresaar",
+        "table": "csv/203-csv/116.csv"
+      },
+      {
+        "id": "W146",
+        "q": "what is the name of the last building on this chart?",
+        "truth": "Idaho Power Building",
+        "table": "csv/204-csv/489.csv"
+      },
+      {
+        "id": "W147",
+        "q": "which team won the most runs?",
+        "truth": "Switzerland",
+        "table": "csv/204-csv/397.csv"
+      },
+      {
+        "id": "W148",
+        "q": "name the player whose fee was not free.",
+        "truth": "Barrie Aitchison",
+        "table": "csv/204-csv/883.csv"
+      },
+      {
+        "id": "W149",
+        "q": "list each of the schools that came in 2nd for cws best finish.",
+        "truth": "Arizona|Penn State|Western Michigan",
+        "table": "csv/203-csv/412.csv"
+      },
+      {
+        "id": "W150",
+        "q": "who finished after claudia poll?",
+        "truth": "Vanessa Garc\u00eda",
+        "table": "csv/204-csv/886.csv"
+      },
+      {
+        "id": "W151",
+        "q": "what is the last code listed?",
+        "truth": "UT",
+        "table": "csv/204-csv/579.csv"
+      },
+      {
+        "id": "W152",
+        "q": "what was the last award that nujoma won?",
+        "truth": "Sir Seretse Khama SADC Meda",
+        "table": "csv/203-csv/769.csv"
+      },
+      {
+        "id": "W153",
+        "q": "what is the top grossing film?",
+        "truth": "Robin Hood: Prince of Thieves",
+        "table": "csv/203-csv/98.csv"
+      },
+      {
+        "id": "W154",
+        "q": "which driver in the top 8, drives a mclaran-mercedes but is not in first place?",
+        "truth": "Kimi R\u00e4ikk\u00f6nen",
+        "table": "csv/203-csv/76.csv"
+      },
+      {
+        "id": "W155",
+        "q": "what town is listed the most?",
+        "truth": "Temagami",
+        "table": "csv/204-csv/944.csv"
+      },
+      {
+        "id": "W156",
+        "q": "who had the top score in the pga championship?",
+        "truth": "Bubba Watson",
+        "table": "csv/203-csv/151.csv"
+      },
+      {
+        "id": "W157",
+        "q": "what was the last district created?",
+        "truth": "Santa Anita",
+        "table": "csv/204-csv/739.csv"
+      },
+      {
+        "id": "W158",
+        "q": "who was the last player in the top 10?",
+        "truth": "Horton Smith",
+        "table": "csv/203-csv/864.csv"
+      },
+      {
+        "id": "W159",
+        "q": "is there a points difference between the 9th position and 19th position on the list?",
+        "truth": "No",
+        "table": "csv/203-csv/76.csv"
+      }
+    ]
+  },
+  "c_w": {
+    "name": "WTQ c_w",
+    "description": "WikiTableQuestions c_w",
+    "questions": [
+      {
+        "id": "W1",
+        "q": "how many more passengers flew to los angeles than to saskatoon from manzanillo airport in 2013?",
+        "truth": "12,467",
+        "table": "csv/203-csv/515.csv"
+      },
+      {
+        "id": "W2",
+        "q": "what is the total population in dzhebariki-khaya?",
+        "truth": "1694",
+        "table": "csv/204-csv/6.csv"
+      },
+      {
+        "id": "W3",
+        "q": "what is the total number of pylons listed?",
+        "truth": "17",
+        "table": "csv/203-csv/375.csv"
+      },
+      {
+        "id": "W4",
+        "q": "how many districts are there in virginia?",
+        "truth": "22",
+        "table": "csv/204-csv/109.csv"
+      },
+      {
+        "id": "W5",
+        "q": "which year had the most titles released?",
+        "truth": "2005",
+        "table": "csv/204-csv/643.csv"
+      },
+      {
+        "id": "W6",
+        "q": "what is the difference in runners-up from coleraine academical institution and royal school dungannon?",
+        "truth": "20",
+        "table": "csv/203-csv/362.csv"
+      },
+      {
+        "id": "W7",
+        "q": "how many times has germany won bronze?",
+        "truth": "2",
+        "table": "csv/203-csv/554.csv"
+      },
+      {
+        "id": "W8",
+        "q": "what is the difference (in years) between when the royal blue began and the year the crusader began?",
+        "truth": "47",
+        "table": "csv/204-csv/336.csv"
+      },
+      {
+        "id": "W9",
+        "q": "how many mines were in temagami?",
+        "truth": "10",
+        "table": "csv/204-csv/944.csv"
+      },
+      {
+        "id": "W10",
+        "q": "how many gold medals did this country win during these olympics?",
+        "truth": "10",
+        "table": "csv/204-csv/884.csv"
+      },
+      {
+        "id": "W11",
+        "q": "how many airlines have a steady ranking?",
+        "truth": "4",
+        "table": "csv/203-csv/515.csv"
+      },
+      {
+        "id": "W12",
+        "q": "how many consecutive songs were by the album leaf?",
+        "truth": "6",
+        "table": "csv/203-csv/357.csv"
+      },
+      {
+        "id": "W13",
+        "q": "what year had a total of 2 titles released?",
+        "truth": "2010",
+        "table": "csv/203-csv/836.csv"
+      },
+      {
+        "id": "W14",
+        "q": "which year had the largest agricultural volume?",
+        "truth": "2010/11",
+        "table": "csv/204-csv/666.csv"
+      },
+      {
+        "id": "W15",
+        "q": "total number of players whose home town was in north carolina (nc)",
+        "truth": "7",
+        "table": "csv/204-csv/526.csv"
+      },
+      {
+        "id": "W16",
+        "q": "how many ships were launched in the year 1944?",
+        "truth": "9",
+        "table": "csv/203-csv/313.csv"
+      },
+      {
+        "id": "W17",
+        "q": "how many total medals has the united states won in women's figure skating?",
+        "truth": "16",
+        "table": "csv/203-csv/104.csv"
+      },
+      {
+        "id": "W18",
+        "q": "what is the total number of gold medals won by jamaica?",
+        "truth": "4",
+        "table": "csv/204-csv/595.csv"
+      },
+      {
+        "id": "W19",
+        "q": "how many historic sites are listed in coldwater?",
+        "truth": "15",
+        "table": "csv/204-csv/423.csv"
+      },
+      {
+        "id": "W20",
+        "q": "which tournament has the largest total win record?",
+        "truth": "Wimbledon",
+        "table": "csv/204-csv/153.csv"
+      },
+      {
+        "id": "W21",
+        "q": "how many players come from alabama?",
+        "truth": "2",
+        "table": "csv/204-csv/534.csv"
+      },
+      {
+        "id": "W22",
+        "q": "how many stars have a magnitude greater than zero?",
+        "truth": "14",
+        "table": "csv/203-csv/56.csv"
+      },
+      {
+        "id": "W23",
+        "q": "how many pylons are in austria?",
+        "truth": "3",
+        "table": "csv/203-csv/375.csv"
+      },
+      {
+        "id": "W24",
+        "q": "how many total row entries are there?",
+        "truth": "21",
+        "table": "csv/203-csv/364.csv"
+      },
+      {
+        "id": "W25",
+        "q": "how many draft picks were between frank tripucka and dale armstrong?",
+        "truth": "10",
+        "table": "csv/203-csv/735.csv"
+      },
+      {
+        "id": "W26",
+        "q": "how many provinces have the same number of districts as kabul?",
+        "truth": "4",
+        "table": "csv/204-csv/704.csv"
+      },
+      {
+        "id": "W27",
+        "q": "what as the percentage total of ratings for episode 8?",
+        "truth": "14.0%",
+        "table": "csv/204-csv/768.csv"
+      },
+      {
+        "id": "W28",
+        "q": "how many catalogs were released?",
+        "truth": "19",
+        "table": "csv/204-csv/966.csv"
+      },
+      {
+        "id": "W29",
+        "q": "how much greater is the height of cable over ground measurement for the peak 2 peak gondola when compared with that of the vanoise express?",
+        "truth": "56 m",
+        "table": "csv/203-csv/457.csv"
+      },
+      {
+        "id": "W30",
+        "q": "how many different men held the wsl title before horshu won his first wsl title?",
+        "truth": "6",
+        "table": "csv/204-csv/684.csv"
+      },
+      {
+        "id": "W31",
+        "q": "how many united states competitors did not win medals?",
+        "truth": "4",
+        "table": "csv/204-csv/664.csv"
+      },
+      {
+        "id": "W32",
+        "q": "how many stations have a distance below 15km?",
+        "truth": "7",
+        "table": "csv/203-csv/273.csv"
+      },
+      {
+        "id": "W33",
+        "q": "how many consecutive km were raced on july 8th?",
+        "truth": "203.0 km (126.1 mi)",
+        "table": "csv/203-csv/475.csv"
+      },
+      {
+        "id": "W34",
+        "q": "how many countries won at least 2 medals in sailing?",
+        "truth": "9",
+        "table": "csv/203-csv/175.csv"
+      },
+      {
+        "id": "W35",
+        "q": "how many total events will occur in all?",
+        "truth": "46",
+        "table": "csv/204-csv/206.csv"
+      },
+      {
+        "id": "W36",
+        "q": "how many times was waterford the opposition?",
+        "truth": "2",
+        "table": "csv/204-csv/952.csv"
+      },
+      {
+        "id": "W37",
+        "q": "how many more general acute care hospitals are there in california than rehabilitation hospitals?",
+        "truth": "33",
+        "table": "csv/203-csv/216.csv"
+      },
+      {
+        "id": "W38",
+        "q": "what is the difference in child population between koraput and puri?",
+        "truth": "51,130",
+        "table": "csv/204-csv/942.csv"
+      },
+      {
+        "id": "W39",
+        "q": "how many were played on a hard surface?",
+        "truth": "7",
+        "table": "csv/204-csv/94.csv"
+      },
+      {
+        "id": "W40",
+        "q": "what were the total number of honors/award titles listed according to this chart?",
+        "truth": "29",
+        "table": "csv/203-csv/769.csv"
+      },
+      {
+        "id": "W41",
+        "q": "how many denominations never dropped below 20%?",
+        "truth": "1",
+        "table": "csv/203-csv/857.csv"
+      },
+      {
+        "id": "W42",
+        "q": "which game had a higher total number of goals scored, 1 or 16?",
+        "truth": "16",
+        "table": "csv/204-csv/267.csv"
+      },
+      {
+        "id": "W43",
+        "q": "what is the average number of times johan museeuw starred?",
+        "truth": "5",
+        "table": "csv/204-csv/156.csv"
+      },
+      {
+        "id": "W44",
+        "q": "how many consecutive weeks did the the gators win until the had their first lost in the 2010 season?",
+        "truth": "4",
+        "table": "csv/204-csv/897.csv"
+      },
+      {
+        "id": "W45",
+        "q": "how many of these missouri tv stations are actually licensed in a city in illinois (il)?",
+        "truth": "7",
+        "table": "csv/204-csv/601.csv"
+      },
+      {
+        "id": "W46",
+        "q": "what were the total number of legs won by ronnie baxter?",
+        "truth": "54",
+        "table": "csv/203-csv/460.csv"
+      },
+      {
+        "id": "W47",
+        "q": "how many aerial tramways are located in france?",
+        "truth": "3",
+        "table": "csv/203-csv/457.csv"
+      },
+      {
+        "id": "W48",
+        "q": "how many players made an appearance that year?",
+        "truth": "20",
+        "table": "csv/203-csv/456.csv"
+      },
+      {
+        "id": "W49",
+        "q": "in how many games did sri lanka score at least 2 goals?",
+        "truth": "16",
+        "table": "csv/204-csv/913.csv"
+      },
+      {
+        "id": "W50",
+        "q": "what is the total number dallara chassis listed in the table?",
+        "truth": "5",
+        "table": "csv/203-csv/99.csv"
+      },
+      {
+        "id": "W51",
+        "q": "what is the difference in year of borth between vachon and vaid?",
+        "truth": "4 years",
+        "table": "csv/204-csv/698.csv"
+      },
+      {
+        "id": "W52",
+        "q": "what is the total of deaths in internment camps and during the wartime flight?",
+        "truth": "173,805",
+        "table": "csv/203-csv/234.csv"
+      },
+      {
+        "id": "W53",
+        "q": "south korea has how many more medals that north korea?",
+        "truth": "10",
+        "table": "csv/203-csv/630.csv"
+      },
+      {
+        "id": "W54",
+        "q": "how many total games did they win?",
+        "truth": "22",
+        "table": "csv/204-csv/388.csv"
+      },
+      {
+        "id": "W55",
+        "q": "what is the total agricultural value in 2008/09?",
+        "truth": "3,729.7",
+        "table": "csv/204-csv/666.csv"
+      },
+      {
+        "id": "W56",
+        "q": "how many tracks on trae's album \"life goes on\"?",
+        "truth": "20",
+        "table": "csv/204-csv/74.csv"
+      },
+      {
+        "id": "W57",
+        "q": "how many years did earl ball coach the muncie flyers?",
+        "truth": "6",
+        "table": "csv/200-csv/32.csv"
+      },
+      {
+        "id": "W58",
+        "q": "how many titles did not list an english translation?",
+        "truth": "7",
+        "table": "csv/203-csv/476.csv"
+      },
+      {
+        "id": "W59",
+        "q": "how many players have a 3 dart average of more than 97?",
+        "truth": "3",
+        "table": "csv/203-csv/460.csv"
+      },
+      {
+        "id": "W60",
+        "q": "which year has a crude birth rate of 29.1 with a population of 22,860?",
+        "truth": "1928",
+        "table": "csv/202-csv/269.csv"
+      },
+      {
+        "id": "W61",
+        "q": "how many times was the location in the united states?",
+        "truth": "3",
+        "table": "csv/203-csv/285.csv"
+      },
+      {
+        "id": "W62",
+        "q": "what was the total number of medals won by united states?",
+        "truth": "2",
+        "table": "csv/203-csv/175.csv"
+      },
+      {
+        "id": "W63",
+        "q": "what is the total days held on # 1st?",
+        "truth": "283",
+        "table": "csv/204-csv/23.csv"
+      },
+      {
+        "id": "W64",
+        "q": "how many dates are in 1972?",
+        "truth": "3",
+        "table": "csv/204-csv/752.csv"
+      },
+      {
+        "id": "W65",
+        "q": "how many 2nd positions were there?",
+        "truth": "4",
+        "table": "csv/204-csv/974.csv"
+      },
+      {
+        "id": "W66",
+        "q": "how many nations won at least 10 medals?",
+        "truth": "8",
+        "table": "csv/203-csv/70.csv"
+      },
+      {
+        "id": "W67",
+        "q": "how many international tourism arrivals in 2010(x1000) did mexico have?",
+        "truth": "22,395",
+        "table": "csv/203-csv/54.csv"
+      },
+      {
+        "id": "W68",
+        "q": "how many locomotives were built after 1900?",
+        "truth": "2",
+        "table": "csv/203-csv/213.csv"
+      },
+      {
+        "id": "W69",
+        "q": "how many points does the artist rita have?",
+        "truth": "43",
+        "table": "csv/203-csv/862.csv"
+      },
+      {
+        "id": "W70",
+        "q": "jimmy johnson won how many consecutive espy awards?",
+        "truth": "4",
+        "table": "csv/203-csv/364.csv"
+      },
+      {
+        "id": "W71",
+        "q": "how many years are listed?",
+        "truth": "5",
+        "table": "csv/204-csv/737.csv"
+      },
+      {
+        "id": "W72",
+        "q": "how much taller is the mountain peak of mount williamson than that of mount keith?",
+        "truth": "397 ft",
+        "table": "csv/204-csv/25.csv"
+      },
+      {
+        "id": "W73",
+        "q": "which year end ranking was higher, 2004 or 2011?",
+        "truth": "2011",
+        "table": "csv/204-csv/153.csv"
+      },
+      {
+        "id": "W74",
+        "q": "how many weeks did julie covington's \"don't cry for me argentina\" spend at the top of australia's singles chart?",
+        "truth": "7",
+        "table": "csv/203-csv/197.csv"
+      },
+      {
+        "id": "W75",
+        "q": "how many of his operettas were 3 acts?",
+        "truth": "13",
+        "table": "csv/203-csv/501.csv"
+      },
+      {
+        "id": "W76",
+        "q": "how many did alain prost have the fastest lap?",
+        "truth": "5",
+        "table": "csv/204-csv/455.csv"
+      },
+      {
+        "id": "W77",
+        "q": "which year had the most releases?",
+        "truth": "1985",
+        "table": "csv/204-csv/128.csv"
+      },
+      {
+        "id": "W78",
+        "q": "total number of encyclicals on churches .",
+        "truth": "11",
+        "table": "csv/204-csv/265.csv"
+      },
+      {
+        "id": "W79",
+        "q": "what is the total number of times johan bryneel's name appears on all of these lists?",
+        "truth": "6",
+        "table": "csv/204-csv/156.csv"
+      },
+      {
+        "id": "W80",
+        "q": "what is the total number of affiliates among all the networks?",
+        "truth": "8",
+        "table": "csv/204-csv/779.csv"
+      },
+      {
+        "id": "W81",
+        "q": "in which year did the team have its worst season?",
+        "truth": "1991/92",
+        "table": "csv/203-csv/231.csv"
+      },
+      {
+        "id": "W82",
+        "q": "what is the total kilometers that separates the mahanayim junction and the shipon junction?",
+        "truth": "23",
+        "table": "csv/203-csv/333.csv"
+      },
+      {
+        "id": "W83",
+        "q": "japan and france each won how many gold medals?",
+        "truth": "3",
+        "table": "csv/203-csv/812.csv"
+      },
+      {
+        "id": "W84",
+        "q": "which year had the most competitions?",
+        "truth": "1998",
+        "table": "csv/204-csv/395.csv"
+      },
+      {
+        "id": "W85",
+        "q": "what is the total area in km\u00b2 of lake sils?",
+        "truth": "4.1",
+        "table": "csv/203-csv/302.csv"
+      },
+      {
+        "id": "W86",
+        "q": "how many months saw record lows below freezing?",
+        "truth": "7",
+        "table": "csv/202-csv/99.csv"
+      },
+      {
+        "id": "W87",
+        "q": "what is the total number of districts of lima?",
+        "truth": "43",
+        "table": "csv/204-csv/739.csv"
+      },
+      {
+        "id": "W88",
+        "q": "what is the total number of candidates?",
+        "truth": "11",
+        "table": "csv/204-csv/786.csv"
+      },
+      {
+        "id": "W89",
+        "q": "in the 1992-1993 premier league, what was the total number of hat tricks scored by all players?",
+        "truth": "14",
+        "table": "csv/203-csv/637.csv"
+      },
+      {
+        "id": "W90",
+        "q": "what was the total number of matches played from 2001 to 2014?",
+        "truth": "37",
+        "table": "csv/204-csv/153.csv"
+      },
+      {
+        "id": "W91",
+        "q": "how many people didn't name their native language?",
+        "truth": "27",
+        "table": "csv/204-csv/61.csv"
+      },
+      {
+        "id": "W92",
+        "q": "how many films did ms. starfelt produce after 2010?",
+        "truth": "4",
+        "table": "csv/204-csv/323.csv"
+      },
+      {
+        "id": "W93",
+        "q": "how many more gold medals does china have over france?",
+        "truth": "26",
+        "table": "csv/203-csv/630.csv"
+      },
+      {
+        "id": "W94",
+        "q": "what is the total of all dics listed in the table?",
+        "truth": "57",
+        "table": "csv/203-csv/461.csv"
+      },
+      {
+        "id": "W95",
+        "q": "yoichiro kakitani scored above 2 goals in how many major competitions?",
+        "truth": "2",
+        "table": "csv/204-csv/371.csv"
+      },
+      {
+        "id": "W96",
+        "q": "how many counties had at least 75% of the votes for obama?",
+        "truth": "3",
+        "table": "csv/204-csv/660.csv"
+      },
+      {
+        "id": "W97",
+        "q": "how many bmws finished before webber?",
+        "truth": "1",
+        "table": "csv/204-csv/740.csv"
+      },
+      {
+        "id": "W98",
+        "q": "how many more medals did egypt win than ivory coast?",
+        "truth": "5",
+        "table": "csv/203-csv/70.csv"
+      },
+      {
+        "id": "W99",
+        "q": "how many players had a field goal percentage greater than .500?",
+        "truth": "4",
+        "table": "csv/203-csv/621.csv"
+      },
+      {
+        "id": "W100",
+        "q": "how many games total were played?",
+        "truth": "50",
+        "table": "csv/204-csv/388.csv"
+      },
+      {
+        "id": "W101",
+        "q": "the least number of total appearances",
+        "truth": "1",
+        "table": "csv/204-csv/159.csv"
+      },
+      {
+        "id": "W102",
+        "q": "what are the total number of radio stations on this list?",
+        "truth": "7",
+        "table": "csv/204-csv/164.csv"
+      },
+      {
+        "id": "W103",
+        "q": "how many members were inducted for announcing?",
+        "truth": "2",
+        "table": "csv/204-csv/811.csv"
+      },
+      {
+        "id": "W104",
+        "q": "tourism income in latin american countries in 2003 was at most what percentage of gdp?",
+        "truth": "18,8",
+        "table": "csv/203-csv/54.csv"
+      },
+      {
+        "id": "W105",
+        "q": "how many sacks did this player have in his first five seasons?",
+        "truth": "34",
+        "table": "csv/204-csv/756.csv"
+      },
+      {
+        "id": "W106",
+        "q": "what is the total number of counties listed?",
+        "truth": "100",
+        "table": "csv/204-csv/960.csv"
+      },
+      {
+        "id": "W107",
+        "q": "how many titles have only one artist?",
+        "truth": "2",
+        "table": "csv/204-csv/643.csv"
+      },
+      {
+        "id": "W108",
+        "q": "how many times did the single \"butterfly\" rank as 1 in the chart?",
+        "truth": "5",
+        "table": "csv/201-csv/48.csv"
+      },
+      {
+        "id": "W109",
+        "q": "how many times did brazil score during the game on november 6th?",
+        "truth": "2",
+        "table": "csv/203-csv/648.csv"
+      },
+      {
+        "id": "W110",
+        "q": "how many different countries are listed?",
+        "truth": "6",
+        "table": "csv/204-csv/681.csv"
+      },
+      {
+        "id": "W111",
+        "q": "how many litres do individuals in yukon consume in spirits per year?",
+        "truth": "12.7",
+        "table": "csv/204-csv/533.csv"
+      },
+      {
+        "id": "W112",
+        "q": "how many buildings has the same year of listing as 1974?",
+        "truth": "15",
+        "table": "csv/204-csv/872.csv"
+      },
+      {
+        "id": "W113",
+        "q": "did belfast royal academy have more or less total finals than ballyclare high school?",
+        "truth": "more",
+        "table": "csv/203-csv/362.csv"
+      },
+      {
+        "id": "W114",
+        "q": "which year had the most credits?",
+        "truth": "2004",
+        "table": "csv/201-csv/36.csv"
+      }
+    ]
+  },
+  "p_w": {
+    "name": "WTQ p_w",
+    "description": "WikiTableQuestions p_w",
+    "questions": [
+      {
+        "id": "W1",
+        "q": "how long after fairfield was no. 1 built?",
+        "truth": "33 years",
+        "table": "csv/204-csv/476.csv"
+      },
+      {
+        "id": "W2",
+        "q": "why type of genre was peter maxwell davies' work that was the same as emil petrovics'",
+        "truth": "ballet",
+        "table": "csv/204-csv/969.csv"
+      },
+      {
+        "id": "W3",
+        "q": "how long did ian armstrong serve?",
+        "truth": "26 years",
+        "table": "csv/202-csv/76.csv"
+      },
+      {
+        "id": "W4",
+        "q": "does december or january have more snow days?",
+        "truth": "January",
+        "table": "csv/201-csv/3.csv"
+      },
+      {
+        "id": "W5",
+        "q": "is the united stated or scotland better?",
+        "truth": "United States",
+        "table": "csv/204-csv/396.csv"
+      },
+      {
+        "id": "W6",
+        "q": "how long has internacional de madrid cf been playing in the 3\u00aa division?",
+        "truth": "3",
+        "table": "csv/203-csv/783.csv"
+      },
+      {
+        "id": "W7",
+        "q": "true or false. the television show \"the two ronnies\" featured more than 10 episodes in a season.",
+        "truth": "false",
+        "table": "csv/203-csv/461.csv"
+      },
+      {
+        "id": "W8",
+        "q": "are there at least 2 nationalities on the chart?",
+        "truth": "yes",
+        "table": "csv/204-csv/482.csv"
+      },
+      {
+        "id": "W9",
+        "q": "tell me the number of shows that only have one host per day.",
+        "truth": "7",
+        "table": "csv/204-csv/839.csv"
+      },
+      {
+        "id": "W10",
+        "q": "do chipper adams and justin beyendeza have more than 3 wins?",
+        "truth": "no",
+        "table": "csv/203-csv/667.csv"
+      },
+      {
+        "id": "W11",
+        "q": "is tripoli still considered a municipality in arcadia since its 2011 reformation?",
+        "truth": "Yes",
+        "table": "csv/200-csv/38.csv"
+      },
+      {
+        "id": "W12",
+        "q": "was no.1 or veteran built in 1847?",
+        "truth": "Veteran",
+        "table": "csv/204-csv/476.csv"
+      },
+      {
+        "id": "W13",
+        "q": "does lafayette high school or benton high school have green and grey as their colors?",
+        "truth": "Lafayette High School",
+        "table": "csv/204-csv/624.csv"
+      },
+      {
+        "id": "W14",
+        "q": "were there more with inside or outside cylinders?",
+        "truth": "Inside",
+        "table": "csv/204-csv/476.csv"
+      },
+      {
+        "id": "W15",
+        "q": "name one of the top three women to earn gold at the 1970 world championship held in phoenix, az",
+        "truth": "Sally Carroll",
+        "table": "csv/203-csv/554.csv"
+      },
+      {
+        "id": "W16",
+        "q": "how long was james ii in power, including his second rule?",
+        "truth": "26 years",
+        "table": "csv/203-csv/876.csv"
+      },
+      {
+        "id": "W17",
+        "q": "is solon borland a representative?",
+        "truth": "yes",
+        "table": "csv/203-csv/778.csv"
+      },
+      {
+        "id": "W18",
+        "q": "number of losses",
+        "truth": "5",
+        "table": "csv/203-csv/648.csv"
+      },
+      {
+        "id": "W19",
+        "q": "name all athletes were slower than horacio nava.",
+        "truth": "Christopher Linke|Caio Bonfim|Trevor Barron|Rafa\u0142 Augustyn|Byun Youngjun|Hassanine Sebei|Jared Tallent|Recep \u00c7elik|Nazar Kovalenko|Gurmeet Singh|Babubhai Panucha|David Kimutai|Yerko Araya|H\u00e9di Teraoui|Diego Flores|Juan Manuel Cano|Emerson Hernandez|Ronald Quispe",
+        "table": "csv/204-csv/712.csv"
+      },
+      {
+        "id": "W20",
+        "q": "nations that had 10 or more medals each",
+        "truth": "Cuba|Jamaica|Mexico",
+        "table": "csv/203-csv/466.csv"
+      },
+      {
+        "id": "W21",
+        "q": "tell me an inductee that was not living at the time.",
+        "truth": "Gene Anderson",
+        "table": "csv/204-csv/811.csv"
+      },
+      {
+        "id": "W22",
+        "q": "was shinjuku triad society a film or tv release?",
+        "truth": "Film",
+        "table": "csv/204-csv/88.csv"
+      },
+      {
+        "id": "W23",
+        "q": "how do you say 'do you speak afrikaans?' in afrikaans?",
+        "truth": "Praat jy Afrikaans?",
+        "table": "csv/200-csv/7.csv"
+      },
+      {
+        "id": "W24",
+        "q": "the difference in passengers between los angeles and toronto",
+        "truth": "13,547",
+        "table": "csv/203-csv/515.csv"
+      },
+      {
+        "id": "W25",
+        "q": "does any whitworth size have the same core diameter as the number drill 26?",
+        "truth": "3/16",
+        "table": "csv/204-csv/828.csv"
+      },
+      {
+        "id": "W26",
+        "q": "were the highest unemployment rates in japan before or after the year 2000?",
+        "truth": "after",
+        "table": "csv/202-csv/28.csv"
+      },
+      {
+        "id": "W27",
+        "q": "how long did sonia o'sullivan take to finish in 2003?",
+        "truth": "53:26",
+        "table": "csv/204-csv/286.csv"
+      }
+    ]
+  }
+}

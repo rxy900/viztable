@@ -1,0 +1,5389 @@
+{
+  "c_bt": {
+    "name": "TableBench c_bt",
+    "description": "balanced 30/group",
+    "questions": [
+      {
+        "id": "T328",
+        "q": "Which episode has the highest number of viewers?",
+        "truth": "live and let doyle",
+        "table": {
+          "columns": [
+            "Unnamed: 0",
+            "no",
+            "title",
+            "directed by",
+            "written by",
+            "viewers",
+            "original airdate",
+            "prod code"
+          ],
+          "data": [
+            [
+              "13",
+              "1",
+              "live and let doyle",
+              "james allodi",
+              "allan hawco",
+              "1038000",
+              "january 12 , 2011",
+              "201"
+            ],
+            [
+              "14",
+              "2",
+              "popeye doyle",
+              "steve scaini",
+              "allan hawco",
+              "944000",
+              "january 19 , 2011",
+              "202"
+            ],
+            [
+              "15",
+              "3",
+              "a stand up guy",
+              "steve scaini",
+              "perry chafe",
+              "776000",
+              "january 26 , 2011",
+              "203"
+            ],
+            [
+              "16",
+              "4",
+              "the son also rises",
+              "steve dimarco",
+              "jesse mckeown",
+              "899000",
+              "february 2 , 2011",
+              "204"
+            ],
+            [
+              "17",
+              "5",
+              "something old , someone blue",
+              "james allodi",
+              "adam higgs & jackie may",
+              "854000",
+              "february 9 , 2011",
+              "205"
+            ],
+            [
+              "18",
+              "6",
+              "the ryans and the pittmans",
+              "steve dimarco",
+              "greg nelson",
+              "843000",
+              "february 16 , 2011",
+              "206"
+            ],
+            [
+              "19",
+              "7",
+              "crashing on the couch",
+              "keith samples",
+              "jackie may",
+              "760000",
+              "february 23 , 2011",
+              "207"
+            ],
+            [
+              "20",
+              "8",
+              "sympathy for the devil",
+              "stacey curtis",
+              "john callaghan",
+              "834400",
+              "march 2 , 2011",
+              "208"
+            ],
+            [
+              "21",
+              "9",
+              "will the real des courtney please stand up",
+              "keith samples",
+              "greg nelson",
+              "1026000",
+              "march 9 , 2011",
+              "209"
+            ],
+            [
+              "22",
+              "10",
+              "the special detective",
+              "steve scaini",
+              "adam higgs",
+              "836000",
+              "march 16 , 2011",
+              "210"
+            ],
+            [
+              "23",
+              "11",
+              "don't gamble with city hall",
+              "john vatcher",
+              "jackie may",
+              "1021000",
+              "march 23 , 2011",
+              "211"
+            ],
+            [
+              "24",
+              "12",
+              "st john 's town",
+              "keith samples",
+              "perry chafe",
+              "730000",
+              "march 30 , 2011",
+              "212"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Ranking"
+      },
+      {
+        "id": "T58",
+        "q": "What is the difference between the average 'Composition' score of the top 3 painters with the highest 'Expression' scores and the average 'Drawing' score of the bottom 5 painters with the lowest 'Color' scores?",
+        "truth": "0.87",
+        "table": {
+          "columns": [
+            "Painter",
+            "Composition",
+            "Drawing",
+            "Color",
+            "Expression"
+          ],
+          "data": [
+            [
+              "Andrea del Sarto",
+              "12",
+              "16",
+              "9",
+              "8"
+            ],
+            [
+              "Federico Barocci",
+              "14",
+              "15",
+              "6",
+              "10"
+            ],
+            [
+              "Jacopo Bassano",
+              "6",
+              "8",
+              "17",
+              "0"
+            ],
+            [
+              "Giovanni Bellini",
+              "4",
+              "6",
+              "14",
+              "O"
+            ],
+            [
+              "Sebastian Bourdon",
+              "10",
+              "8",
+              "8",
+              "4"
+            ],
+            [
+              "Charles Le Brun",
+              "16",
+              "16",
+              "8",
+              "16"
+            ],
+            [
+              "I Carracci",
+              "15",
+              "17",
+              "13",
+              "13"
+            ],
+            [
+              "Cavalier D'Arpino",
+              "10",
+              "10",
+              "6",
+              "2"
+            ],
+            [
+              "Correggio",
+              "13",
+              "13",
+              "15",
+              "12"
+            ],
+            [
+              "Daniele da Volterra",
+              "12",
+              "15",
+              "5",
+              "8"
+            ],
+            [
+              "Abraham van Diepenbeeck",
+              "11",
+              "10",
+              "14",
+              "6"
+            ],
+            [
+              "Il Domenichino",
+              "15",
+              "17",
+              "9",
+              "17"
+            ],
+            [
+              "Albrecht D\u00fcrer",
+              "8",
+              "10",
+              "10",
+              "8"
+            ],
+            [
+              "Giorgione",
+              "8",
+              "9",
+              "18",
+              "4"
+            ],
+            [
+              "Giovanni da Udine",
+              "10",
+              "8",
+              "16",
+              "3"
+            ],
+            [
+              "Giulio Romano",
+              "15",
+              "16",
+              "4",
+              "14"
+            ],
+            [
+              "Guercino",
+              "18",
+              "10",
+              "10",
+              "4"
+            ],
+            [
+              "Guido Reni",
+              "x",
+              "13",
+              "9",
+              "12"
+            ],
+            [
+              "Holbein",
+              "9",
+              "10",
+              "16",
+              "3"
+            ],
+            [
+              "Jacob Jordaens",
+              "10",
+              "8",
+              "16",
+              "6"
+            ],
+            [
+              "Lucas Jordaens",
+              "13",
+              "12",
+              "9",
+              "6"
+            ],
+            [
+              "Giovanni Lanfranco",
+              "14",
+              "13",
+              "10",
+              "5"
+            ],
+            [
+              "Leonardo da Vinci",
+              "15",
+              "16",
+              "4",
+              "14"
+            ],
+            [
+              "Lucas van Leyden",
+              "8",
+              "6",
+              "6",
+              "4"
+            ],
+            [
+              "Michelangelo",
+              "8",
+              "17",
+              "4",
+              "8"
+            ],
+            [
+              "Caravaggio",
+              "6",
+              "6",
+              "16",
+              "O"
+            ],
+            [
+              "Murillo",
+              "6",
+              "8",
+              "15",
+              "4"
+            ],
+            [
+              "Otho Venius",
+              "13",
+              "14",
+              "10",
+              "10"
+            ],
+            [
+              "Palma il Vecchio",
+              "5",
+              "6",
+              "16",
+              "0"
+            ],
+            [
+              "Palma il Giovane",
+              "12",
+              "9",
+              "14",
+              "6"
+            ],
+            [
+              "Il Parmigianino",
+              "10",
+              "15",
+              "6",
+              "6"
+            ],
+            [
+              "Gianfrancesco Penni",
+              "O",
+              "15",
+              "8",
+              "0"
+            ],
+            [
+              "Perin del Vaga",
+              "15",
+              "16",
+              "7",
+              "6"
+            ],
+            [
+              "Sebastiano del Piombo",
+              "8",
+              "13",
+              "16",
+              "7"
+            ],
+            [
+              "Primaticcio",
+              "15",
+              "14",
+              "7",
+              "10"
+            ],
+            [
+              "Raphael",
+              "17",
+              "18",
+              "12",
+              "18"
+            ],
+            [
+              "Rembrandt",
+              "15",
+              "6",
+              "17",
+              "12"
+            ],
+            [
+              "Rubens",
+              "18",
+              "13",
+              "17",
+              "17"
+            ],
+            [
+              "Francesco Salviati",
+              "13",
+              "15",
+              "8",
+              "8"
+            ],
+            [
+              "Eustache Le Sueur",
+              "15",
+              "15",
+              "4",
+              "15"
+            ],
+            [
+              "Teniers",
+              "15",
+              "12",
+              "13",
+              "6"
+            ],
+            [
+              "Pietro Testa",
+              "11",
+              "15",
+              "0",
+              "6"
+            ],
+            [
+              "Tintoretto",
+              "15",
+              "14",
+              "16",
+              "4"
+            ],
+            [
+              "Titian",
+              "12",
+              "15",
+              "18",
+              "6"
+            ],
+            [
+              "Van Dyck",
+              "15",
+              "10",
+              "17",
+              "13"
+            ],
+            [
+              "Vanius",
+              "15",
+              "15",
+              "12",
+              "13"
+            ],
+            [
+              "Veronese",
+              "15",
+              "10",
+              "16",
+              "3"
+            ],
+            [
+              "Taddeo Zuccari",
+              "13",
+              "14",
+              "10",
+              "9"
+            ],
+            [
+              "Federico Zuccari",
+              "10",
+              "10",
+              "8",
+              "8"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Multi-hop NumericalReasoing"
+      },
+      {
+        "id": "T13",
+        "q": "What is the average number of viewers (in millions) for all episodes that had a rating of 6.0 or higher?",
+        "truth": "11.52",
+        "table": {
+          "columns": [
+            "Unnamed: 0",
+            "airdate",
+            "episode",
+            "rating",
+            "share",
+            "rating / share (1849)",
+            "viewers (millions)",
+            "rank (timeslot)",
+            "rank (night)"
+          ],
+          "data": [
+            [
+              "1",
+              "february 14 , 2010",
+              "nanna is kickin' your butt",
+              "5.1",
+              "8",
+              "2.8 / 7",
+              "9.07",
+              "1",
+              "1"
+            ],
+            [
+              "2",
+              "february 21 , 2010",
+              "when the cow kicked me in the head",
+              "5.2",
+              "8",
+              "2.9 / 7",
+              "9.11",
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "february 28 , 2010",
+              "run like scalded dogs!",
+              "5.8",
+              "9",
+              "3.2 / 8",
+              "10.24",
+              "2",
+              "4"
+            ],
+            [
+              "4",
+              "march 7 , 2010",
+              "we are no longer in the bible belt",
+              "4.5",
+              "7",
+              "2.6 / 7",
+              "8.05",
+              "2",
+              "4"
+            ],
+            [
+              "5",
+              "march 14 , 2010",
+              "i think we 're fighting the germans , right",
+              "5.8",
+              "10",
+              "3.0 / 9",
+              "10.1",
+              "1",
+              "3"
+            ],
+            [
+              "6",
+              "march 21 , 2010",
+              "cathy drone",
+              "6.9",
+              "11",
+              "3.8 / 9",
+              "11.99",
+              "1",
+              "4"
+            ],
+            [
+              "7",
+              "march 28 , 2010",
+              "anonymous",
+              "7.2",
+              "11",
+              "3.9 / 10",
+              "12.73",
+              "1",
+              "3"
+            ],
+            [
+              "8",
+              "april 4 , 2010",
+              "you 're like jason bourne , right",
+              "5.2",
+              "9",
+              "2.7 / 8",
+              "9.14",
+              "1",
+              "3"
+            ],
+            [
+              "9",
+              "april 11 , 2010",
+              "dumb did us in",
+              "6.9",
+              "11",
+              "3.4 / 10",
+              "11.88",
+              "1",
+              "3"
+            ],
+            [
+              "10",
+              "april 25 , 2010",
+              "i feel like i'm in , like , sicily",
+              "6.3",
+              "10",
+              "3.2 / 9",
+              "10.69",
+              "1",
+              "3"
+            ],
+            [
+              "11",
+              "may 2 , 2010",
+              "they don't even understand their own language",
+              "6.0",
+              "10",
+              "3.0 / 9",
+              "10.29",
+              "1",
+              "3"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Aggregation"
+      },
+      {
+        "id": "T380",
+        "q": "In which year did the entity experience the largest difference between 'property taxes' and 'investment earnings'?",
+        "truth": "2005",
+        "table": {
+          "columns": [
+            "year",
+            "property taxes",
+            "investment earnings",
+            "other local sources",
+            "state & federal",
+            "total revenue"
+          ],
+          "data": [
+            [
+              "2005",
+              "24384901",
+              "255041",
+              "2670060",
+              "13581968",
+              "40891700"
+            ],
+            [
+              "2004",
+              "21099214",
+              "181103",
+              "2624131",
+              "13999169",
+              "37903617"
+            ],
+            [
+              "2003",
+              "17199210",
+              "509862",
+              "2309087",
+              "12794922",
+              "32539572"
+            ],
+            [
+              "2002",
+              "14359199",
+              "879398",
+              "2168096",
+              "15132879",
+              "32539572"
+            ],
+            [
+              "2001",
+              "11631227",
+              "1949885",
+              "1987436",
+              "12929489",
+              "28498037"
+            ],
+            [
+              "2000",
+              "10608734",
+              "493839",
+              "2127480",
+              "8549565",
+              "21779618"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Comparison"
+      },
+      {
+        "id": "T141",
+        "q": "How many hurricanes occurred in the month of September?",
+        "truth": "19",
+        "table": {
+          "columns": [
+            "Name",
+            "Season",
+            "Month",
+            "Max. sustained winds",
+            "Max. sustained winds",
+            "Max. sustained winds",
+            "Minimum pressure"
+          ],
+          "data": [
+            [
+              "Name",
+              "Season",
+              "Month",
+              "(Knots)",
+              "(km/h)",
+              "(mph)",
+              "(mbar)"
+            ],
+            [
+              "Hurricane Ella",
+              "1978",
+              "August, September",
+              "120",
+              "220",
+              "140",
+              "956"
+            ],
+            [
+              "Hurricane Greta",
+              "1978",
+              "September",
+              "115",
+              "215",
+              "130",
+              "947"
+            ],
+            [
+              "Hurricane Frederic",
+              "1979",
+              "August, September",
+              "115",
+              "215",
+              "130",
+              "943"
+            ],
+            [
+              "Hurricane Harvey",
+              "1981",
+              "September",
+              "115",
+              "215",
+              "130",
+              "946"
+            ],
+            [
+              "Hurricane Debby",
+              "1982",
+              "September",
+              "115",
+              "215",
+              "130",
+              "950"
+            ],
+            [
+              "Hurricane Diana",
+              "1984",
+              "September",
+              "115",
+              "215",
+              "130",
+              "949"
+            ],
+            [
+              "Hurricane Gloria",
+              "1985",
+              "September, October",
+              "125",
+              "230",
+              "145",
+              "919"
+            ],
+            [
+              "Hurricane Helene",
+              "1988",
+              "September",
+              "125",
+              "230",
+              "145",
+              "938"
+            ],
+            [
+              "Hurricane Joan",
+              "1988",
+              "October, November",
+              "125",
+              "230",
+              "145",
+              "932"
+            ],
+            [
+              "Hurricane Gabrielle",
+              "1989",
+              "August, September",
+              "125",
+              "230",
+              "145",
+              "935"
+            ],
+            [
+              "Hurricane Claudette",
+              "1991",
+              "September",
+              "115",
+              "215",
+              "130",
+              "943"
+            ],
+            [
+              "Hurricane Felix",
+              "1995",
+              "August",
+              "120",
+              "220",
+              "140",
+              "929"
+            ],
+            [
+              "Hurricane Luis",
+              "1995",
+              "August, September",
+              "120",
+              "220",
+              "140",
+              "935"
+            ],
+            [
+              "Hurricane Opal",
+              "1995",
+              "September, October",
+              "130",
+              "240",
+              "150",
+              "916"
+            ],
+            [
+              "Hurricane Edouard",
+              "1996",
+              "August, September",
+              "125",
+              "230",
+              "145",
+              "933"
+            ],
+            [
+              "Hurricane Hortense",
+              "1996",
+              "September",
+              "120",
+              "220",
+              "140",
+              "935"
+            ],
+            [
+              "Hurricane Georges",
+              "1998",
+              "September, October",
+              "135",
+              "250",
+              "155",
+              "937"
+            ],
+            [
+              "Hurricane Bret",
+              "1999",
+              "August",
+              "125",
+              "230",
+              "145",
+              "944"
+            ],
+            [
+              "Hurricane Cindy",
+              "1999",
+              "August",
+              "120",
+              "220",
+              "140",
+              "942"
+            ],
+            [
+              "Hurricane Floyd",
+              "1999",
+              "September",
+              "135",
+              "250",
+              "155",
+              "921"
+            ],
+            [
+              "Hurricane Gert",
+              "1999",
+              "September",
+              "130",
+              "240",
+              "150",
+              "930"
+            ],
+            [
+              "Hurricane Lenny",
+              "1999",
+              "November",
+              "135",
+              "250",
+              "155",
+              "933"
+            ],
+            [
+              "Hurricane Isaac",
+              "2000",
+              "September, October",
+              "120",
+              "220",
+              "140",
+              "943"
+            ],
+            [
+              "Hurricane Keith",
+              "2000",
+              "September, October",
+              "120",
+              "220",
+              "140",
+              "939"
+            ],
+            [
+              "Sources: Atlantic Hurricane Best Track File 1851\u20132012",
+              "Sources: Atlantic Hurricane Best Track File 1851\u20132012",
+              "Sources: Atlantic Hurricane Best Track File 1851\u20132012",
+              "Sources: Atlantic Hurricane Best Track File 1851\u20132012",
+              "Sources: Atlantic Hurricane Best Track File 1851\u20132012",
+              "Sources: Atlantic Hurricane Best Track File 1851\u20132012",
+              "Sources: Atlantic Hurricane Best Track File 1851\u20132012"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Counting"
+      },
+      {
+        "id": "T126",
+        "q": "How many regions in Italy have a population of more than 4 million?",
+        "truth": "7",
+        "table": {
+          "columns": [
+            "region",
+            "capital",
+            "area (km square)",
+            "area (sq mi)",
+            "population"
+          ],
+          "data": [
+            [
+              "abruzzo",
+              "l'aquila",
+              "10763",
+              "4156",
+              "1342177"
+            ],
+            [
+              "aosta valley",
+              "aosta",
+              "3263",
+              "1260",
+              "128129"
+            ],
+            [
+              "apulia",
+              "bari",
+              "19358",
+              "7474",
+              "4090577"
+            ],
+            [
+              "basilicata",
+              "potenza",
+              "9995",
+              "3859",
+              "587680"
+            ],
+            [
+              "calabria",
+              "catanzaro",
+              "15080",
+              "5822",
+              "2011537"
+            ],
+            [
+              "campania",
+              "naples",
+              "13590",
+              "5247",
+              "5833131"
+            ],
+            [
+              "emilia - romagna",
+              "bologna",
+              "22446",
+              "8666",
+              "4429766"
+            ],
+            [
+              "friuli - venezia giulia",
+              "trieste",
+              "7858",
+              "3034",
+              "1235761"
+            ],
+            [
+              "lazio",
+              "rome",
+              "17236",
+              "6655",
+              "5724365"
+            ],
+            [
+              "liguria",
+              "genoa",
+              "5422",
+              "2093",
+              "1616993"
+            ],
+            [
+              "lombardy",
+              "milan",
+              "23844",
+              "9206",
+              "9909348"
+            ],
+            [
+              "marche",
+              "ancona",
+              "9366",
+              "3616",
+              "1564886"
+            ],
+            [
+              "molise",
+              "campobasso",
+              "4438",
+              "1713",
+              "319834"
+            ],
+            [
+              "piedmont",
+              "turin",
+              "25402",
+              "9808",
+              "4456532"
+            ],
+            [
+              "sardinia",
+              "cagliari",
+              "24090",
+              "9301",
+              "1675286"
+            ],
+            [
+              "sicily",
+              "palermo",
+              "25711",
+              "9927",
+              "5050486"
+            ],
+            [
+              "tuscany",
+              "florence",
+              "22993",
+              "8878",
+              "3749074"
+            ],
+            [
+              "trentino - alto adige / s\u00fcdtirol",
+              "trento",
+              "13607",
+              "5254",
+              "1036639"
+            ],
+            [
+              "umbria",
+              "perugia",
+              "8456",
+              "3265",
+              "906675"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Counting"
+      },
+      {
+        "id": "T115",
+        "q": "How many banks have total assets of more than 10,000 million TL?",
+        "truth": "15",
+        "table": {
+          "columns": [
+            "Bank",
+            "Foundation",
+            "# of Branches\nAs of 30 September 2012",
+            "Total Assets (million TL)\nAs of 30 September 2012"
+          ],
+          "data": [
+            [
+              "T\u00fcrkiye \u0130\u015f Bankas\u0131",
+              "1924",
+              "1,294",
+              "210,535"
+            ],
+            [
+              "Ziraat Bankas\u0131",
+              "1863",
+              "1,510",
+              "207,871"
+            ],
+            [
+              "Garanti Bank",
+              "1946",
+              "947",
+              "154,550"
+            ],
+            [
+              "Akbank",
+              "1948",
+              "963",
+              "150,241"
+            ],
+            [
+              "Yap\u0131 ve Kredi Bankas\u0131",
+              "1944",
+              "949",
+              "160,309"
+            ],
+            [
+              "Halk Bankas\u0131",
+              "1938",
+              "807",
+              "116,372"
+            ],
+            [
+              "Vak\u0131fBank",
+              "1954",
+              "741",
+              "135,578"
+            ],
+            [
+              "Finansbank",
+              "1987",
+              "530",
+              "49,902"
+            ],
+            [
+              "T\u00fcrk Ekonomi Bankas\u0131",
+              "1927",
+              "510",
+              "42,505"
+            ],
+            [
+              "Denizbank",
+              "1997",
+              "624",
+              "40,457"
+            ],
+            [
+              "HSBC Bank",
+              "1990",
+              "331",
+              "25,797"
+            ],
+            [
+              "ING Bank",
+              "1984",
+              "320",
+              "23,184"
+            ],
+            [
+              "T\u00fcrk Eximbank",
+              "1987",
+              "2",
+              "14,724"
+            ],
+            [
+              "\u015eekerbank",
+              "1953",
+              "272",
+              "14,656"
+            ],
+            [
+              "\u0130ller Bankas\u0131",
+              "1933",
+              "19",
+              "12,309"
+            ],
+            [
+              "T\u00fcrkiye S\u0131nai Kalk\u0131nma Bankas\u0131",
+              "1950",
+              "4",
+              "9,929"
+            ],
+            [
+              "Alternatif Bank",
+              "1992",
+              "63",
+              "7,904"
+            ],
+            [
+              "Citibank",
+              "1980",
+              "37",
+              "7,884"
+            ],
+            [
+              "Anadolubank",
+              "1996",
+              "88",
+              "7,218"
+            ],
+            [
+              "Burgan Bank",
+              "1992",
+              "60",
+              "4,275"
+            ],
+            [
+              "\u0130MKB Takas ve Saklama Bankas\u0131",
+              "1995",
+              "1",
+              "3,587"
+            ],
+            [
+              "Tekstilbank",
+              "1986",
+              "44",
+              "3,502"
+            ],
+            [
+              "Deutsche Bank",
+              "1988",
+              "1",
+              "3,426"
+            ],
+            [
+              "Fibabanka",
+              "1984",
+              "27",
+              "3,120"
+            ],
+            [
+              "Aktif Yat\u0131r\u0131m Bankas\u0131",
+              "1999",
+              "7",
+              "2,997"
+            ],
+            [
+              "The Royal Bank of Scotland",
+              "1921",
+              "3",
+              "2,750"
+            ],
+            [
+              "T\u00fcrkiye Kalk\u0131nma Bankas\u0131",
+              "1975",
+              "1",
+              "2,651"
+            ],
+            [
+              "Turkland Bank",
+              "1991",
+              "27",
+              "2,649"
+            ],
+            [
+              "Arap T\u00fcrk Bankas\u0131",
+              "1977",
+              "7",
+              "2,147"
+            ],
+            [
+              "Merrill Lynch",
+              "1992",
+              "1",
+              "1,898"
+            ],
+            [
+              "BankPozitif",
+              "1999",
+              "1",
+              "1,788"
+            ],
+            [
+              "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+              "1989",
+              "16",
+              "1,457"
+            ],
+            [
+              "Turkish Bank",
+              "1982",
+              "20",
+              "837"
+            ],
+            [
+              "JPMorgan Chase",
+              "1984",
+              "1",
+              "830"
+            ],
+            [
+              "Birle\u015fik Fon Bankas\u0131",
+              "1958",
+              "1",
+              "801"
+            ],
+            [
+              "Bank Mellat",
+              "1982",
+              "3",
+              "729"
+            ],
+            [
+              "Portigon",
+              "1985",
+              "1",
+              "279"
+            ],
+            [
+              "Nurol Yat\u0131r\u0131m Bankas\u0131",
+              "1999",
+              "2",
+              "227"
+            ],
+            [
+              "Diler Yat\u0131r\u0131m Bankas\u0131",
+              "1998",
+              "1",
+              "108"
+            ],
+            [
+              "GSD Yat\u0131r\u0131m Bankas\u0131",
+              "1998",
+              "1",
+              "108"
+            ],
+            [
+              "Habib Bank Limited",
+              "1983",
+              "1",
+              "80"
+            ],
+            [
+              "Credit Agricole",
+              "1990",
+              "1",
+              "72"
+            ],
+            [
+              "Adabank",
+              "1985",
+              "1",
+              "51"
+            ],
+            [
+              "Taib Yat\u0131r\u0131m Bank",
+              "1987",
+              "1",
+              "18"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Counting"
+      },
+      {
+        "id": "T72",
+        "q": "What is the total number of enrolled men and women in the regions where the 'e / vap ratio total' is greater than 105%?",
+        "truth": "6303623",
+        "table": {
+          "columns": [
+            "region",
+            "enrolled men",
+            "enrolled women",
+            "enrolled total",
+            "men of voting age",
+            "women of voting age",
+            "voting age population",
+            "e / vap ratio men",
+            "e / vap ratio women",
+            "e / vap ratio total"
+          ],
+          "data": [
+            [
+              "arica and parinacota",
+              "86777",
+              "83744",
+              "170521",
+              "61482",
+              "69090",
+              "130572",
+              "141.1%",
+              "121.2%",
+              "130.6%"
+            ],
+            [
+              "tarapac\u00e1",
+              "110862",
+              "105991",
+              "216853",
+              "123726",
+              "112390",
+              "236116",
+              "89.6%",
+              "94.3%",
+              "91.8%"
+            ],
+            [
+              "antofagasta",
+              "207865",
+              "204518",
+              "412383",
+              "220600",
+              "199989",
+              "420590",
+              "94.2%",
+              "102.3%",
+              "98.0%"
+            ],
+            [
+              "atacama",
+              "110406",
+              "108717",
+              "219123",
+              "103866",
+              "99277",
+              "203143",
+              "106.3%",
+              "109.5%",
+              "107.9%"
+            ],
+            [
+              "coquimbo",
+              "257793",
+              "270799",
+              "528592",
+              "264626",
+              "275644",
+              "540270",
+              "97.4%",
+              "98.2%",
+              "97.8%"
+            ],
+            [
+              "valpara\u00edso",
+              "703110",
+              "752801",
+              "1455911",
+              "655608",
+              "693352",
+              "1348960",
+              "107.2%",
+              "108.6%",
+              "107.9%"
+            ],
+            [
+              "santiago",
+              "2508422",
+              "2743434",
+              "5251856",
+              "2503209",
+              "2700807",
+              "5204016",
+              "100.2%",
+              "101.6%",
+              "100.9%"
+            ],
+            [
+              "o'higgins",
+              "341873",
+              "348904",
+              "690777",
+              "333154",
+              "329673",
+              "662826",
+              "102.6%",
+              "105.8%",
+              "104.2%"
+            ],
+            [
+              "maule",
+              "393346",
+              "407300",
+              "800646",
+              "371827",
+              "382371",
+              "754199",
+              "105.8%",
+              "106.5%",
+              "106.2%"
+            ],
+            [
+              "biob\u00edo",
+              "789249",
+              "837039",
+              "1626288",
+              "740687",
+              "780951",
+              "1521638",
+              "106.6%",
+              "107.2%",
+              "106.9%"
+            ],
+            [
+              "araucan\u00eda",
+              "396403",
+              "409163",
+              "805566",
+              "349552",
+              "364606",
+              "714158",
+              "113.4%",
+              "112.2%",
+              "112.8%"
+            ],
+            [
+              "los r\u00edos",
+              "158554",
+              "162596",
+              "321150",
+              "138550",
+              "142148",
+              "280698",
+              "114.4%",
+              "114.4%",
+              "114.4%"
+            ],
+            [
+              "los lagos",
+              "327881",
+              "333800",
+              "661681",
+              "316363",
+              "306929",
+              "623292",
+              "103.6%",
+              "108.8%",
+              "106.2%"
+            ],
+            [
+              "ais\u00e9n",
+              "47425",
+              "42583",
+              "90008",
+              "40412",
+              "35537",
+              "75950",
+              "117.4%",
+              "119.8%",
+              "118.5%"
+            ],
+            [
+              "magallanes",
+              "81474",
+              "71255",
+              "152729",
+              "63257",
+              "56295",
+              "119552",
+              "128.8%",
+              "126.6%",
+              "127.8%"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Multi-hop NumericalReasoing"
+      },
+      {
+        "id": "T378",
+        "q": "How much shorter was the average tenure of ambassadors who served between 1956 and 1969 compared to those who served between 1981 and 2001?",
+        "truth": "0.71",
+        "table": {
+          "columns": [
+            "Name",
+            "Title",
+            "Start",
+            "End"
+          ],
+          "data": [
+            [
+              "William J. Porter",
+              "Charg\u00e9 d'Affaires",
+              "1956",
+              "1956"
+            ],
+            [
+              "Cavendish W. Cannon",
+              "Ambassador",
+              "1956",
+              "1958"
+            ],
+            [
+              "Charles Yost",
+              "Ambassador",
+              "1958",
+              "1961"
+            ],
+            [
+              "Philip W. Bonsal",
+              "Ambassador",
+              "1961",
+              "1962"
+            ],
+            [
+              "John H. Ferguson",
+              "Ambassador",
+              "1962",
+              "1964"
+            ],
+            [
+              "Henry J. Tasca",
+              "Ambassador",
+              "1965",
+              "1969"
+            ],
+            [
+              "Stuart W. Rockwell",
+              "Ambassador",
+              "1970",
+              "1973"
+            ],
+            [
+              "Robert G. Neumann",
+              "Ambassador",
+              "1973",
+              "1976"
+            ],
+            [
+              "Robert Anderson",
+              "Ambassador",
+              "1976",
+              "1978"
+            ],
+            [
+              "Richard B. Parker",
+              "Ambassador",
+              "1978",
+              "1979"
+            ],
+            [
+              "Angier Biddle Duke",
+              "Ambassador",
+              "1979",
+              "1981"
+            ],
+            [
+              "Joseph Verner Reed, Jr.",
+              "Ambassador",
+              "1981",
+              "1985"
+            ],
+            [
+              "Thomas Anthony Nassif",
+              "Ambassador",
+              "1985",
+              "1988"
+            ],
+            [
+              "Michael Ussery",
+              "Ambassador",
+              "1988",
+              "1991"
+            ],
+            [
+              "Frederick Vreeland",
+              "Ambassador",
+              "1991",
+              "1993"
+            ],
+            [
+              "Marc Charles Ginsberg",
+              "Ambassador",
+              "1994",
+              "1997"
+            ],
+            [
+              "Gary S. Usrey",
+              "Charg\u00e9 d'Affaires",
+              "1997",
+              "1998"
+            ],
+            [
+              "Edward M. Gabriel",
+              "Ambassador",
+              "1998",
+              "2001"
+            ],
+            [
+              "Margaret D. Tutwiler",
+              "Ambassador",
+              "2001",
+              "2003"
+            ],
+            [
+              "Thomas Riley",
+              "Ambassador",
+              "2004",
+              "2009"
+            ],
+            [
+              "Samuel L. Kaplan",
+              "Ambassador",
+              "2009",
+              "2013"
+            ],
+            [
+              "Matthew Lussenhop",
+              "Charg\u00e9 d'Affaires",
+              "2013",
+              "2014"
+            ],
+            [
+              "Dwight L. Bush Sr.",
+              "Ambassador",
+              "2014",
+              "2017"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Comparison"
+      },
+      {
+        "id": "T53",
+        "q": "What is the total population of regions in Italy that have an area greater than 20000 square kilometers?",
+        "truth": "29270492",
+        "table": {
+          "columns": [
+            "region",
+            "capital",
+            "area (km square)",
+            "area (sq mi)",
+            "population"
+          ],
+          "data": [
+            [
+              "abruzzo",
+              "l'aquila",
+              "10763",
+              "4156",
+              "1342177"
+            ],
+            [
+              "aosta valley",
+              "aosta",
+              "3263",
+              "1260",
+              "128129"
+            ],
+            [
+              "apulia",
+              "bari",
+              "19358",
+              "7474",
+              "4090577"
+            ],
+            [
+              "basilicata",
+              "potenza",
+              "9995",
+              "3859",
+              "587680"
+            ],
+            [
+              "calabria",
+              "catanzaro",
+              "15080",
+              "5822",
+              "2011537"
+            ],
+            [
+              "campania",
+              "naples",
+              "13590",
+              "5247",
+              "5833131"
+            ],
+            [
+              "emilia - romagna",
+              "bologna",
+              "22446",
+              "8666",
+              "4429766"
+            ],
+            [
+              "friuli - venezia giulia",
+              "trieste",
+              "7858",
+              "3034",
+              "1235761"
+            ],
+            [
+              "lazio",
+              "rome",
+              "17236",
+              "6655",
+              "5724365"
+            ],
+            [
+              "liguria",
+              "genoa",
+              "5422",
+              "2093",
+              "1616993"
+            ],
+            [
+              "lombardy",
+              "milan",
+              "23844",
+              "9206",
+              "9909348"
+            ],
+            [
+              "marche",
+              "ancona",
+              "9366",
+              "3616",
+              "1564886"
+            ],
+            [
+              "molise",
+              "campobasso",
+              "4438",
+              "1713",
+              "319834"
+            ],
+            [
+              "piedmont",
+              "turin",
+              "25402",
+              "9808",
+              "4456532"
+            ],
+            [
+              "sardinia",
+              "cagliari",
+              "24090",
+              "9301",
+              "1675286"
+            ],
+            [
+              "sicily",
+              "palermo",
+              "25711",
+              "9927",
+              "5050486"
+            ],
+            [
+              "tuscany",
+              "florence",
+              "22993",
+              "8878",
+              "3749074"
+            ],
+            [
+              "trentino - alto adige / s\u00fcdtirol",
+              "trento",
+              "13607",
+              "5254",
+              "1036639"
+            ],
+            [
+              "umbria",
+              "perugia",
+              "8456",
+              "3265",
+              "906675"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Multi-hop NumericalReasoing"
+      },
+      {
+        "id": "T347",
+        "q": "Which city has the highest 'density (inhabitants / km 2 )', and how is the difference compared to the city with the lowest?",
+        "truth": "acqui terme, 490.7",
+        "table": {
+          "columns": [
+            "rank",
+            "city",
+            "population",
+            "area (km 2 )",
+            "density (inhabitants / km 2 )",
+            "altitude (mslm)"
+          ],
+          "data": [
+            [
+              "1st",
+              "alessandria",
+              "94191",
+              "203.97",
+              "461.8",
+              "95"
+            ],
+            [
+              "2nd",
+              "casale monferrato",
+              "36039",
+              "86.32",
+              "417.5",
+              "116"
+            ],
+            [
+              "3rd",
+              "novi ligure",
+              "28581",
+              "54.22",
+              "527.1",
+              "197"
+            ],
+            [
+              "4th",
+              "tortona",
+              "27476",
+              "99.29",
+              "276.7",
+              "122"
+            ],
+            [
+              "5th",
+              "acqui terme",
+              "20426",
+              "33.42",
+              "611.2",
+              "156"
+            ],
+            [
+              "6th",
+              "valenza",
+              "20282",
+              "50.05",
+              "405.2",
+              "125"
+            ],
+            [
+              "7th",
+              "ovada",
+              "11912",
+              "35.33",
+              "337.2",
+              "186"
+            ],
+            [
+              "8th",
+              "serravalle scrivia",
+              "6445",
+              "16.02",
+              "402.3",
+              "225"
+            ],
+            [
+              "9th",
+              "arquata scrivia",
+              "6260",
+              "30.36",
+              "206.2",
+              "248"
+            ],
+            [
+              "10th",
+              "castelnuovo scrivia",
+              "5473",
+              "45.42",
+              "120.5",
+              "85"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Ranking"
+      },
+      {
+        "id": "T280",
+        "q": "What is the total population of the top 5 counties in 1948?",
+        "truth": "2844677",
+        "table": {
+          "columns": [
+            "county",
+            "1948",
+            "1956",
+            "1966",
+            "1977",
+            "1992",
+            "2002",
+            "2011"
+          ],
+          "data": [
+            [
+              "zzz bucharest",
+              "1025180",
+              "1177661",
+              "1366684",
+              "1807239",
+              "2064474",
+              "1926334",
+              "1883425"
+            ],
+            [
+              "ia\u0219i",
+              "431586",
+              "516635",
+              "619027",
+              "729243",
+              "806778",
+              "816910",
+              "772348"
+            ],
+            [
+              "prahova",
+              "557776",
+              "623817",
+              "701057",
+              "817168",
+              "873229",
+              "829945",
+              "762886"
+            ],
+            [
+              "cluj",
+              "520073",
+              "580344",
+              "629746",
+              "715507",
+              "735077",
+              "702755",
+              "691106"
+            ],
+            [
+              "constan\u021ba",
+              "311062",
+              "369940",
+              "465752",
+              "608817",
+              "748044",
+              "715151",
+              "684082"
+            ],
+            [
+              "timi\u0219",
+              "588936",
+              "568881",
+              "607596",
+              "696884",
+              "700292",
+              "677926",
+              "683540"
+            ],
+            [
+              "dolj",
+              "615301",
+              "642028",
+              "691116",
+              "750328",
+              "761074",
+              "734231",
+              "660544"
+            ],
+            [
+              "suceava",
+              "439751",
+              "507674",
+              "572781",
+              "633899",
+              "700799",
+              "688435",
+              "634810"
+            ],
+            [
+              "bac\u0103u",
+              "414996",
+              "507937",
+              "598321",
+              "667791",
+              "736078",
+              "706623",
+              "616168"
+            ],
+            [
+              "arge\u0219",
+              "448964",
+              "483741",
+              "529833",
+              "631918",
+              "680574",
+              "652625",
+              "612431"
+            ],
+            [
+              "bihor",
+              "536323",
+              "574488",
+              "586460",
+              "633094",
+              "634093",
+              "600246",
+              "575398"
+            ],
+            [
+              "mure\u0219",
+              "461403",
+              "513261",
+              "561598",
+              "605345",
+              "607298",
+              "580851",
+              "550846"
+            ],
+            [
+              "bra\u0219ov",
+              "300836",
+              "373941",
+              "442692",
+              "582863",
+              "642513",
+              "589028",
+              "549217"
+            ],
+            [
+              "gala\u021bi",
+              "341797",
+              "396138",
+              "474279",
+              "581561",
+              "639853",
+              "619556",
+              "536167"
+            ],
+            [
+              "dmbovi\u021ba",
+              "409272",
+              "438985",
+              "453241",
+              "527620",
+              "559874",
+              "541763",
+              "518745"
+            ],
+            [
+              "maramure\u0219",
+              "321287",
+              "367114",
+              "427645",
+              "492860",
+              "538534",
+              "510110",
+              "478659"
+            ],
+            [
+              "neam\u021b",
+              "357348",
+              "419949",
+              "470206",
+              "532096",
+              "577619",
+              "554516",
+              "470766"
+            ],
+            [
+              "buz\u0103u",
+              "430225",
+              "465829",
+              "480951",
+              "508424",
+              "516307",
+              "496214",
+              "451069"
+            ],
+            [
+              "olt",
+              "442442",
+              "458982",
+              "476513",
+              "518804",
+              "520966",
+              "489274",
+              "436400"
+            ],
+            [
+              "arad",
+              "476207",
+              "475620",
+              "481248",
+              "512020",
+              "487370",
+              "461791",
+              "430629"
+            ],
+            [
+              "hunedoara",
+              "306955",
+              "381902",
+              "474602",
+              "514436",
+              "547993",
+              "485712",
+              "418565"
+            ],
+            [
+              "boto\u0219ani",
+              "385236",
+              "428050",
+              "452406",
+              "451217",
+              "458904",
+              "452834",
+              "412626"
+            ],
+            [
+              "sibiu",
+              "335116",
+              "372687",
+              "414756",
+              "481645",
+              "452820",
+              "421724",
+              "397322"
+            ],
+            [
+              "vaslui",
+              "344917",
+              "401626",
+              "431555",
+              "437251",
+              "457799",
+              "455049",
+              "395499"
+            ],
+            [
+              "ilfov",
+              "167533",
+              "196265",
+              "229773",
+              "287738",
+              "286510",
+              "300123",
+              "388738"
+            ],
+            [
+              "teleorman",
+              "487394",
+              "510488",
+              "516222",
+              "518943",
+              "482281",
+              "436025",
+              "380123"
+            ],
+            [
+              "vlcea",
+              "341590",
+              "362356",
+              "368779",
+              "414241",
+              "436298",
+              "413247",
+              "371714"
+            ],
+            [
+              "satu mare",
+              "312672",
+              "337351",
+              "359393",
+              "393840",
+              "400158",
+              "367281",
+              "344360"
+            ],
+            [
+              "alba",
+              "361062",
+              "370800",
+              "382786",
+              "409634",
+              "414227",
+              "382747",
+              "342376"
+            ],
+            [
+              "gorj",
+              "280524",
+              "293031",
+              "298382",
+              "348521",
+              "400100",
+              "387308",
+              "341594"
+            ],
+            [
+              "vrancea",
+              "290183",
+              "326532",
+              "351292",
+              "369740",
+              "392651",
+              "387632",
+              "340310"
+            ],
+            [
+              "br\u0103ila",
+              "271251",
+              "297276",
+              "339954",
+              "377954",
+              "392069",
+              "373174",
+              "321212"
+            ],
+            [
+              "harghita",
+              "258495",
+              "273964",
+              "282392",
+              "326310",
+              "347637",
+              "326222",
+              "310867"
+            ],
+            [
+              "c\u0103l\u0103ra\u0219i",
+              "287722",
+              "318573",
+              "337261",
+              "338807",
+              "338844",
+              "324617",
+              "306691"
+            ],
+            [
+              "cara\u0219 - severin",
+              "302254",
+              "327787",
+              "358726",
+              "385577",
+              "375794",
+              "333219",
+              "295579"
+            ],
+            [
+              "bistri\u021ba - n\u0103s\u0103ud",
+              "233650",
+              "255789",
+              "269954",
+              "286628",
+              "327238",
+              "311657",
+              "286225"
+            ],
+            [
+              "giurgiu",
+              "313793",
+              "325045",
+              "320120",
+              "327494",
+              "313084",
+              "297859",
+              "281422"
+            ],
+            [
+              "ialomi\u0163a",
+              "244750",
+              "274655",
+              "291373",
+              "295965",
+              "304008",
+              "296572",
+              "274148"
+            ],
+            [
+              "mehedin\u021bi",
+              "304788",
+              "304091",
+              "310021",
+              "322371",
+              "332091",
+              "306732",
+              "265390"
+            ],
+            [
+              "s\u0103laj",
+              "262580",
+              "271989",
+              "263103",
+              "264569",
+              "266308",
+              "248015",
+              "224384"
+            ],
+            [
+              "tulcea",
+              "192228",
+              "223719",
+              "236709",
+              "254531",
+              "270197",
+              "256492",
+              "213083"
+            ],
+            [
+              "covasna",
+              "157166",
+              "172509",
+              "176858",
+              "199017",
+              "232592",
+              "222449",
+              "210177"
+            ],
+            [
+              "total",
+              "15872624",
+              "17489450",
+              "19103163",
+              "21559910",
+              "22760449",
+              "21680974",
+              "20121641"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "ArithmeticCalculation"
+      },
+      {
+        "id": "T45",
+        "q": "What is the average value of `c_x (metre)` across all regions?",
+        "truth": "444.73",
+        "table": {
+          "columns": [
+            "region",
+            "start datum",
+            "target datum",
+            "c_x ( metre )",
+            "c_y (metre)",
+            "c_z (metre)",
+            "s ( ppm )",
+            "r x ( arcsecond )",
+            "r y ( arcsecond )",
+            "r z ( arcsecond )"
+          ],
+          "data": [
+            [
+              "slovenia etrs89",
+              "d48",
+              "d96",
+              "409.545",
+              "72.164",
+              "486.872",
+              "17.919665",
+              "3.085957",
+              "5.46911",
+              "11.020289"
+            ],
+            [
+              "england , scotland , wales",
+              "wgs84",
+              "osgb36",
+              "446.448",
+              "125.157",
+              "542.06",
+              "20.4894",
+              "0.1502",
+              "0.247",
+              "0.8421"
+            ],
+            [
+              "ireland",
+              "wgs84",
+              "ireland 1965",
+              "482.53",
+              "130.596",
+              "564.557",
+              "8.15",
+              "1.042",
+              "0.214",
+              "0.631"
+            ],
+            [
+              "germany",
+              "wgs84",
+              "dhdn",
+              "591.28",
+              "81.35",
+              "396.39",
+              "9.82",
+              "1.477",
+              "0.0736",
+              "1.458"
+            ],
+            [
+              "germany",
+              "wgs84",
+              "bessel 1841",
+              "582.0",
+              "105.0",
+              "414.0",
+              "8.3",
+              "1.04",
+              "0.35",
+              "3.08"
+            ],
+            [
+              "germany",
+              "wgs84",
+              "krassovski 1940",
+              "24.0",
+              "123.0",
+              "94.0",
+              "1.1",
+              "0.02",
+              "0.26",
+              "0.13"
+            ],
+            [
+              "austria (bev)",
+              "wgs84",
+              "mgi",
+              "577.326",
+              "90.129",
+              "463.92",
+              "2.423",
+              "5.137",
+              "1.474",
+              "5.297"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Aggregation"
+      },
+      {
+        "id": "T303",
+        "q": "Which age group has the highest percentage of the population, and what's the difference when it compares to the age group with the lowest percentage?",
+        "truth": "22 - 35, 14.21",
+        "table": {
+          "columns": [
+            "Age Group",
+            "Both Gender",
+            "%",
+            "Male",
+            "%",
+            "Female",
+            "%"
+          ],
+          "data": [
+            [
+              "All Ages",
+              "32,512",
+              "100.00",
+              "16,390",
+              "50.41",
+              "16, 122",
+              "49.59"
+            ],
+            [
+              "Under 1",
+              "1,053",
+              "3.24",
+              "531",
+              "3.24",
+              "522",
+              "3.24"
+            ],
+            [
+              "1 - 2",
+              "1,281",
+              "3.94",
+              "654",
+              "3.99",
+              "627",
+              "3.89"
+            ],
+            [
+              "3 - 4",
+              "1,889",
+              "5.81",
+              "970",
+              "5.92",
+              "919",
+              "5.70"
+            ],
+            [
+              "5 - 6",
+              "1,892",
+              "5.82",
+              "990",
+              "6.04",
+              "902",
+              "5.60"
+            ],
+            [
+              "7 - 9",
+              "2,877",
+              "8.85",
+              "1,480",
+              "9.03",
+              "1,397",
+              "8.67"
+            ],
+            [
+              "10 - 14",
+              "4,428",
+              "13.62",
+              "2,293",
+              "13.99",
+              "2,135",
+              "13.24"
+            ],
+            [
+              "15 - 17",
+              "2,396",
+              "7.37",
+              "1,260",
+              "7.69",
+              "1,136",
+              "7.04"
+            ],
+            [
+              "18 - 21",
+              "2,656",
+              "8.17",
+              "1,287",
+              "7.85",
+              "1,370",
+              "8.50"
+            ],
+            [
+              "22 - 35",
+              "5,673",
+              "17.45",
+              "2,840",
+              "17.33",
+              "2,833",
+              "17.57"
+            ],
+            [
+              "36 - 45",
+              "3,352",
+              "10.31",
+              "1,660",
+              "10.13",
+              "1,692",
+              "10.49"
+            ],
+            [
+              "46 - 59",
+              "2,923",
+              "8.99",
+              "1,442",
+              "8.80",
+              "1,481",
+              "9.18"
+            ],
+            [
+              "60 & above",
+              "2,091",
+              "6.43",
+              "982",
+              "5.99",
+              "1,109",
+              "6.88"
+            ],
+            [
+              "TOTAL",
+              "32,512",
+              "100.00",
+              "16,390",
+              "100.00",
+              "16,122",
+              "100.00"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Ranking"
+      },
+      {
+        "id": "T217",
+        "q": "In which year did the organization 'Transparency International' publish the highest-ranked index?",
+        "truth": "2011",
+        "table": {
+          "columns": [
+            "index",
+            "organization",
+            "year",
+            "rank",
+            "out of"
+          ],
+          "data": [
+            [
+              "bribe payers index",
+              "transparency international",
+              "2011",
+              "19",
+              "28"
+            ],
+            [
+              "corruption perceptions index",
+              "transparency international",
+              "2012",
+              "37",
+              "176"
+            ],
+            [
+              "democracy index",
+              "economist intelligence unit",
+              "2010",
+              "36",
+              "167"
+            ],
+            [
+              "ease of doing business index",
+              "world bank",
+              "2012",
+              "16",
+              "185"
+            ],
+            [
+              "economic freedom index",
+              "fraser institute",
+              "2010",
+              "15",
+              "144"
+            ],
+            [
+              "economic freedom index",
+              "the heritage foundation",
+              "2013",
+              "20",
+              "177"
+            ],
+            [
+              "global competitiveness report",
+              "world economic forum",
+              "20122013",
+              "13",
+              "144"
+            ],
+            [
+              "global peace index",
+              "institute for economics and peace",
+              "2011",
+              "27",
+              "153"
+            ],
+            [
+              "globalization index",
+              "at kearney / foreign policy magazine",
+              "2006",
+              "35",
+              "62"
+            ],
+            [
+              "press freedom index",
+              "reporters without borders",
+              "2013",
+              "47",
+              "179"
+            ],
+            [
+              "property rights index",
+              "property rights alliance",
+              "2008",
+              "28",
+              "115"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Time-basedCalculation"
+      },
+      {
+        "id": "T17",
+        "q": "What is the average US chart position of all songs in the table?",
+        "truth": "11.71",
+        "table": {
+          "columns": [
+            "Year",
+            "Single",
+            "US Chart position",
+            "Label",
+            "Catalogue No."
+          ],
+          "data": [
+            [
+              "1942",
+              "\"Cow-Cow Boogie\"",
+              "9",
+              "Capitol",
+              "102"
+            ],
+            [
+              "1942",
+              "\"Mr. Five by Five\"",
+              "10",
+              "Capitol",
+              "115"
+            ],
+            [
+              "1943",
+              "\"Get On Board Little Chillun\"",
+              "17 (R&B)",
+              "Capitol",
+              "133"
+            ],
+            [
+              "1943",
+              "\"Shoo Shoo Baby\"",
+              "4",
+              "Capitol",
+              "143"
+            ],
+            [
+              "1944",
+              "\"No Love, No Nothin\u2019\"",
+              "4",
+              "Capitol",
+              "143"
+            ],
+            [
+              "1944",
+              "\"Tess' Torch Song\"",
+              "11",
+              "Capitol",
+              "151"
+            ],
+            [
+              "1944",
+              "\"Milkman, Keep Those Bottles Quiet\"",
+              "7",
+              "Capitol",
+              "151"
+            ],
+            [
+              "1944",
+              "\"The Patty Cake Man\"",
+              "10",
+              "Capitol",
+              "163"
+            ],
+            [
+              "1945",
+              "\"Captain Kidd\"",
+              "17",
+              "Capitol",
+              "193"
+            ],
+            [
+              "1946",
+              "\"Buzz Me\"",
+              "15",
+              "Capitol",
+              "226"
+            ],
+            [
+              "1946",
+              "\"The House of Blue Lights\"",
+              "8 (R&B)",
+              "Capitol",
+              "251"
+            ],
+            [
+              "1952",
+              "\"The Blacksmith Blues\"",
+              "3",
+              "Capitol",
+              "1922"
+            ],
+            [
+              "1952",
+              "\"Oakie Boogie\"",
+              "23",
+              "Capitol",
+              "2072"
+            ],
+            [
+              "1953",
+              "\"40 Cups of Coffee\"",
+              "26",
+              "Capitol",
+              "2539"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Aggregation"
+      },
+      {
+        "id": "T16",
+        "q": "What is the average value of the \"Pin (Tip)\" column?",
+        "truth": "38",
+        "table": {
+          "columns": [
+            "Color",
+            "Pin (Tip)",
+            "Pin (Ring)",
+            "Color.1"
+          ],
+          "data": [
+            [
+              "White/Blue",
+              "26",
+              "1",
+              "Blue/White"
+            ],
+            [
+              "White/Orange",
+              "27",
+              "2",
+              "Orange/White"
+            ],
+            [
+              "White/Green",
+              "28",
+              "3",
+              "Green/White"
+            ],
+            [
+              "White/Brown",
+              "29",
+              "4",
+              "Brown/White"
+            ],
+            [
+              "White/Slate",
+              "30",
+              "5",
+              "Slate/White"
+            ],
+            [
+              "Red/Blue",
+              "31",
+              "6",
+              "Blue/Red"
+            ],
+            [
+              "Red/Orange",
+              "32",
+              "7",
+              "Orange/Red"
+            ],
+            [
+              "Red/Green",
+              "33",
+              "8",
+              "Green/Red"
+            ],
+            [
+              "Red/Brown",
+              "34",
+              "9",
+              "Brown/Red"
+            ],
+            [
+              "Red/Slate",
+              "35",
+              "10",
+              "Slate/Red"
+            ],
+            [
+              "Black/Blue",
+              "36",
+              "11",
+              "Blue/Black"
+            ],
+            [
+              "Black/Orange",
+              "37",
+              "12",
+              "Orange/Black"
+            ],
+            [
+              "Black/Green",
+              "38",
+              "13",
+              "Green/Black"
+            ],
+            [
+              "Black/Brown",
+              "39",
+              "14",
+              "Brown/Black"
+            ],
+            [
+              "Black/Slate",
+              "40",
+              "15",
+              "Slate/Black"
+            ],
+            [
+              "Yellow/Blue",
+              "41",
+              "16",
+              "Blue/Yellow"
+            ],
+            [
+              "Yellow/Orange",
+              "42",
+              "17",
+              "Orange/Yellow"
+            ],
+            [
+              "Yellow/Green",
+              "43",
+              "18",
+              "Green/Yellow"
+            ],
+            [
+              "Yellow/Brown",
+              "44",
+              "19",
+              "Brown/Yellow"
+            ],
+            [
+              "Yellow/Slate",
+              "45",
+              "20",
+              "Slate/Yellow"
+            ],
+            [
+              "Violet/Blue",
+              "46",
+              "21",
+              "Blue/Violet"
+            ],
+            [
+              "Violet/Orange",
+              "47",
+              "22",
+              "Orange/Violet"
+            ],
+            [
+              "Violet/Green",
+              "48",
+              "23",
+              "Green/Violet"
+            ],
+            [
+              "Violet/Brown",
+              "49",
+              "24",
+              "Brown/Violet"
+            ],
+            [
+              "Violet/Slate",
+              "50",
+              "25",
+              "Slate/Violet"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Aggregation"
+      },
+      {
+        "id": "T48",
+        "q": "What is the average weight (kg/m) of all the ismb beams in the table?",
+        "truth": "70.63",
+        "table": {
+          "columns": [
+            "type",
+            "beam height (mm)",
+            "flange width (mm)",
+            "web thickness (mm)",
+            "flange thickness (mm)",
+            "weight (kg / m)",
+            "cross - section area (cm 2 )",
+            "moment of inertia in torsion (j) (cm 4 )"
+          ],
+          "data": [
+            [
+              "ismb 80",
+              "80",
+              "46",
+              "3.8",
+              "5.2",
+              "6.0",
+              "7.64",
+              "0.7"
+            ],
+            [
+              "ismb 100",
+              "100",
+              "55",
+              "4.1",
+              "5.7",
+              "8.1",
+              "10.3",
+              "1.1"
+            ],
+            [
+              "ismb 120",
+              "120",
+              "70",
+              "4.4",
+              "6.3",
+              "10.4",
+              "13.2",
+              "1.71"
+            ],
+            [
+              "ismb 140",
+              "140",
+              "73",
+              "4.7",
+              "6.9",
+              "12.9",
+              "16.4",
+              "2.54"
+            ],
+            [
+              "ismb 750 137",
+              "753",
+              "263",
+              "11.5",
+              "17.0",
+              "137.0",
+              "175.0",
+              "137.1"
+            ],
+            [
+              "ismb 750 147",
+              "753",
+              "265",
+              "13.2",
+              "17.0",
+              "147.0",
+              "188.0",
+              "161.5"
+            ],
+            [
+              "ismb 750 173",
+              "762",
+              "267",
+              "14.4",
+              "21.6",
+              "173.0",
+              "221.0",
+              "273.6"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Aggregation"
+      },
+      {
+        "id": "T112",
+        "q": "How many universities are located in London?",
+        "truth": "4",
+        "table": {
+          "columns": [
+            "institution",
+            "location",
+            "established",
+            "gained university status",
+            "vice - chancellor",
+            "total number of students",
+            "research funding (000)"
+          ],
+          "data": [
+            [
+              "birkbeck , university of london",
+              "london",
+              "1823",
+              "1920",
+              "professor david latchman",
+              "19020",
+              "9985"
+            ],
+            [
+              "university of east anglia",
+              "norwich",
+              "1963",
+              "1963",
+              "professor edward acton",
+              "19585",
+              "16482"
+            ],
+            [
+              "university of essex",
+              "colchester",
+              "1964",
+              "1964",
+              "professor anthony forster",
+              "11690",
+              "9967"
+            ],
+            [
+              "goldsmiths , university of london",
+              "london",
+              "1891",
+              "1904",
+              "dr pat loughrey",
+              "7615",
+              "8539"
+            ],
+            [
+              "institute of education , university of london",
+              "london",
+              "1902",
+              "1932",
+              "professor chris husbands",
+              "7215",
+              "7734"
+            ],
+            [
+              "university of lancaster",
+              "lancaster",
+              "1964",
+              "1964",
+              "professor mark smith",
+              "12695",
+              "18640"
+            ],
+            [
+              "university of leicester",
+              "leicester",
+              "1921",
+              "1957",
+              "professor robert burgess",
+              "16160",
+              "22225"
+            ],
+            [
+              "loughborough university",
+              "loughborough",
+              "1909",
+              "1966",
+              "professor robert allison",
+              "17825",
+              "22398"
+            ],
+            [
+              "royal holloway , university of london",
+              "egham",
+              "1849",
+              "1900",
+              "professor paul layzell (principal)",
+              "7620",
+              "13699"
+            ],
+            [
+              "soas , university of london",
+              "london",
+              "1916",
+              "1916",
+              "professor paul webley",
+              "4525",
+              "7238"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Counting"
+      },
+      {
+        "id": "T120",
+        "q": "How many nations have won at least one gold medal?",
+        "truth": "3",
+        "table": {
+          "columns": [
+            "Rank",
+            "Nation",
+            "Gold",
+            "Silver",
+            "Bronze",
+            "Total"
+          ],
+          "data": [
+            [
+              "1.0",
+              "Great Britain (GBR)",
+              "6",
+              "3",
+              "2",
+              "11"
+            ],
+            [
+              "2.0",
+              "South Africa (RSA)",
+              "1",
+              "2",
+              "1",
+              "4"
+            ],
+            [
+              "3.0",
+              "Canada (CAN)",
+              "1",
+              "1",
+              "0",
+              "2"
+            ],
+            [
+              "4.0",
+              "Australia (AUS)",
+              "0",
+              "1",
+              "1",
+              "2"
+            ],
+            [
+              null,
+              "Hong Kong (HKG)",
+              "0",
+              "1",
+              "1",
+              "2"
+            ],
+            [
+              "6.0",
+              "Israel (ISR)",
+              "0",
+              "0",
+              "2",
+              "2"
+            ],
+            [
+              "7.0",
+              "South Korea (KOR)",
+              "0",
+              "0",
+              "1",
+              "1"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Counting"
+      },
+      {
+        "id": "T259",
+        "q": "What is the average number of viewers (in millions) for the first 5 episodes of the series?",
+        "truth": "15.61",
+        "table": {
+          "columns": [
+            "no in series",
+            "no in season",
+            "title",
+            "directed by",
+            "written by",
+            "original air date",
+            "prod no",
+            "viewers (millions)"
+          ],
+          "data": [
+            [
+              "25",
+              "1",
+              "human traffic",
+              "james whitmore , jr",
+              "shane brennan",
+              "september 21 , 2010",
+              "201",
+              "15.76"
+            ],
+            [
+              "26",
+              "2",
+              "black widow",
+              "kate woods",
+              "dave kalstein",
+              "september 21 , 2010",
+              "202",
+              "13.6"
+            ],
+            [
+              "27",
+              "3",
+              "borderline",
+              "terrence o'hara",
+              "r scott gemmill",
+              "september 28 , 2010",
+              "203",
+              "16.51"
+            ],
+            [
+              "28",
+              "4",
+              "special delivery",
+              "tony wharmby",
+              "gil grant",
+              "october 5 , 2010",
+              "204",
+              "16.15"
+            ],
+            [
+              "29",
+              "5",
+              "little angels",
+              "steven depaul",
+              "frank military",
+              "october 12 , 2010",
+              "205",
+              "16.05"
+            ],
+            [
+              "30",
+              "6",
+              "standoff",
+              "dennis smith",
+              "joseph c wilson",
+              "october 19 , 2010",
+              "206",
+              "16.0"
+            ],
+            [
+              "31",
+              "7",
+              "anonymous",
+              "norberto barba",
+              "christina m kim",
+              "october 26 , 2010",
+              "207",
+              "15.99"
+            ],
+            [
+              "32",
+              "8",
+              "bounty",
+              "felix alcala",
+              "dave kalstein",
+              "november 9 , 2010",
+              "208",
+              "15.61"
+            ],
+            [
+              "33",
+              "9",
+              "absolution",
+              "steven depaul",
+              "r scott gemmill",
+              "november 16 , 2010",
+              "209",
+              "15.81"
+            ],
+            [
+              "34",
+              "10",
+              "deliverance",
+              "tony wharmby",
+              "frank military and shane brennan",
+              "november 23 , 2010",
+              "210",
+              "14.96"
+            ],
+            [
+              "35",
+              "11",
+              "disorder",
+              "jonathan frakes",
+              "gil grant and david kalstien",
+              "december 14 , 2010",
+              "211",
+              "16.82"
+            ],
+            [
+              "36",
+              "12",
+              "overwatch",
+              "karen gaviola",
+              "lindsay jewett sturman",
+              "january 11 , 2011",
+              "212",
+              "18.13"
+            ],
+            [
+              "37",
+              "13",
+              "archangel",
+              "tony wharmby",
+              "r scott gemmill and shane brennan",
+              "january 18 , 2011",
+              "213",
+              "17.29"
+            ],
+            [
+              "38",
+              "14",
+              "lockup",
+              "jan eliasberg",
+              "christina m kim and frank military",
+              "february 1 , 2011",
+              "214",
+              "17.7"
+            ],
+            [
+              "39",
+              "15",
+              "tin soldiers",
+              "terrence o'hara",
+              "r scott gemmill",
+              "february 8 , 2011",
+              "215",
+              "17.16"
+            ],
+            [
+              "40",
+              "16",
+              "empty quiver",
+              "james whitmore",
+              "dave kalstein",
+              "february 15 , 2011",
+              "216",
+              "16.8"
+            ],
+            [
+              "41",
+              "17",
+              "personal",
+              "kate woods",
+              "joseph c wilson",
+              "february 22 , 2011",
+              "217",
+              "18.69"
+            ],
+            [
+              "42",
+              "18",
+              "harm 's way",
+              "tony wharmby",
+              "shane brennan",
+              "march 1 , 2011",
+              "218",
+              "15.67"
+            ],
+            [
+              "43",
+              "19",
+              "enemy within",
+              "steven depaul",
+              "lindsay jewett sturman",
+              "march 22 , 2011",
+              "219",
+              "16.56"
+            ],
+            [
+              "44",
+              "20",
+              "the job",
+              "terrence o'hara",
+              "frank military and christina m kim",
+              "march 29 , 2011",
+              "220",
+              "15.34"
+            ],
+            [
+              "45",
+              "21",
+              "rocket man",
+              "dennis smith",
+              "roger director",
+              "april 12 , 2011",
+              "221",
+              "15.46"
+            ],
+            [
+              "46",
+              "22",
+              "plan b",
+              "james whitmore , jr",
+              "dave kalstein and joseph c wilson",
+              "may 3 , 2011",
+              "222",
+              "14.16"
+            ],
+            [
+              "47",
+              "23",
+              "imposters",
+              "john p kousakis",
+              "r scott gemmill",
+              "may 10 , 2011",
+              "223",
+              "14.74"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "ArithmeticCalculation"
+      },
+      {
+        "id": "T309",
+        "q": "Which 3 member states have the highest inhabitants per MEP?",
+        "truth": "spain, france, united kingdom",
+        "table": {
+          "columns": [
+            "member state",
+            "population millions",
+            "meps",
+            "inhabitants per mep",
+            "influence"
+          ],
+          "data": [
+            [
+              "austria",
+              "8.27",
+              "17",
+              "486235",
+              "1.71"
+            ],
+            [
+              "belgium",
+              "10.51",
+              "22",
+              "477773",
+              "1.74"
+            ],
+            [
+              "bulgaria",
+              "7.72",
+              "17",
+              "454059",
+              "1.83"
+            ],
+            [
+              "cyprus",
+              "0.77",
+              "6",
+              "127667",
+              "6.52"
+            ],
+            [
+              "czech republic",
+              "10.25",
+              "22",
+              "465955",
+              "1.79"
+            ],
+            [
+              "denmark",
+              "5.43",
+              "13",
+              "417538",
+              "1.99"
+            ],
+            [
+              "estonia",
+              "1.34",
+              "6",
+              "224000",
+              "3.72"
+            ],
+            [
+              "finland",
+              "5.26",
+              "13",
+              "404308",
+              "2.06"
+            ],
+            [
+              "france",
+              "62.89",
+              "72",
+              "873417",
+              "0.95"
+            ],
+            [
+              "germany",
+              "82.43",
+              "99",
+              "832606",
+              "1.0"
+            ],
+            [
+              "greece",
+              "11.13",
+              "22",
+              "505682",
+              "1.65"
+            ],
+            [
+              "hungary",
+              "10.08",
+              "22",
+              "458045",
+              "1.82"
+            ],
+            [
+              "ireland",
+              "4.21",
+              "12",
+              "350750",
+              "2.37"
+            ],
+            [
+              "italy",
+              "58.75",
+              "72",
+              "816000",
+              "1.02"
+            ],
+            [
+              "latvia",
+              "2.3",
+              "8",
+              "286875",
+              "2.9"
+            ],
+            [
+              "lithuania",
+              "3.4",
+              "12",
+              "283583",
+              "2.94"
+            ],
+            [
+              "luxembourg",
+              "0.46",
+              "6",
+              "76667",
+              "10.86"
+            ],
+            [
+              "malta",
+              "0.4",
+              "5",
+              "80800",
+              "10.3"
+            ],
+            [
+              "netherlands",
+              "16.33",
+              "25",
+              "653360",
+              "1.27"
+            ],
+            [
+              "poland",
+              "38.16",
+              "50",
+              "763140",
+              "1.09"
+            ],
+            [
+              "portugal",
+              "10.57",
+              "22",
+              "480455",
+              "1.73"
+            ],
+            [
+              "romania",
+              "21.61",
+              "33",
+              "654848",
+              "1.27"
+            ],
+            [
+              "slovakia",
+              "5.39",
+              "13",
+              "414538",
+              "2.01"
+            ],
+            [
+              "slovenia",
+              "2.0",
+              "7",
+              "286143",
+              "2.91"
+            ],
+            [
+              "spain",
+              "43.76",
+              "50",
+              "875160",
+              "0.95"
+            ],
+            [
+              "sweden",
+              "9.05",
+              "18",
+              "502667",
+              "1.66"
+            ],
+            [
+              "united kingdom",
+              "60.64",
+              "72",
+              "839194",
+              "0.99"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Ranking"
+      },
+      {
+        "id": "T14",
+        "q": "What is the average population density of all municipalities in the table?",
+        "truth": "150.55",
+        "table": {
+          "columns": [
+            "inegi code",
+            "municipality",
+            "municipal seat",
+            "area (km 2 )",
+            "population (2005)",
+            "population density ( / km 2 )",
+            "human development index (2000)"
+          ],
+          "data": [
+            [
+              "1",
+              "amealco de bonfil",
+              "amealco",
+              "682.1",
+              "56457",
+              "82.8",
+              "0.6803"
+            ],
+            [
+              "2",
+              "pinal de amoles",
+              "pinal de amoles",
+              "705.37",
+              "25325",
+              "35.9",
+              "0.6659"
+            ],
+            [
+              "3",
+              "arroyo seco",
+              "arroyo seco",
+              "731.17",
+              "12493",
+              "17.1",
+              "0.7029"
+            ],
+            [
+              "4",
+              "cadereyta de montes",
+              "cadereyta",
+              "1131.0",
+              "57204",
+              "50.6",
+              "0.7074"
+            ],
+            [
+              "5",
+              "col\u00f3n",
+              "col\u00f3n",
+              "807.15",
+              "51625",
+              "64.0",
+              "0.7036"
+            ],
+            [
+              "6",
+              "corregidora",
+              "el pueblito",
+              "245.8",
+              "104218",
+              "424.0",
+              "0.8535"
+            ],
+            [
+              "7",
+              "ezequiel montes",
+              "ezequiel montes",
+              "298.28",
+              "34729",
+              "116.4",
+              "0.7534"
+            ],
+            [
+              "8",
+              "huimilpan",
+              "huimilpan",
+              "388.4",
+              "32728",
+              "84.3",
+              "0.6824"
+            ],
+            [
+              "9",
+              "jalpan de serra",
+              "jalpan",
+              "1185.1",
+              "22025",
+              "18.6",
+              "0.7178"
+            ],
+            [
+              "10",
+              "landa de matamoros",
+              "landa de matamoros",
+              "840.1",
+              "18905",
+              "22.5",
+              "0.6606"
+            ],
+            [
+              "11",
+              "el marqu\u00e9s",
+              "la ca\u00f1ada",
+              "787.4",
+              "79743",
+              "101.3",
+              "0.7295"
+            ],
+            [
+              "12",
+              "pedro escobedo",
+              "pedro escobedo",
+              "290.9",
+              "17007",
+              "58.5",
+              "0.7598"
+            ],
+            [
+              "13",
+              "pe\u00f1amiller",
+              "pe\u00f1amiller",
+              "694.9",
+              "56553",
+              "81.4",
+              "0.7023"
+            ],
+            [
+              "14",
+              "quer\u00e9taro",
+              "santiago de quer\u00e9taro",
+              "759.9",
+              "734139",
+              "966.1",
+              "0.856"
+            ],
+            [
+              "15",
+              "san joaqu\u00edn",
+              "san joaqu\u00edn",
+              "499.0",
+              "7634",
+              "15.3",
+              "0.6593"
+            ],
+            [
+              "16",
+              "san juan del r\u00edo",
+              "san juan del r\u00edo",
+              "799.9",
+              "208462",
+              "260.6",
+              "0.8035"
+            ],
+            [
+              "17",
+              "tequisquiapan",
+              "tequisquiapan",
+              "343.6",
+              "54929",
+              "159.9",
+              "0.7827"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Aggregation"
+      },
+      {
+        "id": "T288",
+        "q": "What is the total number of locomotives built in the year 1909?",
+        "truth": "5",
+        "table": {
+          "columns": [
+            "Works no.",
+            "Year built",
+            "NGR no.",
+            "SAR no.",
+            "SAR Class"
+          ],
+          "data": [
+            [
+              "18829",
+              "1909",
+              "330",
+              "1446",
+              "3R"
+            ],
+            [
+              "18830",
+              "1909",
+              "331",
+              "1447",
+              "3R"
+            ],
+            [
+              "18831",
+              "1909",
+              "332",
+              "1448",
+              "3R"
+            ],
+            [
+              "18832",
+              "1909",
+              "333",
+              "1449",
+              "3R"
+            ],
+            [
+              "18833",
+              "1909",
+              "334",
+              "1450",
+              "3R"
+            ],
+            [
+              "19217",
+              "1910",
+              "345",
+              "1451",
+              "3R"
+            ],
+            [
+              "19218",
+              "1910",
+              "346",
+              "1452",
+              "3R"
+            ],
+            [
+              "19219",
+              "1910",
+              "347",
+              "1453",
+              "3R"
+            ],
+            [
+              "19220",
+              "1910",
+              "348",
+              "1454",
+              "3R"
+            ],
+            [
+              "19221",
+              "1910",
+              "349",
+              "1455",
+              "3R"
+            ],
+            [
+              "19222",
+              "1910",
+              "350",
+              "1456",
+              "3R"
+            ],
+            [
+              "19223",
+              "1910",
+              "351",
+              "1457",
+              "3"
+            ],
+            [
+              "19224",
+              "1910",
+              "352",
+              "1458",
+              "3R"
+            ],
+            [
+              "19225",
+              "1910",
+              "353",
+              "1459",
+              "3R"
+            ],
+            [
+              "19226",
+              "1910",
+              "354",
+              "1460",
+              "3R"
+            ],
+            [
+              "19227",
+              "1910",
+              "355",
+              "1461",
+              "3R"
+            ],
+            [
+              "19228",
+              "1910",
+              "356",
+              "1462",
+              "3R"
+            ],
+            [
+              "19229",
+              "1910",
+              "357",
+              "1463",
+              "3R"
+            ],
+            [
+              "19230",
+              "1910",
+              "358",
+              "1464",
+              "3R"
+            ],
+            [
+              "19231",
+              "1910",
+              "359",
+              "1465",
+              "3R"
+            ],
+            [
+              "19232",
+              "1910",
+              "360",
+              "1466",
+              "3R"
+            ],
+            [
+              "19233",
+              "1910",
+              "361",
+              "1467",
+              "3R"
+            ],
+            [
+              "19234",
+              "1910",
+              "362",
+              "1468",
+              "3R"
+            ],
+            [
+              "19235",
+              "1910",
+              "363",
+              "1469",
+              "3R"
+            ],
+            [
+              "19236",
+              "1910",
+              "364",
+              "1470",
+              "3R"
+            ],
+            [
+              "19237",
+              "1910",
+              "365",
+              "1471",
+              "3R"
+            ],
+            [
+              "19238",
+              "1910",
+              "366",
+              "1472",
+              "3R"
+            ],
+            [
+              "19239",
+              "1910",
+              "367",
+              "1473",
+              "3R"
+            ],
+            [
+              "19240",
+              "1910",
+              "368",
+              "1474",
+              "3R"
+            ],
+            [
+              "19241",
+              "1910",
+              "369",
+              "1475",
+              "3R"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "ArithmeticCalculation"
+      },
+      {
+        "id": "T102",
+        "q": "How many countries have a population of more than 40 million?",
+        "truth": "4",
+        "table": {
+          "columns": [
+            "member countries",
+            "population",
+            "area (km square)",
+            "gdp (billion us)",
+            "gdp per capita (us)"
+          ],
+          "data": [
+            [
+              "belgium",
+              "9052707",
+              "30528",
+              "58.316",
+              "46878"
+            ],
+            [
+              "france",
+              "44788852",
+              "674843",
+              "312.966",
+              "40690"
+            ],
+            [
+              "west germany",
+              "54292038",
+              "248717",
+              "400.554",
+              "41168"
+            ],
+            [
+              "italy",
+              "49476000",
+              "301336",
+              "265.192",
+              "30116"
+            ],
+            [
+              "luxembourg",
+              "310291",
+              "2586",
+              "2.938",
+              "113533"
+            ],
+            [
+              "netherlands",
+              "11186847",
+              "41526",
+              "83.351",
+              "50355"
+            ],
+            [
+              "ec6 (1958)",
+              "169106736",
+              "1299536",
+              "1123.317",
+              "6643"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Counting"
+      },
+      {
+        "id": "T367",
+        "q": "Which two stations have the smallest difference in passenger numbers between '2005 - 03' and '2008 - 09'?",
+        "truth": "bere ferrers",
+        "table": {
+          "columns": [
+            "station name",
+            "2002 - 03",
+            "2004 - 05",
+            "2005 - 06",
+            "2006 - 07",
+            "2007 - 08",
+            "2008 - 09",
+            "2009 - 10",
+            "2010 - 11",
+            "2011 - 12"
+          ],
+          "data": [
+            [
+              "devonport",
+              "18795",
+              "16202",
+              "18573",
+              "19655",
+              "17450",
+              "21652",
+              "21674",
+              "27006",
+              "27756"
+            ],
+            [
+              "dockyard",
+              "4070",
+              "5088",
+              "4895",
+              "5335",
+              "4924",
+              "5280",
+              "5524",
+              "5406",
+              "7716"
+            ],
+            [
+              "keyham",
+              "8957",
+              "6374",
+              "7594",
+              "7976",
+              "5050",
+              "5648",
+              "5016",
+              "6330",
+              "7708"
+            ],
+            [
+              "st budeaux victoria road",
+              "5451",
+              "5818",
+              "6146",
+              "5264",
+              "5193",
+              "5678",
+              "7026",
+              "6942",
+              "7780"
+            ],
+            [
+              "bere ferrers",
+              "17808",
+              "12862",
+              "11459",
+              "10824",
+              "10824",
+              "11580",
+              "12606",
+              "14374",
+              "15020"
+            ],
+            [
+              "bere alston",
+              "37944",
+              "29552",
+              "27263",
+              "26866",
+              "28936",
+              "32454",
+              "36272",
+              "41666",
+              "44792"
+            ],
+            [
+              "calstock",
+              "25739",
+              "24024",
+              "21123",
+              "23476",
+              "26825",
+              "31168",
+              "33368",
+              "33198",
+              "32456"
+            ],
+            [
+              "gunnislake",
+              "39009",
+              "37190",
+              "43885",
+              "43676",
+              "48747",
+              "49070",
+              "51424",
+              "50218",
+              "52116"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Comparison"
+      },
+      {
+        "id": "T333",
+        "q": "Who has served the longest in this position?",
+        "truth": "Thomas Riley",
+        "table": {
+          "columns": [
+            "Name",
+            "Title",
+            "Start",
+            "End"
+          ],
+          "data": [
+            [
+              "William J. Porter",
+              "Charg\u00e9 d'Affaires",
+              "1956",
+              "1956"
+            ],
+            [
+              "Cavendish W. Cannon",
+              "Ambassador",
+              "1956",
+              "1958"
+            ],
+            [
+              "Charles Yost",
+              "Ambassador",
+              "1958",
+              "1961"
+            ],
+            [
+              "Philip W. Bonsal",
+              "Ambassador",
+              "1961",
+              "1962"
+            ],
+            [
+              "John H. Ferguson",
+              "Ambassador",
+              "1962",
+              "1964"
+            ],
+            [
+              "Henry J. Tasca",
+              "Ambassador",
+              "1965",
+              "1969"
+            ],
+            [
+              "Stuart W. Rockwell",
+              "Ambassador",
+              "1970",
+              "1973"
+            ],
+            [
+              "Robert G. Neumann",
+              "Ambassador",
+              "1973",
+              "1976"
+            ],
+            [
+              "Robert Anderson",
+              "Ambassador",
+              "1976",
+              "1978"
+            ],
+            [
+              "Richard B. Parker",
+              "Ambassador",
+              "1978",
+              "1979"
+            ],
+            [
+              "Angier Biddle Duke",
+              "Ambassador",
+              "1979",
+              "1981"
+            ],
+            [
+              "Joseph Verner Reed, Jr.",
+              "Ambassador",
+              "1981",
+              "1985"
+            ],
+            [
+              "Thomas Anthony Nassif",
+              "Ambassador",
+              "1985",
+              "1988"
+            ],
+            [
+              "Michael Ussery",
+              "Ambassador",
+              "1988",
+              "1991"
+            ],
+            [
+              "Frederick Vreeland",
+              "Ambassador",
+              "1991",
+              "1993"
+            ],
+            [
+              "Marc Charles Ginsberg",
+              "Ambassador",
+              "1994",
+              "1997"
+            ],
+            [
+              "Gary S. Usrey",
+              "Charg\u00e9 d'Affaires",
+              "1997",
+              "1998"
+            ],
+            [
+              "Edward M. Gabriel",
+              "Ambassador",
+              "1998",
+              "2001"
+            ],
+            [
+              "Margaret D. Tutwiler",
+              "Ambassador",
+              "2001",
+              "2003"
+            ],
+            [
+              "Thomas Riley",
+              "Ambassador",
+              "2004",
+              "2009"
+            ],
+            [
+              "Samuel L. Kaplan",
+              "Ambassador",
+              "2009",
+              "2013"
+            ],
+            [
+              "Matthew Lussenhop",
+              "Charg\u00e9 d'Affaires",
+              "2013",
+              "2014"
+            ],
+            [
+              "Dwight L. Bush Sr.",
+              "Ambassador",
+              "2014",
+              "2017"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Ranking"
+      },
+      {
+        "id": "T360",
+        "q": "What is the difference in elevation (in meters) between the mountain with the highest elevation and the mountain with the lowest elevation?",
+        "truth": "2728",
+        "table": {
+          "columns": [
+            "no",
+            "peak",
+            "location",
+            "elevation (m)",
+            "prominence (m)",
+            "col height (m)",
+            "col location",
+            "parent"
+          ],
+          "data": [
+            [
+              "1",
+              "mont blanc",
+              "france / italy",
+              "4810",
+              "4697",
+              "113",
+              "near lake kubenskoye",
+              "everest"
+            ],
+            [
+              "2",
+              "gro\u00dfglockner",
+              "austria",
+              "3798",
+              "2423",
+              "1375",
+              "brenner pass",
+              "mont blanc"
+            ],
+            [
+              "3",
+              "finsteraarhorn",
+              "switzerland",
+              "4274",
+              "2280",
+              "1994",
+              "near simplon pass",
+              "mont blanc"
+            ],
+            [
+              "4",
+              "wildspitze",
+              "austria",
+              "3768",
+              "2261",
+              "1507",
+              "reschen pass",
+              "finsteraarhorn 1 / mb 2"
+            ],
+            [
+              "5",
+              "piz bernina",
+              "switzerland",
+              "4049",
+              "2234",
+              "1815",
+              "maloja pass",
+              "finsteraarhorn 1 / mb 2"
+            ],
+            [
+              "6",
+              "hochk\u00f6nig",
+              "austria",
+              "2941",
+              "2181",
+              "760",
+              "near maishofen",
+              "gro\u00dfglockner 1 / mb 2"
+            ],
+            [
+              "7",
+              "monte rosa",
+              "switzerland",
+              "4634",
+              "2165",
+              "2469",
+              "great st bernard pass",
+              "mont blanc"
+            ],
+            [
+              "8",
+              "hoher dachstein",
+              "austria",
+              "2995",
+              "2136",
+              "859",
+              "eben im pongau",
+              "gro\u00dfglockner 1 / mb 2"
+            ],
+            [
+              "9",
+              "marmolada",
+              "italy",
+              "3343",
+              "2131",
+              "1212",
+              "toblach",
+              "gro\u00dfglockner 1 / mb 2"
+            ],
+            [
+              "10",
+              "monte viso",
+              "italy",
+              "3841",
+              "2062",
+              "1779",
+              "le mauvais pass",
+              "mont blanc"
+            ],
+            [
+              "11",
+              "triglav",
+              "slovenia",
+              "2864",
+              "2052",
+              "812",
+              "camporosso pass",
+              "marmolada 1 / mb 2"
+            ],
+            [
+              "12",
+              "barre des \u00e9crins",
+              "france",
+              "4102",
+              "2045",
+              "2057",
+              "col du lautaret",
+              "mont blanc"
+            ],
+            [
+              "13",
+              "s\u00e4ntis",
+              "switzerland",
+              "2503",
+              "2021",
+              "482",
+              "heiligkreuz bei mels",
+              "finsteraarhorn 1 / mb 2"
+            ],
+            [
+              "14",
+              "ortler",
+              "italy",
+              "3905",
+              "1953",
+              "1952",
+              "fraele pass in the livigno alps",
+              "piz bernina"
+            ],
+            [
+              "15",
+              "monte baldo / cima valdritta",
+              "italy",
+              "2218",
+              "1950",
+              "268",
+              "near san giovanni pass in nago - torbole",
+              "ortler 1 / mb 2"
+            ],
+            [
+              "16",
+              "gran paradiso",
+              "italy",
+              "4061",
+              "1891",
+              "2170",
+              "near little st bernard pass",
+              "mont blanc"
+            ],
+            [
+              "17",
+              "pizzo di coca",
+              "italy",
+              "3050",
+              "1878",
+              "1172",
+              "aprica",
+              "ortler 1 / mb 2"
+            ],
+            [
+              "18",
+              "cima dodici",
+              "italy",
+              "2336",
+              "1874",
+              "462",
+              "pergine valsugana",
+              "marmolada 1 / mb 2"
+            ],
+            [
+              "19",
+              "dents du midi",
+              "switzerland",
+              "3257",
+              "1796",
+              "1461",
+              "col des montets",
+              "mont blanc"
+            ],
+            [
+              "20",
+              "chamechaude",
+              "france",
+              "2082",
+              "1771",
+              "311",
+              "chamb\u00e9ry",
+              "mont blanc"
+            ],
+            [
+              "21",
+              "zugspitze",
+              "germany / austria",
+              "2962",
+              "1746",
+              "1216",
+              "near fern pass",
+              "finsteraarhorn 1 / mb 2"
+            ],
+            [
+              "22",
+              "monte antelao",
+              "italy",
+              "3264",
+              "1735",
+              "1529",
+              "passo cimabanche",
+              "marmolada"
+            ],
+            [
+              "23",
+              "arcalod",
+              "france",
+              "2217",
+              "1713",
+              "504",
+              "viuz in faverges",
+              "mont blanc"
+            ],
+            [
+              "24",
+              "grintovec",
+              "slovenia",
+              "2558",
+              "1706",
+              "852",
+              "rate\u010de",
+              "triglav"
+            ],
+            [
+              "25",
+              "gro\u00dfer priel",
+              "austria",
+              "2515",
+              "1700",
+              "810",
+              "near pichl - kainisch",
+              "hoher dachstein 1 / mb 2"
+            ],
+            [
+              "26",
+              "grigna settentrionale",
+              "italy",
+              "2409",
+              "1686",
+              "723",
+              "balisio in ballabio",
+              "pizzo di coca 1 / mb 2"
+            ],
+            [
+              "27",
+              "monte bondone",
+              "italy",
+              "2180",
+              "1679",
+              "501",
+              "near cadine in trento",
+              "ortler 1 / mb 2"
+            ],
+            [
+              "28",
+              "presanella",
+              "italy",
+              "3558",
+              "1676",
+              "1882",
+              "tonale pass",
+              "ortler"
+            ],
+            [
+              "29",
+              "birnhorn",
+              "austria",
+              "2634",
+              "1665",
+              "969",
+              "hochfilzen",
+              "gro\u00dfglockner 1 / mb 2"
+            ],
+            [
+              "30",
+              "col nudo",
+              "italy",
+              "2471",
+              "1644",
+              "827",
+              "passo di sant'osvaldo",
+              "antelao 1 / mb 2"
+            ],
+            [
+              "31",
+              "pointe perc\u00e9e",
+              "france",
+              "2750",
+              "1643",
+              "1107",
+              "near pont d'arbon near meg\u00e8ve",
+              "mont blanc"
+            ],
+            [
+              "32",
+              "j\u00f4f di montasio",
+              "italy",
+              "2753",
+              "1597",
+              "1156",
+              "predil pass",
+              "triglav"
+            ],
+            [
+              "33",
+              "m\u00f6lltaler polinik",
+              "austria",
+              "2784",
+              "1579",
+              "1205",
+              "iselsberg pass",
+              "gro\u00dfglockner 1 / mb 2"
+            ],
+            [
+              "34",
+              "t\u00f6di",
+              "switzerland",
+              "3614",
+              "1570",
+              "2044",
+              "oberalp pass",
+              "finsteraarhorn"
+            ],
+            [
+              "35",
+              "birkkarspitze",
+              "austria",
+              "2749",
+              "1569",
+              "1180",
+              "seefeld in tirol",
+              "zugspitze 1 / mb 2"
+            ],
+            [
+              "36",
+              "ellmauer halt",
+              "austria",
+              "2344",
+              "1551",
+              "793",
+              "near ellmau",
+              "gro\u00dfglockner 1 / mb 2"
+            ],
+            [
+              "37",
+              "grande t\u00eate de l'obiou",
+              "france",
+              "2790",
+              "1542",
+              "1248",
+              "col bayard",
+              "barre des \u00e9crins 1 / mb 2"
+            ],
+            [
+              "38",
+              "cima tosa",
+              "italy",
+              "3173",
+              "1521",
+              "1652",
+              "near campo carlo magno",
+              "presanella 1 / mb 2"
+            ],
+            [
+              "39",
+              "hochtor",
+              "austria",
+              "2369",
+              "1520",
+              "849",
+              "schober pass",
+              "gro\u00dfglockner 1 / mb 2"
+            ],
+            [
+              "40",
+              "grimming",
+              "austria",
+              "2351",
+              "1518",
+              "833",
+              "near schr\u00f6dis near tauplitz",
+              "gro\u00dfer priel"
+            ],
+            [
+              "41",
+              "grand combin",
+              "switzerland",
+              "4314",
+              "1517",
+              "2797",
+              "fen\u00eatre de durand",
+              "monte rosa"
+            ],
+            [
+              "42",
+              "la tournette",
+              "france",
+              "2351",
+              "1514",
+              "837",
+              "col du marais",
+              "pointe perc\u00e9e 1 / mb 2"
+            ],
+            [
+              "43",
+              "zirbitzkogel",
+              "austria",
+              "2396",
+              "1502",
+              "894",
+              "neumarkter sattel",
+              "gro\u00dfglockner 1 / mb 2"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Comparison"
+      },
+      {
+        "id": "T215",
+        "q": "What is the average annual increase in 'property taxes' from 2000 to 2005?",
+        "truth": "2755233.40",
+        "table": {
+          "columns": [
+            "year",
+            "property taxes",
+            "investment earnings",
+            "other local sources",
+            "state & federal",
+            "total revenue"
+          ],
+          "data": [
+            [
+              "2005",
+              "24384901",
+              "255041",
+              "2670060",
+              "13581968",
+              "40891700"
+            ],
+            [
+              "2004",
+              "21099214",
+              "181103",
+              "2624131",
+              "13999169",
+              "37903617"
+            ],
+            [
+              "2003",
+              "17199210",
+              "509862",
+              "2309087",
+              "12794922",
+              "32539572"
+            ],
+            [
+              "2002",
+              "14359199",
+              "879398",
+              "2168096",
+              "15132879",
+              "32539572"
+            ],
+            [
+              "2001",
+              "11631227",
+              "1949885",
+              "1987436",
+              "12929489",
+              "28498037"
+            ],
+            [
+              "2000",
+              "10608734",
+              "493839",
+              "2127480",
+              "8549565",
+              "21779618"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Time-basedCalculation"
+      },
+      {
+        "id": "T113",
+        "q": "How many counties have a per capita income between $18,000 and $27,000?",
+        "truth": "22",
+        "table": {
+          "columns": [
+            "county",
+            "per capita income",
+            "median household income",
+            "median family income",
+            "population",
+            "number of households"
+          ],
+          "data": [
+            [
+              "los alamos",
+              "49474",
+              "103643",
+              "118993",
+              "17950",
+              "7663"
+            ],
+            [
+              "santa fe",
+              "32188",
+              "52696",
+              "64041",
+              "144170",
+              "61963"
+            ],
+            [
+              "united states",
+              "27334",
+              "51914",
+              "62982",
+              "308745538",
+              "116716292"
+            ],
+            [
+              "bernalillo",
+              "26143",
+              "47481",
+              "59809",
+              "662564",
+              "266000"
+            ],
+            [
+              "sandoval",
+              "25979",
+              "57158",
+              "65906",
+              "131561",
+              "47602"
+            ],
+            [
+              "eddy",
+              "24587",
+              "46583",
+              "56646",
+              "53829",
+              "20411"
+            ],
+            [
+              "lincoln",
+              "24290",
+              "43750",
+              "53871",
+              "20497",
+              "9219"
+            ],
+            [
+              "new mexico",
+              "22966",
+              "43820",
+              "52565",
+              "2059179",
+              "791395"
+            ],
+            [
+              "taos",
+              "22145",
+              "35441",
+              "43236",
+              "32937",
+              "14806"
+            ],
+            [
+              "mora",
+              "22035",
+              "37784",
+              "42122",
+              "4881",
+              "2114"
+            ],
+            [
+              "grant",
+              "21164",
+              "36591",
+              "44360",
+              "29514",
+              "12586"
+            ],
+            [
+              "colfax",
+              "21047",
+              "39216",
+              "48450",
+              "13750",
+              "6011"
+            ],
+            [
+              "catron",
+              "20895",
+              "31914",
+              "40906",
+              "3725",
+              "1787"
+            ],
+            [
+              "de baca",
+              "20769",
+              "30643",
+              "36618",
+              "2022",
+              "912"
+            ],
+            [
+              "san juan",
+              "20725",
+              "46189",
+              "53540",
+              "130044",
+              "44404"
+            ],
+            [
+              "valencia",
+              "19955",
+              "42044",
+              "48767",
+              "76569",
+              "27500"
+            ],
+            [
+              "curry",
+              "19925",
+              "38090",
+              "48933",
+              "48376",
+              "18015"
+            ],
+            [
+              "rio arriba",
+              "19913",
+              "41437",
+              "47840",
+              "40246",
+              "15768"
+            ],
+            [
+              "lea",
+              "19637",
+              "43910",
+              "48980",
+              "64727",
+              "22236"
+            ],
+            [
+              "otero",
+              "19255",
+              "39615",
+              "46210",
+              "63797",
+              "24464"
+            ],
+            [
+              "union",
+              "19228",
+              "39975",
+              "41687",
+              "4549",
+              "1695"
+            ],
+            [
+              "san miguel",
+              "18508",
+              "32213",
+              "42888",
+              "29393",
+              "11978"
+            ],
+            [
+              "chaves",
+              "18504",
+              "37524",
+              "43464",
+              "65645",
+              "23691"
+            ],
+            [
+              "do\u00e3\u00b1a ana",
+              "18315",
+              "36657",
+              "43184",
+              "209233",
+              "75532"
+            ],
+            [
+              "quay",
+              "18234",
+              "28773",
+              "41766",
+              "9041",
+              "4072"
+            ],
+            [
+              "socorro",
+              "17801",
+              "33284",
+              "41964",
+              "17866",
+              "7014"
+            ],
+            [
+              "hidalgo",
+              "17451",
+              "36733",
+              "41594",
+              "4894",
+              "1936"
+            ],
+            [
+              "torrance",
+              "17278",
+              "37117",
+              "43914",
+              "16383",
+              "6264"
+            ],
+            [
+              "roosevelt",
+              "16933",
+              "37762",
+              "43536",
+              "19846",
+              "7299"
+            ],
+            [
+              "sierra",
+              "16667",
+              "25583",
+              "38641",
+              "11988",
+              "5917"
+            ],
+            [
+              "luna",
+              "15687",
+              "27997",
+              "33312",
+              "25095",
+              "9593"
+            ],
+            [
+              "cibola",
+              "14712",
+              "37361",
+              "41187",
+              "27213",
+              "8860"
+            ],
+            [
+              "harding",
+              "14684",
+              "33750",
+              "56563",
+              "695",
+              "349"
+            ],
+            [
+              "guadalupe",
+              "13710",
+              "28488",
+              "37535",
+              "4687",
+              "1766"
+            ],
+            [
+              "mckinley",
+              "12932",
+              "31335",
+              "37345",
+              "71492",
+              "21968"
+            ]
+          ]
+        },
+        "qtype": "NumericalReasoning",
+        "qsubtype": "Counting"
+      }
+    ]
+  }
+}
